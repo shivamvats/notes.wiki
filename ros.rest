@@ -16,7 +16,8 @@ TF
 * RViz needs this to visualize the robot. Hence, even if you are not using TF, make sure it is being published if you need to visualize stuff on RViz.
 
 robot_state_publisher
-^^^^^^^^^^^^^^^^^^^^^
+---------------------
+
 This is a ROS package that subscribes to ``/joint_states`` (for joint state) and ``robot_description`` (for the URDF) to commpute its FK (think KDL tree) and publish the transforms via TF (at ``/tf``).
 
 URDF
