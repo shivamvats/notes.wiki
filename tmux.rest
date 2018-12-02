@@ -1,0 +1,5 @@
+Useful Commands
+===============
+
+* <C-s> : This freezes the terminal.
+* <C-q> : This un-freezes the terminal.
