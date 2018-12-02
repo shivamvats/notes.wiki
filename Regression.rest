@@ -1,0 +1,12 @@
+.. class::mathjax_process
+**Note:** Likelihood of parameter ``theta`` is ``p(D|theta)``.
+
+Ridge Regression
+================
+
+Wiki_
+
+LASSO (Least Absolute Shrinkage and Selection Operator)
+=======================================================
+
+.. _Wiki: https://en.wikipedia.org/wiki/Tikhonov_regularization
