@@ -1,8 +1,19 @@
-There are two different ways to classify programming languages:
+There are two different ways to classify programming languages on the basis of the guarantees they provide.
 
-1. **Strongly typed and Weakly typed**
-2. **Static and Dynamic**
+1. **Static and Dynamic**
+2. **Strongly typed and Weakly typed**
 
 Language implementations can be classified as:
 
 * **Compiled and Interpreted** 
+
+Static vs Dynamic 
+-----------------
+
+A statically typed language has a type system that is checked at compile time by the implementation (compiler or interpreter). The type check may reject certain programs and the ones that are accepted come with certain guarantees, like the compiler guarantees not to use integer arithmetic instructions on float objects.
+
+A dynamically typed language has a type system that is checked by the implementation at run time. This means that values are classified into types at run time rather than being specified (or determined) at compile time. There are restrictions on these types as well and their violation is reported as dynamic type error.
+
+Strongly typed vs Weakly typed
+------------------------------
+
