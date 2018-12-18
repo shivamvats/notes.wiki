@@ -1,8 +1,20 @@
-* [[ROS]]
-* [[Manipulation]]
-* [[tmux]]
+Maths
+=====
+
 * [[SVD]]
 * [[Regression]]
+
+Computer Science
+================
+
+* [[tmux]]
 * [[OS]]
 * [[Linux]]
 * [[Programming Languages]]
+
+Robotics
+========
+
+* [[ROS]]
+* [[Manipulation]]
+ 
