@@ -1,0 +1,4 @@
+There are two different ways to classify programming languages:
+
+1. **Strongly typed vs Weakly typed**
+2. **Static vs Dynamic**
