@@ -1,4 +1,8 @@
 There are two different ways to classify programming languages:
 
-1. **Strongly typed vs Weakly typed**
-2. **Static vs Dynamic**
+1. **Strongly typed and Weakly typed**
+2. **Static and Dynamic**
+
+Language implementations can be classified as:
+
+* **Compiled and Interpreted** 
