@@ -17,3 +17,8 @@ A dynamically typed language has a type system that is checked by the implementa
 Strongly typed vs Weakly typed
 ------------------------------
 
+The term *strongly typed* is not well defined. Broadly speaking, in a strongly typed language, one cannot work around the language's type system.  For example C is weakly  typed because any pointer type is convertible to any other pointer type simply by casting.
+
+Further reference: StackOverflow_
+
+.. _StackOverflow: https://multicians.org/thvv/realprogs.html
