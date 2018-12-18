@@ -2,5 +2,6 @@
 * [[Manipulation]]
 * [[tmux]]
 * [[SVD]]
+* [[Regression]]
 * [[OS]]
 * [[Programming Languages]]
