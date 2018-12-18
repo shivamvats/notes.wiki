@@ -7,10 +7,10 @@ Maths
 Computer Science
 ================
 
-* [[tmux]]
 * [[OS]]
-* [[Linux]]
 * [[Programming Languages]]
+* [[Linux]]
+* [[tmux]]
 
 Robotics
 ========
