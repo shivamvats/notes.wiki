@@ -19,6 +19,9 @@ Strongly typed vs Weakly typed
 
 The term *strongly typed* is not well defined. Broadly speaking, in a strongly typed language, one cannot work around the language's type system.  For example C is weakly  typed because any pointer type is convertible to any other pointer type simply by casting.
 
+One way to replace the word with the substance_ is to ask yourself this question, "Is every value of a given type guaranteed to have been constructed by calling one of that type's constructor?" 
+
 Further reference: StackOverflow_
 
 .. _StackOverflow: https://multicians.org/thvv/realprogs.html
+.. _substance: https://www.lesswrong.com/s/SGB7Y5WERh4skwtnb/p/GKfPL6LQFgB49FEnv
