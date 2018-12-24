@@ -14,6 +14,7 @@ Computer Science
 
 * [[OS]]
 * [[Programming Languages]]
+* [[Scipy Stack]]
 * [[Linux]]
 * [[tmux]]
 
