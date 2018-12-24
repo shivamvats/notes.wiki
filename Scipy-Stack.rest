@@ -1,0 +1,9 @@
+Numpy
+=====
+
+Matrix
+------
+
+Special class of 2D ndarrays. The primary benefit is that A*B is the matrix product rather than element-wise multiplication.
+
+**Note:** To do matrix multiplication of two nd-arrays, we need to use the ``dot`` function.
