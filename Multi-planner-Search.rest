@@ -1,6 +1,13 @@
 Identifying Subspaces
 ---------------------
 
+Factor the search space into subspaces such that their Cartesian product is the original search space. For example,
+
+``X = A x B``
+
+The factorization should be done on the basis of some prior about the environment. For example, consider an arm mounted atop a holonomic base. It is clear than the dofs controlling the arm are useful only towards the end of the plan. Hence, encoding a prior to this effect so that search effort is directed towards the base dofs in the initial phase of search is expected to be useful.
+
+Similarly, in the case of motion planning for a humanoid, we can usually do without manipulation of the arms if the environment is largely clutter free. This is something that can be inferred from the perception data.
 
 Multi-planner A*
 ----------------
