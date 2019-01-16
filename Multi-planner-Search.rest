@@ -26,6 +26,10 @@ Start search with some factor (say x, y, yaw). During search, keep track of the 
 
 Because we do not leverage Physics. We do not leverage the fact that if our arm is colliding with obstacles, the "shoulder" joint is the most important joint to be modified. Not all joints are of equal importance!
 
+**Level 1** We should be able to reason about the dynamics model. For example, I should know in some form that actuating the shoulder changes the arm dofs, etc. I should know the cause-effect relationship among dofs. With this knowledge, I can make use of information about the robot's collisions with the environment.
+
+**Level 2** A human does not wait for an actual collision to happen. He **predicts** a collision if it is likely and takes mitigating actions. Similarly, the robot should be able to predict that the likelihood of collision of certain part of the robot is high in the near future and take appropriate action by actuating the relevant dofs.
+
 Crisis Management Approach
 --------------------------
 
