@@ -22,6 +22,10 @@ Pro-active Spawning
 
 Start search with some factor (say x, y, yaw). During search, keep track of the successors being generated. If many of the successors being generated are invalid (say due to collision), this gives us some information about relevant dof's we might want to change. For example, if a lot of successors are invalid due to arm-world collision, we might want to spawn the factor controlling the arm.
 
+Why does humanoid motion planning suck?
+
+Because we do not leverage Physics. We do not leverage the fact that if our arm is colliding with obstacles, the "shoulder" joint is the most important joint to be modified. Not all joints are of equal importance!
+
 Crisis Management Approach
 --------------------------
 
