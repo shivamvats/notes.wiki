@@ -13,6 +13,7 @@ Computer Science
 ================
 
 * [[OS]]
+* [[Multithreading]]
 * [[Programming Languages]]
 * [[Scipy Stack]]
 * [[Linux]]
