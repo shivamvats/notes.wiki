@@ -2,6 +2,7 @@ Numpy
 =====
 
 **stack:** Joins a sequence of arrays along a new axis (the dimensionality of the resulting array is larger).
+
 **concatenate:** Joins a sequence of arrays along an existing axis.
 
 Matrix
