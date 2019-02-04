@@ -5,6 +5,8 @@ Numpy
 
 **concatenate:** Joins a sequence of arrays along an existing axis.
 
+**newaxis:** Add a new axis to an array like ``a[np.newaxis]``.
+
 Fancy Indexing
 --------------
 
