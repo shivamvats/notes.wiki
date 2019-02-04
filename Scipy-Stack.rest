@@ -5,6 +5,11 @@ Numpy
 
 **concatenate:** Joins a sequence of arrays along an existing axis.
 
+Fancy Indexing
+--------------
+
+Refer to https://jakevdp.github.io/PythonDataScienceHandbook/02.07-fancy-indexing.html
+
 Matrix
 ------
 
