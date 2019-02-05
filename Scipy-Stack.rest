@@ -7,7 +7,7 @@ Numpy
 
 **newaxis:** Add a new axis to an array like ``a[np.newaxis]``.
 
-**reshape:** If you want to flatten only the first two dimensions (let's say), do ``a.reshape((-1, a.shape[-1]))``. The ``-1`` is calculated as the total size of the array divided by that (-1) dimension.
+**reshape:** If you want to flatten only the first two dimensions (let's say), do ``a.reshape((-1, a.shape[-1]))``. Numpy allows us to use only one ``-1`` per shape. It tells numpy to automatically deduce the right dimension size so that the sized match. In this case, the ``-1``- dimension is calculated as the total size of the array divided by specified dimension size.
 
 Fancy Indexing
 --------------
