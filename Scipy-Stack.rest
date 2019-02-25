@@ -11,6 +11,17 @@ Numpy
 
 **reshape:** If you want to flatten only the first two dimensions (let's say), do ``a.reshape((-1, a.shape[-1]))``. Numpy allows us to use only one ``-1`` per shape. It tells numpy to automatically deduce the right dimension size so that the array size match. In this case, the ``-1``- dimension is calculated as the total size of the array divided by specified dimension size.
 
+**pad:** Useful for padding a matrix. The most important/confusing argument is the shape argument. It is supposed to a tuple with `n` 2D tuples, where `n` is the number of axes in the array. For each axis, you specify a 2D tuple with ``(a, b)`` where `a` is the size of padding at the start of that axis and `b` is the size of padding at the end of data. The new size of that axis will be ``m + a + b``, where `m` is the original size.
+
+Eg:
+
+```
+A = np.array([[1,2,3], [3,4,5], [5,6,7]])
+B = np.pad(A, ((1,1), (1,1)), 'constant')
+```
+This pads A with `0's` on the boundary of the 2D array.
+
+
 Fancy Indexing
 --------------
 
