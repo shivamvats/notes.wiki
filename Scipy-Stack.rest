@@ -1,6 +1,17 @@
 Numpy
 =====
 
+Broadcasting
+-------------
+
+Say you have a (2, 3) matrix  
+
+``A = np.array([[1,2,3], [4,5,6]])``
+
+and you want to divide the first row by 10 and the second by 1. Ideally, you would expect ``A/d`` to work where ``d = np.array([10, 1])``. But it doesn't because NumPy aligns the last dimension first and broadcasts along the remaining dimensions. So in this case, it expects the 1st dimension to match, i.e. if it gets a 1d vector, it expects it to be of size 3. Hence if ``d = np.array([10, 1, .1])``, the operation works.
+
+But that is clearly not what we want. To achieve that, we need to transpose A and make it (3, 2) and transpose the result, i.e. ``(A.T/d).T``.
+
 **stack:** Joins a sequence of arrays along a new axis (the dimensionality of the resulting array is larger).
 
 **concatenate:** Joins a sequence of arrays along an existing axis.
