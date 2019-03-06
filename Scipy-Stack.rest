@@ -12,6 +12,13 @@ and you want to divide the first row by 10 and the second by 1. Ideally, you wou
 
 But that is clearly not what we want. To achieve that, we need to transpose A and make it (3, 2) and transpose the result, i.e. ``(A.T/d).T``.
 
+matmul vs dot
+-------------
+
+For N-d matrices, where N > 2, they are defined differently!!
+
+Check out Stackoverflow_ .
+
 **stack:** Joins a sequence of arrays along a new axis (the dimensionality of the resulting array is larger).
 
 **concatenate:** Joins a sequence of arrays along an existing axis.
@@ -44,3 +51,5 @@ Matrix
 Special class of 2D ndarrays. The primary benefit is that A*B is the matrix product rather than element-wise multiplication.
 
 **Note:** To do matrix multiplication of two nd-arrays, we need to use the ``dot`` function.
+
+.. _Stackoverflow: https: //stackoverflow.com/questions/34142485/difference-between-numpy-dot-and-python-3-5-matrix-multiplication for details
