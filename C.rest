@@ -8,7 +8,12 @@ C++
 
 3. **std::move(foo):** Marks ``foo`` as a temporary and when the constructor is called, the original object is left in an undefined state::
 
-    std::vector<int> foo = {1, 2, 3, 4};
-    std::vector<int> bar = std::move(foo);
+    std::vector<int> foo = {1, 2, 3, 4};    
+    std::vector<int> bar = std::move(foo);     
 
-4. **Conversion Constructor:** It is a single-parameter constructor that is declared without the keyword ``explicit``. The compiler uses the constructor to convert objects of the type of the first parameter to the type of the conversion constructor's class.
+4. **Conversion Constructor:** It is a single-parameter constructor that is declared without the keyword ``explicit``. The compiler uses the constructor to convert objects of the type of the first parameter to the type of the conversion constructor's class. Eg::
+
+    class MyClass {
+        MyClass( int a );
+    };
+    MyClass obj = 5;
