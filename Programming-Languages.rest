@@ -21,18 +21,6 @@ The term *strongly typed* is not well defined. Broadly speaking, in a strongly t
 
 One way to replace the word with the substance_ is to ask yourself this question, "Is every value of a given type guaranteed to have been constructed by calling one of that type's constructor?" 
 
-C++
-====
-
-1. Never use ``using namespace foo`` directive. Period.
-
-2. **Return Value Optimization:** If a function returns an object of a class and that returned object is assigned to a new variable in the calling function, the compiler performs RVO and does not copy the object twice. Instead it passes the address of the object to the calling function under the hood. However, the called function must only be creating and returning a single object of that particular class.
-
-3. **std::move(foo):** Marks ``foo`` as a temporary and when the constructor is called, the original object is left in an undefined state::
-
-    std::vector<int> foo = {1, 2, 3, 4};
-    std::vector<int> bar = std::move(foo);
-
 Further reference: StackOverflow_
 
 .. _StackOverflow: https://multicians.org/thvv/realprogs.html
