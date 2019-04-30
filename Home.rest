@@ -16,7 +16,7 @@ Computer Science
 * [[OS]]
 * [[Multithreading]]
 * [[Programming Languages]]
-* [C++]]
+* [C]]
 * [[Coding Style]]
 * [[Scipy Stack]]
 * [[Linux]]
