@@ -2,6 +2,7 @@ Research
 ========
 
 * [[Multi-planner Search]]
+* [[POMDP]]
 
 Maths
 =====
