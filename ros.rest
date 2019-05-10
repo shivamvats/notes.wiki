@@ -25,3 +25,6 @@ URDF
 * To check if a urdf file is valid and visualize the link connections (tree),
   run ``check_urdf xyz.urdf``.
 * To get a graphical diagram/tree of the robot links run ``urdf_to_graphiz xyz.urdf``
+
+ROS Architecture
+================
