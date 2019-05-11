@@ -21,6 +21,7 @@ Computer Science
 * [[Coding Style]]
 * [[Scipy Stack]]
 * [[Linux]]
+* [[bash]]
 * [[tmux]]
 
 Robotics
