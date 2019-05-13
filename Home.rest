@@ -22,7 +22,7 @@ Computer Science
 * [[Scipy Stack]]
 * [[Linux]]
 * [[bash]]
-* [[cmake]]
+* [[CMake]]
 * [[tmux]]
 
 Robotics
