@@ -19,3 +19,5 @@ C++
     MyClass obj = 5;
 
 5. **Compile Time Assert:** Use static_assert for compile time asserts.
+
+6. **Function definition in headers:** Always declare such functions as inline or use macros. Not doing so will trigger a ``duplicate symbol`` linking error.
