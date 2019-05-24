@@ -1,3 +1,7 @@
+MHA* paper used heuristics to induce behaviour that is better characterized by actions.
+
+Say, you begin with two action spaces: ``A1(x, y, theta)`` and ``A2(a1, a2, a3)``. Additionally, you have a set of macro actions ``M = {outstretch-hands, rotate-in-place, pull-hands-close}``. Say, A1 and A2 are being used with equal probability and the robot gets stuck at a narrow door. Our algorithm should be able to detect this and start another queue who's action space contains ``pull-hands-close`` to get through the door.
+
 Ways to formalize an **expectation-exploitation** problem:
 
 1. Multi-armed Bandit (MAB)
