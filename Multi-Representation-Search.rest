@@ -5,3 +5,24 @@ Ways to formalize an **expectation-exploitation** problem:
 2. Markov Decision Process (MDP)
 
 3. Partially Observable MDP (POMDP)
+
+MAB
+====
+
+**Setting:** Choose one of `k` actions. Each selection results in some reward sampled from a fixed probability distribution associated with that action.
+
+**Goal:** Maximize reward over some horizon (or minimize regret?)
+
+**When to use**
+
+* There is no notion of a state. The choice of action is independent of the current state.
+
+* The agent's actions don't change the environment.
+
+* The reward probability distribution is fixed.
+
+Dynamic MAB
+-----------
+
+This makes the model a bit more general by allowing that the underlying reward probability distributions are dynamic and hence changing over time.
+
