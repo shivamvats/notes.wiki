@@ -1,1 +1,7 @@
-Yo
+Ways to formalize an **expectation-exploitation** problem:
+
+1. Multi-armed Bandit (MAB)
+
+2. Markov Decision Process (MDP)
+
+3. Partially Observable MDP (POMDP)
