@@ -3,6 +3,7 @@
 Research
 ========
 
+* [[Multi-Representation Search]]
 * [[Multi-planner Search]]
 * [[POMDP]]
 
