@@ -39,5 +39,6 @@ Robotics
 Machine Learning
 ================
 
+* [[MLE and MAP]]
 * [[EM]]
 * [[Deep Learning]]
