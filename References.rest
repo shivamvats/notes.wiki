@@ -1,3 +1,5 @@
 1. **Introduction to RL:** chapter 8. Compares RL with other tabular (DP) methods including heuristic search.
 
 2. **Conjugate Priors:** https://en.wikipedia.org/wiki/Conjugate_prior
+
+3. **Bayesian Inference:** https://personal.vu.nl/a.f.de.vos/primer/primer.pdf
