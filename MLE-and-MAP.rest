@@ -13,3 +13,7 @@ MAP
 **Goal:** Estimate a parameter ``a`` on the basis of a given model of the data (parameterized by ``a``), some data D and a prior over ``a``.
 
 **How:** Find a point estimate for ``a`` that maximizes the posterior ``P(a|D)``.
+
+``P(a|D) = P(D|a)P(a)``.
+
+Here, ``P(a)`` is essentially weighting the likelihood for different values of ``a``. So it is just a more general version of MLE.
