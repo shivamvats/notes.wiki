@@ -10,3 +10,8 @@ Hard links vs Soft links
 When a hard link to a file is created, the new file gets a pointer to the inode of the original file. Both the files are equivalent as they have pointers to the same inode. The inode (and hence the "data") gets deleted only when both the link are.
 
 A symbolic link, on the other hand is a link to the original file. Hence, it becomes a dangling pointer if the original file is deleted.
+
+Code-Profiling
+---------------
+
+Use ``gperftools-profiler`` for profiling C++ code.
