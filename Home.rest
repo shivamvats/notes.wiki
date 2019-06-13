@@ -5,6 +5,7 @@
 Research
 ========
 
+* [[Foundational Papers]]
 * [[Multi-Representation Search]]
 * [[Multi-planner Search]]
 * [[POMDP]]
