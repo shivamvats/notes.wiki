@@ -1,0 +1,4 @@
+Foundational Papers
+====================
+
+1. [DAGGER](https://www.cs.cmu.edu/~sross1/publications/Ross-AIStats11-NoRegret.pdf)- Deals with the problem of **sequential prediction** in an **imitation learning** setting. The observations made by an agent are dependent on the actions taken by its policy in the previous time-steps, which violates the i.i.d assumption made by most statistical algorithms. Classical approaches either ignore this dependence (leading to poor theoretical and empirical performance) or train a non-stationary policy (a different policy for each time-step) or a stochastic policy.  DAGGER trains a stationary and deterministic policy that is trained on all the states seen so far over all the iterations leading to better guarantees and performance. It analyzes the algorithm as a reduction of imitation learning to no-regret online learning where each mini-batch of trajectories seen by a policy is treated as a single online-learning example.
