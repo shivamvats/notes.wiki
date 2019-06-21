@@ -2,7 +2,7 @@
 C++
 ====
 
-1. Never use ``using namespace foo`` directive. Period.
+1. Never use ``using namespace foo`` directive (except in small executables).
 
 2. **Return Value Optimization:** If a function returns an object of a class and that returned object is assigned to a new variable in the calling function, the compiler performs RVO and does not copy the object twice. Instead it passes the address of the object to the calling function under the hood. However, the called function must only be creating and returning a single object of that particular class.
 
@@ -21,6 +21,8 @@ C++
 5. **Compile Time Assert:** Use static_assert for compile time asserts.
 
 6. **Function definition in headers:** Always declare such functions as inline or use macros. Not doing so will trigger a ``duplicate symbol`` linking error.
+
+7. **constexpr:** Using ``constexpr`` with a variable makes it available at compile time. Declaring a variable as ``static constexpr`` allows its use as a constant for all objects of the class.
 
 C++14/11 Features
 ==============
