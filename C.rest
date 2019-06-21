@@ -25,6 +25,8 @@ C++
 C++14/11 Features
 ==============
 
+(A much bigger list is at https://github.com/AnthonyCalandra/modern-cpp-features)
+
 1. **Return Type Deduction of Functions:** If all the return pathways return objects of the same type, then the compiler can deduce the correct return type::
 
     auto sum( int a, int b ){
