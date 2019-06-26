@@ -38,3 +38,22 @@ C++14/11 Features
             return a + b;
     }
 
+Inheritance
+-----------
+
+Consider a Base class with one Derived class. When we call the constructor of the Derived class, a Base constructor must be called first. This is followed by the Derived class's initializer list and then the Derived constructor's function body. What this means is that we cannot delay the call of the Base constructor.
+
+This need may arise if for example the Derived constructor's parameters need to be modified to call the Base constructor. One fix for this situation is to have functions that modify each of those parameters and call those functions in an explicit call of the Base constructor in the Derived class constructor's initializer list. Eg::
+
+        TwoDimGridSpace::TwoDimGridSpace( 
+                const cv::Mat& img_,
+                const int connectivity_,
+                const double pixel_res_,
+                const cv::Point& start_ ):
+            LatticePlanningSpace(
+                    constructOccGrid( img_, pixel_res_ ),
+                    constructActionSpace( pixel_res_, connectivity_ ),
+                    std::vector<double> {pixel_res_*start_.x,
+                    pixel_res_*start_.y } ),
+            m_connectivity( connectivity_ ){}
+
