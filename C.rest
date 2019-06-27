@@ -28,6 +28,19 @@ C++
 
 9. **Template Meta-programming:** Do computation at compile time by using templates. (Stub)
 
+10. **Compile-time Values:** A lot of times, we would like to make use of the fact that the value of a function/variable is known at compile time (and it doesn't change during run-time). This helps the compiler optimize the code.
+
+In C++03, your could either use macros or::
+
+    static const int a = 1;
+    static const int b = 2;
+    static const int sum_a_b = a + b;
+
+Using static const allows the compiler to do all these computations at compiler time, making the code faster during run-time. As you can see, the compiler allows basic arithmetic as well.
+
+In C++14, you should use ``constexpr``.
+
+
 C++14/11 Features
 ==============
 
@@ -49,6 +62,7 @@ C++14/11 Features
         Man(){};
         std::string name {"Shivam"};
     };
+
 Inheritance
 -----------
 
