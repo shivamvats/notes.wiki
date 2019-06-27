@@ -22,7 +22,11 @@ C++
 
 6. **Function definition in headers:** Always declare such functions as inline or use macros. Not doing so will trigger a ``duplicate symbol`` linking error.
 
-7. **constexpr:** Using ``constexpr`` with a variable makes it available at compile time. Declaring a variable as ``static constexpr`` allows its use as a constant for all objects of the class.
+7. **constexpr:** Using ``constexpr`` with a function/variable evaluates it at compile time. The idea is to do computations at compile time. Declaring a variable as ``static constexpr`` allows its use as a constant for all objects of the class.
+
+8. **One Definition Rule(ODR)-use:** A ``static constexpr`` member has a value upon its initialization in the class but does not have a memory address until it is defined outside the class. Hence, if the address of the class object (or reference) is ever used, then the member must be defined outside the class.
+
+9. **Template Meta-programming:** Do computation at compile time by using templates. (Stub)
 
 C++14/11 Features
 ==============
@@ -38,6 +42,13 @@ C++14/11 Features
             return a + b;
     }
 
+2. **Non Static Data Member Initialization::** You can do this::
+
+    class Man{
+        public:
+        Man(){};
+        std::string name {"Shivam"};
+    };
 Inheritance
 -----------
 
