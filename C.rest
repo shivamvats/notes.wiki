@@ -40,7 +40,6 @@ Using static const allows the compiler to do all these computations at compiler 
 
 In C++14, you should use ``constexpr``.
 
-
 C++14/11 Features
 ==============
 
@@ -62,6 +61,13 @@ C++14/11 Features
         Man(){};
         std::string name {"Shivam"};
     };
+
+3. **Uniform/Curly Initialization:** In C++, we typically call the class constructor using round brackets: ``Man man("Ram");`` and initialize aggregate data-types using curly braces: ``std::vector<int> nums = { 1, 2};``. Uniform initialization can replace both of these with the same syntax like so::
+
+    Man man{"Ram"};
+    std::vector<int> num{1, 2};
+
+Neat eh! Use uniform initialization everywhere.
 
 Inheritance
 -----------
