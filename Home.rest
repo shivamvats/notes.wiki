@@ -23,6 +23,7 @@ Computer Science
 * [[OS]]
 * [[Multithreading]]
 * [[Programming Languages]]
+* [[Design Patterns]]
 * [[C]]
 * [[Coding Style]]
 * [[Scipy Stack]]
