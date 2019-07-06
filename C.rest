@@ -69,6 +69,15 @@ C++14/11 Features
 
 Neat eh! Use uniform initialization everywhere.
 
+4. **decltype:** Get the declared type of an object.::
+
+    struct S{
+        int x;
+    };
+    struct s;
+    decltype(s->x) a;
+
+
 Inheritance
 -----------
 
