@@ -18,6 +18,8 @@ Important Variables
 
 3. **CMAKE_MODULE_PATH:** See above.
 
+4. **RPATH:** https://gitlab.kitware.com/cmake/community/wikis/doc/cmake/RPATH-handling
+
 Work-flow
 =========
 
