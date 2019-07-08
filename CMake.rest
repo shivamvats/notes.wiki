@@ -12,7 +12,7 @@ Note that both these modes set a bunch of useful variables as well (``Foo_INCLUD
 Important Variables
 ===================
 
-1. **CMAKE_PREFIX_PATH:** Append to this to modify the directories cmake look into while executing ``find_package``.
+1. **CMAKE_PREFIX_PATH:** Append to this to modify the directories cmake look into while executing ``find_package``. **Note** This prefix is prefixed to all the paths that are searched. Hence, to ensure that the root directories are searched as well, you need to ensure that there is a root: ``/`` path in this list as well.
 
 2. **CMAKE_INSTALL_PATH:** Set this while running ``cmake -DCMAKE_INSTALL_PATH=/what/ever ../`` to set where the current library will be installed (if it has an install definition.)
 
