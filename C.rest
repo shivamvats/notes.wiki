@@ -77,6 +77,13 @@ Neat eh! Use uniform initialization everywhere.
     struct s;
     decltype(s->x) a;
 
+5. **Trailing Return Type:** Express the return type of a function in terms of the type of function parameters::
+    
+    template<class T, class U>
+    auto multiply(T const& lhs, U const& rhs) -> decltype(lhs * rhs) {
+          return lhs * rhs;
+    }
+
 
 Inheritance
 -----------
