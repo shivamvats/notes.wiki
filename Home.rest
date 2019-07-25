@@ -43,4 +43,5 @@ Machine Learning
 
 * [[MLE and MAP]]
 * [[EM]]
+* [[Dimensionality Reduction]]
 * [[Deep Learning]]
