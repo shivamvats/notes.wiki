@@ -1,0 +1,10 @@
+Constrained Optimization
+========================
+
+Values for a set of *n* design variables (x1, x2,..., xn) are to be found that minimize a scalar-valued objective function, such that a set of *m* inequality constraints are satisfied.
+
+If the objective is quadratic in the design variables and the constraints are linearly independent, then the optimization problem has a unique solution.
+
+One way to solve such problems is by using the method of **Lagrange multipliers**, in which the objective is modified through the addition of terms that describe the constraints.
+
+More details: http://people.duke.edu/~hpgavin/cee201/LagrangeMultipliers.pdf
