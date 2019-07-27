@@ -40,6 +40,8 @@ Using static const allows the compiler to do all these computations at compiler 
 
 In C++14, you should use ``constexpr``.
 
+11. **unique_ptr:** You can't ``push_back`` a ``unique_ptr`` object into a vector as there can be only one copy of the pointer. Instead, use ``std::move``.
+
 C++14/11 Features
 ==============
 
