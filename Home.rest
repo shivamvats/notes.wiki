@@ -37,6 +37,7 @@ Robotics
 
 * [[ROS]]
 * [[Manipulation]]
+* [[Trajectory Optimization]]
  
 Machine Learning
 ================
