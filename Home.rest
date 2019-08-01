@@ -16,6 +16,7 @@ Maths
 * [[SVD]]
 * [[Regression]]
 * [[Gradient Descent]]
+* [[Lagrange Multipliers]]
 
 Computer Science
 ================
