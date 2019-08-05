@@ -9,6 +9,7 @@ Research
 * [[Multi-Representation Search]]
 * [[Multi-planner Search]]
 * [[POMDP]]
+* [[Inverse Reinforcement Learning]]
 
 Maths
 =====
