@@ -6,6 +6,6 @@ Good beginner's reference: https://www.openmp.org/wp-content/uploads/omp-hands-o
 Multithreading in STL
 ----------------------
 
-Use ``parallelstl`` : https://archive.codeplex.com/?p=parallelstl
+Use ``parallelstl`` : https://github.com/intel/parallelstl
 
 * https://www.bfilipek.com/2018/11/pstl.html
