@@ -2,3 +2,8 @@ Multithreading
 ==============
 
 Good beginner's reference: https://www.openmp.org/wp-content/uploads/omp-hands-on-SC08.pdf
+
+Multithreading in STL
+----------------------
+
+* https://www.bfilipek.com/2018/11/pstl.html
