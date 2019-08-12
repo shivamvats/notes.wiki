@@ -44,6 +44,8 @@ In C++14, you should use ``constexpr``.
 
 12. **mutable:** A ``const`` method in a class cannot modify any member variable. However, if you do need it to modify a variable, mark the variable as ``mutable`` in its declaration. This will allow you to modify **only** that variable and be const-correct. 
 
+13. **gsl::owner<T*>** Use this when returning a **raw pointer** if you are also transferring the ownership of the pointer. This template doesn't do anything as it is just an alias for T. It is to be used only to let the coder know that he has got ownership of the pointer and needs to clean it up.
+
 C++14/11 Features
 ==============
 
