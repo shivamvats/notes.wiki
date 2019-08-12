@@ -42,6 +42,8 @@ In C++14, you should use ``constexpr``.
 
 11. **unique_ptr:** You can't ``push_back`` a ``unique_ptr`` object into a vector as there can be only one copy of the pointer. Instead, use ``std::move``.
 
+12. **mutable:** A ``const`` method in a class cannot modify any member variable. However, if you do need it to modify a variable, mark the variable as ``mutable`` in its declaration. This will allow you to modify **only** that variable and be const-correct. 
+
 C++14/11 Features
 ==============
 
