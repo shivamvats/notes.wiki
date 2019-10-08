@@ -46,6 +46,15 @@ In C++14, you should use ``constexpr``.
 
 13. **gsl::owner<T*>** Use this when returning a **raw pointer** if you are also transferring the ownership of the pointer. This template doesn't do anything as it is just an alias for T. It is to be used only to let the coder know that he has got ownership of the pointer and needs to clean it up.
 
+Memory Allocation
+-----------------
+
+1. **malloc:** It is a library function in C, also available in C++, that allocates memory for N blocks at run time. malloc returns an object of the type **void\*** and hence the returned pointer needs to be cast the right type.
+
+2. **new:** It is an *operator* in C++ that allocated memory for N blocks and also calls the objects constructor. It returns a pointer to an object of the right type.
+
+* new is faster that malloc.
+
 C++14/11 Features
 ==============
 
