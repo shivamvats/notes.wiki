@@ -53,6 +53,17 @@ Memory Allocation
 
 2. **new:** It is an *operator* in C++ that allocated memory for N blocks and also calls the objects constructor. It returns a pointer to an object of the right type.
 
+3. **Placement new:** In the default case, *new* allocates memory at some memory address and calls the constructor. The placement version of new allows us to pass a pointer to a pre-allocated memory address and only object construction is done. Eg::
+
+    // Allocate on stack.
+    unsigned char buf[sizeof(int)*2] ; 
+  
+    // placement new in buf 
+    int *p = new (buf) int(3); 
+    int *q = new (buf + sizeof (int)) int(5); 
+
+\*p gets a value of 3, while \*q gets 5.
+
 * new is faster that malloc.
 
 C++14/11 Features
