@@ -70,7 +70,8 @@ Memory Allocation
 
         struct Vector {
             std::string name;
-            int data[1];
+            // The flexible member must be the last.
+            int data[1]; // Size of 1 required to be C++ legal.
         };
 
         Vector* v = malloc(sizeof(Vector) + 5*sizeof(int));
