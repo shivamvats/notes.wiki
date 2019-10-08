@@ -62,10 +62,21 @@ Memory Allocation
     int *p = new (buf) int(3); 
     int *q = new (buf + sizeof (int)) int(5); 
 
-\*p gets a value of 3, while \*q gets 5.
+\*p gets a value of 3, while \*q gets 5.flexible array member
 
 * new is faster that malloc.
 
+4. **Flexible Array Member:** Allows a struct to have a member array of dynamic size that does not need memory re-allocation::
+
+        struct Vector {
+            std::string name;
+            int data[1];
+        };
+
+        Vector* v = malloc(sizeof(Vector) + 5*sizeof(int));
+        for(int i=0; i < 5; i++)
+            new (&v->data[i]) int;
+  
 C++14/11 Features
 ==============
 
