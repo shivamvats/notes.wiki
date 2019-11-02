@@ -4,7 +4,16 @@ Steps
 1. Identify an interesting/challenging area and get fully familiar with existing approaches to solve problems in that area.
 2. Test the existing approaches on different hard/easy problems
 3. Identify and log their successes and failures.
-4. Construct a real-world problem that cannot be solved satisfactorily by any of them. Spend considerable amount of time in designing this test problem. The outcome of your research depends a lot on how well constructed it is. If it is relatively easy, no interesting method will come out of it. Make sure to lock the problem before you test anything new. This means that whatever test problem you come up with at this stage, ensure that it is good enough to land directly in a paper.
+4. Construct a real-world problem that cannot be solved satisfactorily by any of them.
 5. Think of a way to modify the existing strategies to solve it.
 6. If you cannot, think of a different direction of attack.
 7. If you cannot, go to [4].
+
+Test Problem Design
+===============
+
+This is probably the most underrated but by far, the most crucial step of research. By a test problem (or a set of them), I mean a problem that is complex and challenging enough to closely mirror the real-life problem, but tractable enough to allow you to try different existing approaches as well. If this problem is poorly constructed- say if you make unprincipled assumptions or simplifications, it will slow down your research considerably.
+
+The performance of an algorithm on your test problem should be a good indication of its performance on the real problem. A good way to enforce this is to lock the problem before you start doing research. Ask yourself- "Will I want to publish a paper with experimental results based solely on this problem." And this includes visualization and problem complexity as well. If the answer is no, then do no process until you have such a problem.
+
+Keep at least two set of problems: (1) Easy (2) Hard. Easy problems are those can be solved satisfactorily by existing methods and Hard problems are those that can't be. Whenever you come up with a new solution, first do a sanity check on the easy set. If it does not work well on that, then it is probably not a good idea.
