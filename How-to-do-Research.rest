@@ -10,7 +10,7 @@ Steps
 7. If you cannot, go to [4].
 
 Test Problem Design
-===============
+===================
 
 This is probably the most underrated but by far, the most crucial step of research. By a test problem (or a set of them), I mean a problem that is complex and challenging enough to closely mirror the real-life problem, but tractable enough to allow you to try different existing approaches as well. If this problem is poorly constructed- say if you make unprincipled assumptions or simplifications, it will slow down your research considerably.
 
