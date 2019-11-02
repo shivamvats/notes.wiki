@@ -4,7 +4,7 @@ Steps
 1. Identify an interesting/challenging area and get fully familiar with existing approaches to solve problems in that area.
 2. Test the existing approaches on different hard/easy problems
 3. Identify and log their successes and failures.
-4. Construct a real-world problem that cannot be solved satisfactorily by any of them.
+4. Construct a real-world problem that cannot be solved satisfactorily by any of them. Spend considerable amount of time in designing this test problem. The outcome of your research depends a lot on how well constructed it is. If it is relatively easy, no interesting method will come out of it. Make sure to lock the problem before you test anything new. This means that whatever test problem you come up with at this stage, ensure that it is good enough to land directly in a paper.
 5. Think of a way to modify the existing strategies to solve it.
 6. If you cannot, think of a different direction of attack.
 7. If you cannot, go to [4].
