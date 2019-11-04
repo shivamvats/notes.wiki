@@ -46,6 +46,10 @@ In C++14, you should use ``constexpr``.
 
 13. **gsl::owner<T*>** Use this when returning a **raw pointer** if you are also transferring the ownership of the pointer. This template doesn't do anything as it is just an alias for T. It is to be used only to let the coder know that he has got ownership of the pointer and needs to clean it up.
 
+14. **static functions:** 
+           1. Can be used in a cpp file to guarantee that the function is never used from any other file
+           2. Can put a function with the same name in each translation unit, and they can all do different things. For instance, you could put a static void log(const char*) {} in each cpp file, and they could each all log in a different way.
+
 Memory Allocation
 -----------------
 
