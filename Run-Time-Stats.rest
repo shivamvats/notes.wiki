@@ -1,0 +1,30 @@
+Units
+=====
+
+1. 1 s = 1000 ms
+2. 1 ms = 1000 micros | 1 s = 1 million micros
+3. 1 micros = 1000 ns
+4. 1 ps = 1000 ns
+
+System
+======
+
+1. **Reading from SSD:** 16,000 ns
+2. **Reading from RAM:** 100 ns
+
+ML
+==
+
+Inference
+---------
+
+Fully-Connected Deep NN:
+
++-------+---------------+------+
+| Units | Hidden Layers | Time |
++=======+===============+======+
+|100    | 1             |      |
++-------+---------------+------+
+|100    | 2             |      |
++-------+---------------+------+
+
