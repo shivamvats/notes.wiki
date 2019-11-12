@@ -1,5 +1,7 @@
 |[[How to do Research]]|_____|[[Aphorisms]]|____|[[References]]|
 
+|[[Run-time Stats]]|
+
 Research
 ========
 
