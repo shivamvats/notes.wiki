@@ -10,6 +10,7 @@ Robotics
 ========
 
 1. **Node Expansion for Walker:** 1.2 ms (Vanilla MHA*)
+2. **Node Expansion for Walker:** 0.6 ms (MRMHA* with 8 Base and 1 Fullbody)
 
 System
 ======
