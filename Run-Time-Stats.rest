@@ -15,8 +15,8 @@ Robotics
 System
 ======
 
-1. **Reading from SSD:** 16,000 ns
-2. **Reading from RAM:** 100 ns
+1. **Reading from SSD:** 16,000 ns = 16 micros
+2. **Reading from RAM:** 100 ns = 0.1 micros
 
 ML
 ==
