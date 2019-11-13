@@ -6,6 +6,11 @@ Units
 3. 1 micros = 1000 ns
 4. 1 ps = 1000 ns
 
+Robotics
+========
+
+1. **Node Expansion for Walker:** 1.2 ms (Vanilla MHA*)
+
 System
 ======
 
