@@ -125,13 +125,21 @@ Neat eh! Use uniform initialization everywhere.
     auto multiply(T const& lhs, U const& rhs) -> decltype(lhs * rhs) {
           return lhs * rhs;
     }
-6. **Parameter Packs:** A parameter pack is a template that can be instantiated with any number of parameters. For example, you could use parameter packs to define functions that take in an arbitrary number of arguments::
+6. **Parameter Packs and Variadic Templates:** A parameter pack is a template that can be instantiated with any number of parameters. A template with at least one parameter pack is called a variadic template. For example, you could use parameter packs to define functions that take in an arbitrary number of arguments::
 
     template <typename T>
     T add(T arg){return arg;}
 
     template <typename T, typename... Ts>
     T add(T first, Ts... args){return first + add(args...);}
+
+7. **std::variant<...>:** It is C++'s type-safe implementation of a union of types. ::
+   
+    std::variant< std::vector<double>, int > var;
+    var = -1; //no vector could be computed
+    auto var_vec = std::get_if< std::vector<double> >(&var);
+    if(var_vec == nullptr)
+        std::cerr<<"No vector could be found\n";
 
 Inheritance
 -----------
