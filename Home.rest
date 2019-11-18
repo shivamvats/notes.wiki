@@ -10,6 +10,7 @@ Research
 * [[Multi-planner Search]]
 * [[POMDP]]
 * [[Inverse Reinforcement Learning]]
+* [[Visualization]]
 
 Maths
 =====
