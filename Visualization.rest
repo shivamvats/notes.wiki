@@ -2,6 +2,8 @@ ROS
 ===
 
 1. rqt_plot_ : Live plots.
+2. PlotJuggler_ : Live plots
 
 
 .. _rqt_plot: http://wiki.ros.org/rqt_plot
+.. _PlotJuggler: https://github.com/facontidavide/PlotJuggler
