@@ -7,6 +7,10 @@ MLE
 
 As the name suggests, it maximizes the likelihood function of the parameters (given the data). It is a frequentist technique that gives a point estimate of the parameter ``a``, i.e, ``a = max P(D|a)``.
 
+* The best explanation of the Likelihood_ function.
+
+.. _Likelihood : https://stats.stackexchange.com/questions/97515/what-does-likelihood-is-only-defined-up-to-a-multiplicative-constant-of-proport
+
 MAP
 ===
 
