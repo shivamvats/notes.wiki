@@ -3,4 +3,5 @@
     #include <numeric> // accumulate
     #include <functional> //multiplies
     int sum = std::accumulate(values.begin(), values.end(), 0);
-    int product = std::accumulate(values.begin(), valued.end, 1, std::multiplies<int>());
+    int product = std::accumulate(
+                  values.begin(), valued.end, 1, std::multiplies<int>());
