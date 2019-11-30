@@ -28,7 +28,7 @@ Computer Science
 * [[Multithreading]]
 * [[Programming Languages]]
 * [[Design Patterns]]
-* [[C/CPP]]
+* [[CPP]]
 * [[CPP-STL]]
 * [[Coding Style]]
 * [[Scipy Stack]]
