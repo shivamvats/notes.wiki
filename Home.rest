@@ -29,7 +29,7 @@ Computer Science
 * [[Programming Languages]]
 * [[Design Patterns]]
 * [[C]]
-* [[Cpp-STL
+* [[Cpp-STL]]
 * [[Coding Style]]
 * [[Scipy Stack]]
 * [[Linux]]
