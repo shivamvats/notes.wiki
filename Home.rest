@@ -11,6 +11,7 @@ Research
 * [[POMDP]]
 * [[Inverse Reinforcement Learning]]
 * [[Visualization]]
+* [[Latex]]
 
 Maths
 =====
