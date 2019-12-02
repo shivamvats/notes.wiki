@@ -1,0 +1,4 @@
+Equations
+=========
+
+https://en.wikibooks.org/wiki/LaTeX/Advanced_Mathematics#Braces_spanning_multiple_lines
