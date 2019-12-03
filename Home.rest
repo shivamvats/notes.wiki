@@ -6,6 +6,7 @@ Research
 ========
 
 * [[Papers]]
+* [[Research Philosophy]]
 * [[Multi-Representation Search]]
 * [[Multi-planner Search]]
 * [[POMDP]]
