@@ -1,0 +1,28 @@
+Complexity arises out of interactions between simpler units. In robotics, it is often the case that the full problem is composed of multiple parts. Most often, there is no **one** solution to them all.
+
+Modularity
+----------
+
+Modularity is the principal approach to attack such problems. You break down the full problem into smaller ones that you can handle. Then you build a modular system that uses the sub-problem-specific solution depending on the need. Hence there are three parts to this approach:
+
+1. Break down the problem into sub-problems.
+2. Find good solutions to each sub-problem.
+3. Have an algorithm that does **mode-switching** between the solutions depending on the context
+
+Building modular systems is key to solving problems in robotics and not surprisingly, instances of it can be found all-over.
+
+1. **Macro-actions:** In the planning community.
+2. **Options:** In the MDP community.
+3. **Adaptive Motion Primitives:** Heuristic search for manipulation.
+
+Attack the Bottleneck
+---------------------
+
+Randomization
+--------------
+
+For some decision problems, introducing some degree of randomization in the decision-making process gives an across-the-board improvement.
+
+1. **Sampling-based Planning:** Works well across-the-board
+2. **Randomized MAB Algorithms:** In the adversarial setting
+3. **Epsilon-greedy:** RL
