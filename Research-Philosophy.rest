@@ -17,6 +17,7 @@ Building modular systems is key to solving problems in robotics and not surprisi
 
 Attack the Bottleneck
 ---------------------
+Works on problems with a short-tailed difficulty distribution.
 
 Randomization
 --------------
