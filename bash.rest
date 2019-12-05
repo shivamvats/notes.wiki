@@ -1,3 +1,7 @@
+alias
+=====
+When programming in C++, it useful to define ``alias xrun=make && ./xtensor_test`` as often as you can to make playing with C++ code more python-like.
+
 ls
 ==
 
