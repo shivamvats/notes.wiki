@@ -1,3 +1,6 @@
-1. **Linear Algebra:** xtensor_ in C++
+C++
+----
+
+1. **Linear Algebra:** xtensor_
 
 .. _xtensor : https://xtensor.readthedocs.io/en/latest/getting_started.html
