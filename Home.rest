@@ -13,6 +13,7 @@ Research
 * [[Inverse Reinforcement Learning]]
 * [[Visualization]]
 * [[Latex]]
+* [[Tools]]
 
 Maths
 =====
