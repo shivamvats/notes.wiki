@@ -10,6 +10,7 @@ Research
 * [[Multi-Representation Search]]
 * [[Multi-planner Search]]
 * [[POMDP]]
+* [[RL]]
 * [[Inverse Reinforcement Learning]]
 * [[Visualization]]
 * [[Latex]]
