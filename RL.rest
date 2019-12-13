@@ -1,0 +1,9 @@
+Resources
+---------
+
+1. garage_ : Implementations of many DRL algorithms.
+2. baselines_ : Efficient implementations of DRL algorithms.
+
+
+.. _garage : https://github.com/rlworkgroup/garage
+   _baselines : https://github.com/openai/baselines
