@@ -11,5 +11,5 @@ Tutorials
 
 .. _garage : https://github.com/rlworkgroup/garage
    _baselines : https://github.com/openai/baselines
-   _spinningup : https://spinningup.openai.com/en/latest/spinningup/rl_intro.html
+   _spinningup : https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html
 
