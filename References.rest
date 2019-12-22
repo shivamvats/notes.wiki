@@ -5,3 +5,5 @@
 3. **Conjugate Priors:** https://en.wikipedia.org/wiki/Conjugate_prior
 
 4. **Bayesian Inference:** https://personal.vu.nl/a.f.de.vos/primer/primer.pdf
+
+5. **Abstract DP:** http://web.mit.edu/dimitrib/www/abstractdp_MIT.html (Dropbox)
