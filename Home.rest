@@ -1,6 +1,6 @@
 |[[How to do Research]]|_____|[[Quotes]]|____|[[References]]|
 
-|[[Run-time Stats]]|
+|[[Run-time Stats]]|_____|[[Book Notes]]|
 
 Research
 ========
