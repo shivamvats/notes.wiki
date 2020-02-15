@@ -1,3 +1,8 @@
+Interesting Ideas
+-----------------
+
+1. Motivated-RL_, Peter Dayan
+
 Code
 -----
 
@@ -12,4 +17,5 @@ Tutorials
 .. _garage : https://github.com/rlworkgroup/garage
    _baselines : https://github.com/openai/baselines
    _spinningup : https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html
+   _Motivated-RL : https://pdfs.semanticscholar.org/9b73/ff2de1a8fde14e485ea587108de22c0dc7d3.pdf
 
