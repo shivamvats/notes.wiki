@@ -7,3 +7,7 @@
 4. **Bayesian Inference:** https://personal.vu.nl/a.f.de.vos/primer/primer.pdf
 
 5. **Abstract DP:** http://web.mit.edu/dimitrib/www/abstractdp_MIT.html (Dropbox)
+
+6. **Optimization and Optimal Control:** Borrelli (Dropbox)
+
+7. **Calculus of Variations and Optimal Control:** Liberzon (Dropbox)
