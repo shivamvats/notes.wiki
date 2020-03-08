@@ -11,3 +11,5 @@
 6. **Optimization and Optimal Control:** Borrelli (Dropbox)
 
 7. **Calculus of Variations and Optimal Control:** Liberzon (Dropbox)
+
+8. **Behavior-based Robotics:** - Ronald Arkin. A mine-field of references and good quotes.
