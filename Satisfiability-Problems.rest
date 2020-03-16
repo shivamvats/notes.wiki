@@ -8,6 +8,8 @@ Boolean Satisfiability (SAT)
 ----------------------------
 Also called the Propositional Satisfiability Problem. Given a **propositional-logic formula** or a boolean expression, decide whether the formula is satisfiable or not, i.e. whether some assignment of true/false to the logic variables exists that will make the formula true.
 
+* **Fluent:** An aspect of the problem that changes with time. It is a synonym of **state variable**. Eg: *Facing-East-0*, *Facing-East-1*, *Facing-East-t* etc.
+
 Satisfiability Modulo Theories (SMT)
 ------------------------------------
 
