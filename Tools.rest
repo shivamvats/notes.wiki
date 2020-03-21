@@ -4,3 +4,10 @@ C++
 1. **Linear Algebra:** xtensor_
 
 .. _xtensor : https://xtensor.readthedocs.io/en/latest/getting_started.html
+
+Python
+------
+
+1. **Utility:** autolab_core_
+
+.. _autolab_core: https://berkeleyautomation.github.io/autolab_core/index.html
