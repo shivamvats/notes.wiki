@@ -4,3 +4,4 @@ Hotkeys
 * **e** : Extrude a face
 * **i** : Inset a face
 * **z** : Toggle between wireframe view
+* **h** : Hide an object
