@@ -1,5 +1,14 @@
 Complexity arises out of interactions between simpler units. In robotics, it is often the case that the full problem is composed of multiple parts. Most often, there is no **one** solution to them all.
 
+Research Code
+-------------
+
+The objective of research code is wildly at variance with the goals of standard software design principles. The number one concern when writing research software should be **easy of changing things**. Some ground rules to achieve this:
+
+* Prefer interpreted languages (like Python) whenever you can. This can drastically shorten the *turnaround time* of a change.
+* If you have to use C/C++, forget object hiding, modularity etc. 
+* Use **struct** over class.
+
 Modularity
 ----------
 
