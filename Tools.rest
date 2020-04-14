@@ -16,3 +16,10 @@ Modelling
 ---------
 
 1. [[Blender]]
+
+Perception
+----------
+
+1. **Detectron:** detectron_
+
+.. _detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
