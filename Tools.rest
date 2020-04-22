@@ -20,6 +20,14 @@ Modelling
 Perception
 ----------
 
-1. **Detectron:** detectron_
+1. **_Detectron:** Facebook's library of deep learning models for perception.
 
-.. _detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
+.. detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
+
+Planning
+--------
+
+1. **_ikdb:** Kris Hauser's data-driven IK implementation. Trains a database of globally optimal IK solutions. At test time, it does k-NN and locally optimizes the solution.
+
+
+.. _ikdb: https://github.com/krishauser/ikdb
