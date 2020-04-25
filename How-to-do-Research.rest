@@ -1,3 +1,10 @@
+Resources
+=========
+
+1. John Schulman_
+
+.. _Schulman: http://joschu.net/blog/opinionated-guide-ml-research.html
+
 Steps
 =====
 
