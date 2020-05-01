@@ -1,8 +1,13 @@
+Fundamental Questions / Problems
+--------------------------------
+
+1. "The theoretical question of “whether model-free algorithms can be made sample efficient” is one of the most fundamental questions in RL, and remains unsolved even in the basic scenario with finitely many states and actions." - Bubeck-Jordan_
+
 Interesting Ideas
 -----------------
 
-1. Motivated-RL_, Peter Dayan
-2. Intrinsic-Motivation-And-RL_, Barto
+1. Motivated-RL_ Peter Dayan
+2. Intrinsic-Motivation-And-RL_ Barto
 
 Code
 -----
@@ -20,4 +25,5 @@ Tutorials
    _spinningup : https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html
    _Motivated-RL : https://pdfs.semanticscholar.org/9b73/ff2de1a8fde14e485ea587108de22c0dc7d3.pdf
    _Intrinsic-Motivation-And-RL : https://link.springer.com/chapter/10.1007/978-3-642-32375-1_2
+   _Bubeck-Jordan : https://arxiv.org/abs/1807.03765
 
