@@ -1,6 +1,8 @@
 Kinematics 
 ==========
 
+* ``[v w]' = J(q)q_dot``
+* ``q_dot = J_inv(q)[v w]'``
 
 
 Collision Model
