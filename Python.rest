@@ -1,0 +1,7 @@
+1. **Closure:** A nested function ( a function defined inside another) is a closure if it references/uses a variable from the outer scope. In such a case, the closure saves *references* to those variables. Note, this means that if the referenced variable changes, this is reflected in the closure.
+
+2. **Scoping Rules:** Python follows LEGB: Local -> Enclosing -> Global -> Built-in scoping. The smallest scope is a function. List comprehensions and generator expressions are internally implemented as functions, so they too have a scope. For details : LEGB_ and list-comprehensions_
+
+
+.. _LEGB : https://stackoverflow.com/questions/291978/short-description-of-the-scoping-rules
+   _list-comprehensions : https://stackoverflow.com/questions/13905741/accessing-class-variables-from-a-list-comprehension-in-the-class-definition
