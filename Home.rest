@@ -35,6 +35,7 @@ Computer Science
 * [[Design Patterns]]
 * [[CPP]]
 * [[CPP-STL]]
+* [[Python]]
 * [[Coding Style]]
 * [[Scipy Stack]]
 * [[Linux]]
