@@ -4,6 +4,12 @@ ROS
 1. rqt_plot_ : Live plots.
 2. PlotJuggler_ : Live plots
 
+Misc
+====
+
+1. idyll_ : Excellent for creating story-like presentations to explain concepts.
+
 
 .. _rqt_plot: http://wiki.ros.org/rqt_plot
 .. _PlotJuggler: https://github.com/facontidavide/PlotJuggler
+.. _idyll : https://idyll-lang.org/
