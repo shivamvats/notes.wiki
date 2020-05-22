@@ -55,5 +55,6 @@ Machine Learning
 
 * [[MLE and MAP]]
 * [[EM]]
+* [[Density Estimation]]
 * [[Dimensionality Reduction]]
 * [[Deep Learning]]
