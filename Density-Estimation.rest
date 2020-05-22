@@ -1,0 +1,12 @@
+Kernel Density Estimation
+-------------------------
+
+* Nearest-neighbour based approach
+* Takes in two parameters - a kernel function and a bandwidth
+* Given an input, it computes its density by summing contributions from every point in its training data. Each contribution is computed by applying the kernel on the distance of the input from every a point scaled by the bandwidth.
+* Low bandwidth leads to greater weight to nearby points but high variance. High bandwidth leads to smooth density function but high bias.
+
+Details_
+
+
+.. _Details :  https://scikit-learn.org/0.22/modules/density.html#kernel-density
