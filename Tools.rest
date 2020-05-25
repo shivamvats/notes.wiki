@@ -32,3 +32,10 @@ Planning
 
 .. _ikdb: https://github.com/krishauser/ikdb
 .. _force_control: https://github.com/yifan-hou/force_control
+
+Machine Learning
+----------------
+
+1. reinforcement-learning_ : Policy Iteration and Value Iteration in Python
+
+.. _reinforcement-learning : https://github.com/dennybritz/reinforcement-learning/tree/master/DP
