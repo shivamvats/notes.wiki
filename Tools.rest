@@ -29,9 +29,11 @@ Planning
 
 1. ikdb_: Kris Hauser's data-driven IK implementation. Trains a database of globally optimal IK solutions. At test time, it does k-NN and locally optimizes the solution.
 2. force_control_: Yifan Hou's implementation
+3. dmpbbo_ : Implementations of DMP and black-box optimization.
 
 .. _ikdb: https://github.com/krishauser/ikdb
 .. _force_control: https://github.com/yifan-hou/force_control
+.. _dmpbbo : https://github.com/stulp/dmpbbo
 
 Machine Learning
 ----------------
