@@ -15,6 +15,7 @@ Code
 
 1. garage_ : Implementations of many DRL algorithms.
 2. baselines_ : Efficient implementations of DRL algorithms.
+3. acme_ : Deepmind' library of reinforcement learning components and agents
 
 Tutorials
 ---------
@@ -35,7 +36,7 @@ Algorithms
 .. _Motivated-RL : https://pdfs.semanticscholar.org/9b73/ff2de1a8fde14e485ea587108de22c0dc7d3.pdf
 .. _Intrinsic-Motivation-And-RL : https://link.springer.com/chapter/10.1007/978-3-642-32375-1_2
 .. _Bubeck-Jordan : https://arxiv.org/abs/1807.03765
-
+.. _acme : https://github.com/deepmind/acme
 
 .. _Kroemer-Peters : https://papers.nips.cc/paper/4182-a-non-parametric-approach-to-dynamic-programming
 
