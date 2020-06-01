@@ -27,12 +27,15 @@ Algorithms
 1. **Policy Iteration:** Loop: 
       1. Policy Evaluation (compute its value function) 
       2. Improve the value function and compute its policy.
+2. **REPS:** Relative Entropy Policy Search
 
 .. _garage : https://github.com/rlworkgroup/garage
-   _baselines : https://github.com/openai/baselines
-   _spinningup : https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html
-   _Motivated-RL : https://pdfs.semanticscholar.org/9b73/ff2de1a8fde14e485ea587108de22c0dc7d3.pdf
-   _Intrinsic-Motivation-And-RL : https://link.springer.com/chapter/10.1007/978-3-642-32375-1_2
-   _Bubeck-Jordan : https://arxiv.org/abs/1807.03765
+.. _baselines : https://github.com/openai/baselines
+.. _spinningup : https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html
+.. _Motivated-RL : https://pdfs.semanticscholar.org/9b73/ff2de1a8fde14e485ea587108de22c0dc7d3.pdf
+.. _Intrinsic-Motivation-And-RL : https://link.springer.com/chapter/10.1007/978-3-642-32375-1_2
+.. _Bubeck-Jordan : https://arxiv.org/abs/1807.03765
+
+
 .. _Kroemer-Peters : https://papers.nips.cc/paper/4182-a-non-parametric-approach-to-dynamic-programming
 
