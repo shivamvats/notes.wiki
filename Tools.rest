@@ -41,3 +41,10 @@ Machine Learning
 1. reinforcement-learning_ : Policy Iteration and Value Iteration in Python
 
 .. _reinforcement-learning : https://github.com/dennybritz/reinforcement-learning/tree/master/DP
+
+Optimization
+------------
+
+1. blackbox_ : Parallel optimization of expensive black-box functions
+
+.. _blackbox : https://github.com/paulknysh/blackbox 
