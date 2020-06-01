@@ -20,6 +20,13 @@ Tutorials
 
 1. spinningup_ : Tutorial + code. Good intermediate level resource that focusses on the core RL algorithms.
 
+Algorithms
+-----------
+
+1. **Policy Iteration:** Loop: 
+      1. Policy Evaluation (compute its value function) 
+      2. Improve the value function and compute its policy.
+
 .. _garage : https://github.com/rlworkgroup/garage
    _baselines : https://github.com/openai/baselines
    _spinningup : https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html
