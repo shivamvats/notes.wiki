@@ -2,6 +2,7 @@ Fundamental Questions / Problems
 --------------------------------
 
 1. "The theoretical question of “whether model-free algorithms can be made sample efficient” is one of the most fundamental questions in RL, and remains unsolved even in the basic scenario with finitely many states and actions." - Bubeck-Jordan_
+2. "The main bottleneck in policy iteration is the computation of the value function for a given policy. Using the Bellman equation, only two classes of problems have been solved exactly: tabular discrete state and action problems as well as LQRs. The exact computation of the value function remains an open problem for most systems with continuous state spaces." - Kroemer-Peters_
 
 Interesting Ideas
 -----------------
@@ -33,4 +34,5 @@ Algorithms
    _Motivated-RL : https://pdfs.semanticscholar.org/9b73/ff2de1a8fde14e485ea587108de22c0dc7d3.pdf
    _Intrinsic-Motivation-And-RL : https://link.springer.com/chapter/10.1007/978-3-642-32375-1_2
    _Bubeck-Jordan : https://arxiv.org/abs/1807.03765
+.. _Kroemer-Peters : https://papers.nips.cc/paper/4182-a-non-parametric-approach-to-dynamic-programming
 
