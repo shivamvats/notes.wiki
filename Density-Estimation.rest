@@ -6,7 +6,16 @@ Kernel Density Estimation
 * Given an input, it computes its density by summing contributions from every point in its training data. Each contribution is computed by applying the kernel on the distance of the input from every a point scaled by the bandwidth.
 * Low bandwidth leads to greater weight to nearby points but high variance. High bandwidth leads to smooth density function but high bias.
 
-Details_
+details1_
+
+.. _details1 :  https://scikit-learn.org/0.22/modules/density.html#kernel-density
+
+CDF Estimation
+--------------
+
+Use the Empirical Distribution (frequentist approach). Basically assign probability mass `1/n` at every point and use the resulting step-function CDF as the estimate. This empirical CDF is guaranteed to converge to the true CDF exponentially fast in the number of data-points, i.e., the probability that max error between these two distributions is greater that `epsilon` goes down exponentially fast in `n`. 
+
+details2_
 
 
-.. _Details :  https://scikit-learn.org/0.22/modules/density.html#kernel-density
+.. _details2 : https://en.wikipedia.org/wiki/Empirical_distribution_function
