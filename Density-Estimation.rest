@@ -13,7 +13,7 @@ details1_
 CDF Estimation
 --------------
 
-Use the Empirical Distribution (frequentist approach). Basically assign probability mass `1/n` at every point and use the resulting step-function CDF as the estimate. This empirical CDF is guaranteed to converge to the true CDF exponentially fast in the number of data-points, i.e., the probability that max error between these two distributions is greater that `epsilon` goes down exponentially fast in `n`. 
+Estimating the CDF is *easy*. Use the Empirical Distribution (frequentist approach). Basically assign probability mass `1/n` at every point and use the resulting step-function CDF as the estimate. This empirical CDF is guaranteed to converge to the true CDF exponentially fast in the number of data-points, i.e., the probability that max error between these two distributions is greater that `epsilon` goes down exponentially fast in `n`. 
 
 details2_
 
