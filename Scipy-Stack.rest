@@ -12,12 +12,7 @@ and you want to divide the first row by 10 and the second by 1. Ideally, you wou
 
 But that is clearly not what we want. To achieve that, we need to transpose A and make it (3, 2) and transpose the result, i.e. ``(A.T/d).T``.
 
-matmul vs dot
--------------
-
-For N-d matrices, where N > 2, they are defined differently!!
-
-Check out Stackoverflow_ .
+**matmul vs dot:** For N-d matrices, where N > 2, they are defined differently!! Check out Stackoverflow_ .
 
 **stack:** Joins a sequence of arrays along a new axis (the dimensionality of the resulting array is larger).
 
@@ -41,6 +36,7 @@ B = np.pad(A, ((1,1), (1,1)), 'constant')
 ```
 This pads A with `0's` on the boundary of the 2D array.
 
+**slicing:** Numpy does not check bounds when slicing an array. Even when the indices are completely out of bounds, it just returns an empty array and does not raise an error.
 
 Fancy Indexing
 --------------
