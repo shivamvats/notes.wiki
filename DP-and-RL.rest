@@ -7,6 +7,12 @@ Fundamental Questions / Problems
 Algorithms
 -----------
 
+============= =============
+ Model-based     Model-free      
+============= =============
+  RTDP           Q-learning       
+============= =============
+
 1. **Policy Iteration:** Loop: 
       1. Policy Evaluation (compute its value function) 
       2. Improve the value function and compute its policy.
