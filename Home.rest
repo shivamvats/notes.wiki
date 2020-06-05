@@ -27,6 +27,7 @@ Maths
 Computer Science
 ================
 
+* [[Algorithma]]
 * [[Information Theory]]
 * [[OS]]
 * [[Multithreading]]
