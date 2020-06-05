@@ -2,6 +2,9 @@
 
 2. **Scoping Rules:** Python follows LEGB: Local -> Enclosing -> Global -> Built-in scoping. The smallest scope is a function. List comprehensions and generator expressions are internally implemented as functions, so they too have a scope. For details : LEGB_ and list-comprehensions_
 
+3. **== vs is:** The difference is basically ``equality`` vs ``identity``. The ``is`` operator checks if LHS is the same object as the RHS (i.e. same memory address). ``==`` defaults to ``is``, but is usually overloaded to compare values. For examples, ``a, b = [1, 2], [1, 2]``. ``a == b`` but ``a is not b``.
+
+4. **None:** ``None`` is a singleton object. Hence, ``is`` operator works just fine.
 
 .. _LEGB : https://stackoverflow.com/questions/291978/short-description-of-the-scoping-rules
    _list-comprehensions : https://stackoverflow.com/questions/13905741/accessing-class-variables-from-a-list-comprehension-in-the-class-definition
