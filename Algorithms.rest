@@ -1,0 +1,10 @@
+Graph Search
+============
+
+Shortest Path
+-------------
+
+1. **Positive weights, infinite graph:** Dijkstra, A*, etc
+2. **Negative weights, loop-free, finite graph:**  Bellman-Ford
+3. **Negative weights, loopy/infinite graph:** Not solvable
+4. **All pairs:** Floyd-Warshall
