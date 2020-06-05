@@ -1,3 +1,13 @@
+Continuous Optimization
+=======================
+
+**Convex Functions:** Most well-developed theory and tools.
+
+Discrete Optimization
+=====================
+
+**Submodular Functions:** Plays a similar role in discrete optimization as convexity plays in continuous optimization. Let ``V`` be a set of points, then the domain is the power-set of V. A function ``F`` defined on this power-set is modular if ``F(S U a) >= F(T U a)`` for all ``S < T`` and ``a in V \ T``. i.e. if you have less to begin with (S), then you gain more from something new. Example, `sensor-coverage`: if a region is already well covered with sensors, then adding another sensor has lower return than adding one to a region with fewer sensors.
+
 Constrained Optimization
 ========================
 
