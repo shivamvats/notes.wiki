@@ -8,3 +8,7 @@ Shortest Path
 2. **Negative weights, loop-free, finite graph:**  Bellman-Ford
 3. **Negative weights, loopy/infinite graph:** Not solvable
 4. **All pairs:** Floyd-Warshall
+
+implementations_
+
+.. _implementations : http://www.cs.yale.edu/homes/aspnes/pinewiki/ShortestPath.html?highlight=%28CategoryProgrammingNotes%29
