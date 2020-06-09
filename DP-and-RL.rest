@@ -30,8 +30,9 @@ Code
 -----
 
 1. garage_ : Implementations of many DRL algorithms.
-2. baselines_ : Efficient implementations of DRL algorithms.
-3. acme_ : Deepmind' library of reinforcement learning components and agents
+2. stable-baselines_ : RL baselines but better.
+3. baselines_ : Efficient implementations of DRL algorithms.
+4. acme_ : Deepmind' library of reinforcement learning components and agents
 
 Tutorials
 ---------
@@ -40,6 +41,7 @@ Tutorials
 
 
 .. _garage : https://github.com/rlworkgroup/garage
+.. _stable-baselines : https://github.com/DLR-RM/stable-baselines3
 .. _baselines : https://github.com/openai/baselines
 .. _spinningup : https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html
 .. _Motivated-RL : https://pdfs.semanticscholar.org/9b73/ff2de1a8fde14e485ea587108de22c0dc7d3.pdf
