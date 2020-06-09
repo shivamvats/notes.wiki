@@ -39,8 +39,10 @@ Machine Learning
 ----------------
 
 1. reinforcement-learning_ : Policy Iteration and Value Iteration in Python
+2. ray_ : Framework to build and run distributed applications. Comes packaged with a RL library and a hyperparameter tuning library.
 
 .. _reinforcement-learning : https://github.com/dennybritz/reinforcement-learning/tree/master/DP
+.. _ray : https://github.com/ray-project/ray
 
 Optimization
 ------------
