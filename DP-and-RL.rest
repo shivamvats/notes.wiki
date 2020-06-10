@@ -5,6 +5,16 @@ Fundamental Questions / Problems
 2. "A major drawback of dynamic programming is that it requires the so-called transition probabilities of the system. These probabilities are often hard to obtain for complex and large-scale systems. Hence, a computational challenge created by real-world problems is to evaluate the value function without having to compute the transition functions." - Gosavi
 3. "The main bottleneck in policy iteration is the computation of the value function for a given policy. Using the Bellman equation, only two classes of problems have been solved exactly: tabular discrete state and action problems as well as LQRs. The exact computation of the value function remains an open problem for most systems with continuous state spaces." - Kroemer-Peters_
 
+Divisions
+---------
+
+Model
+~~~~~
+
+1. **Model-based:** I need the transition-probability model before I can efficiently compute the value function using DP. If I have a simulator, I will first build a model and then learn the policy. But computing transition probabilities for a complex system is hard :( . Eg: Policy Iteration, Value Iteration.
+2. **Model-building:** I want to use the transition probabilities too but I won't wait until they are computed. I have access to a simulator which I will use to build a transition probability model during run-time. And as I do that, I will also update my value function/policy using these partially build models. Eg: RTDP.
+3. **Model-free:** Who gives about a model? I have an efficient simulator which I will use to directly estimate the policy / value function. But as you would guess, these estimates can be unstable :( . Eg: Q-learning, Policy-gradient algorithms.
+
 Algorithms
 -----------
 
