@@ -28,7 +28,8 @@ Algorithms
       1. Policy Evaluation (compute its value function): This is a **linear** operation as we don't have to take 
          min/max because we are following a policy. This lets us do linear programming to compute the exact 
          value function (if small state space) or do value iteration (if big state space) , etc.
-      2. Policy Improvement: Improve the value function and compute its policy. 
+      2. Policy Improvement: Improve the policy by one-step look-ahead of the value function and compute the 
+         resulting  policy. 
     This is much faster than Value Iteration in practice.
 2. **REPS:** Relative Entropy Policy Search
 3. **Q-learning:** Model-free version of RTDP.
