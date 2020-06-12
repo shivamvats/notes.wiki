@@ -9,3 +9,10 @@ Cons
 1. It discretizes the trajectory into a set of *n* waypoints. The RKHS_ paper improves upon this.
 
 .. _RKHS: https://arxiv.org/abs/1601.03648
+
+Resources
+---------
+
+1. Matthew-Kelly_ : Amazing set of tutorials
+
+.. _Matthew-Kelly: http://www.matthewpeterkelly.com/tutorials/trajectoryOptimization/index.html?fbclid=IwAR1If4fUXXvuZ8ylxRTtbo1dLLNR3vz16c6TodAtF_PPyfmKC2xJCUxS1Xw
