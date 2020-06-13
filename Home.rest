@@ -26,6 +26,22 @@ Maths
 * [[Gradient Descent]]
 * [[Lagrange Multipliers]]
 
+Machine Learning
+================
+
+* [[MLE and MAP]]
+* [[EM]]
+* [[Density Estimation]]
+* [[Dimensionality Reduction]]
+* [[Deep Learning]]
+
+Robotics
+========
+
+* [[ROS]]
+* [[Manipulation]]
+* [[Trajectory Optimization]]
+ 
 Computer Science
 ================
 
@@ -45,19 +61,3 @@ Computer Science
 * [[bash]]
 * [[CMake]]
 * [[tmux]]
-
-Robotics
-========
-
-* [[ROS]]
-* [[Manipulation]]
-* [[Trajectory Optimization]]
- 
-Machine Learning
-================
-
-* [[MLE and MAP]]
-* [[EM]]
-* [[Density Estimation]]
-* [[Dimensionality Reduction]]
-* [[Deep Learning]]
