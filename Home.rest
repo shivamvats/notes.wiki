@@ -10,6 +10,7 @@ Research
 * [[Multi-Representation Search]]
 * [[Multi-planner Search]]
 * [[POMDP]]
+* [[Multi-Armed Bandits]]
 * [[DP and RL]]
 * [[Inverse Reinforcement Learning]]
 * [[Visualization]]
