@@ -3,9 +3,11 @@ Vanilla
 
 1. Upper Confidence Bound (UCB_): *"Optimism in the face of uncertainty"*. Provides best-in-class regret for the stochastic setting.
 
-2. Thompson Sampling (TS): *or Posterior Sampling or Probability Matching* Competes with UCB in performance.
+2. Bayesian UCB : UCB assumes no prior on the reward distribution and hence has to depend on the Hoeffding inequality to compute the confidence interval. However, if we have some prior knowledge about the reward distribution (say, that it is Gaussian), then we can compute much tighter confidence intervals.
 
-3. EXP3_ : *Exponential weights for exploration and exploitation*. Provides best-in-class regret for the adversarial setting (hence is randomized).
+3. Thompson Sampling (TS): *or Posterior Sampling or Probability Matching* Competes with UCB in performance.
+
+4. EXP3_ : *Exponential weights for exploration and exploitation*. Provides best-in-class regret for the adversarial setting (hence is randomized).
 
 .. _UCB : https://banditalgs.com/2016/09/18/the-upper-confidence-bound-algorithm/
 .. _EXP3 : https://jeremykun.com/2013/11/08/adversarial-bandits-and-the-exp3-algorithm/
