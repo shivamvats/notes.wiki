@@ -1,0 +1,14 @@
+Vanilla
+=======
+
+1. Upper Confidence Bound (UCB): *"Optimism in the face of uncertainty"*.
+
+2. Thompson Sampling (TS): *or Posterior Sampling or Probability Matching*
+
+
+Dynamic
+=======
+
+1. Dynamic Thompson Sampling
+
+- Details in writings
