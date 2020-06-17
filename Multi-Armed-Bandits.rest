@@ -1,11 +1,14 @@
 Vanilla
 =======
 
-1. Upper Confidence Bound (UCB): *"Optimism in the face of uncertainty"*.
+1. Upper Confidence Bound (UCB_): *"Optimism in the face of uncertainty"*. Provides best-in-class regret for the stochastic setting.
 
-2. Thompson Sampling (TS): *or Posterior Sampling or Probability Matching*
+2. Thompson Sampling (TS): *or Posterior Sampling or Probability Matching* Competes with UCB in performance.
 
+3. EXP3_ : *Exponential weights for exploration and exploitation*. Provides best-in-class regret for the adversarial setting (hence is randomized).
 
+.. _UCB : https://banditalgs.com/2016/09/18/the-upper-confidence-bound-algorithm/
+.. _EXP3 : https://jeremykun.com/2013/11/08/adversarial-bandits-and-the-exp3-algorithm/
 Dynamic
 =======
 
