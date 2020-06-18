@@ -1,6 +1,7 @@
 * **Isotonic Regression:** fit a monotonically increasing line to data. 
 * **Riemann-Stieltjes Integration in Probability theory:** The Riemann-Stieltjes integral generalizes the concept of the Riemann integral and allows for integration with respect to a cumulative distribution function that isn't continuous. details1_
 * **Borel Paradox:** The concept of conditional probability distribution for continuous random variables is not very intuitive. This paradox shows that conditional density functions need not be invariant under coordinate transformations. details2_
+* **Zero-sum Stochastic Game:** is a model general model than the MDP. 
 
 .. _details1 : https://math.stackexchange.com/questions/380785/what-does-it-mean-to-integrate-with-respect-to-the-distribution-function
 .. _details2: https://en.wikipedia.org/wiki/Borel%E2%80%93Kolmogorov_paradox
