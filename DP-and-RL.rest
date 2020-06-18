@@ -8,21 +8,41 @@ Fundamental Questions / Problems
 Divisions
 ---------
 
+RL algorithms have to deal with two problems:
+
+1. **Unknown Model:** The most useful form of a model is the ``transition probability model``, but this is almost never known. If the domain is such that we can get a lot of samples, then this transition model can be estimated accurately a priori. If that is not possible, then we can do the same if we have access to a cheap simulator and the problem space ``S x A`` is not too large. If neither is possible, then we need to think of what Gosavi calls ``model-building`` algorithms that incrementally improve their model (transition or otherwise) while computing optimal policies.
+
+2. **Unknown Policy:** If the transition model is accurately known, then we can simply use Value or Policy Iteration. This is usually not the case, and depending on choices made to solve ``1``, an appropriate algorithm is chosen to compute the policy.
+
 Model
 ~~~~~
 
 1. **Model-based:** I need the transition-probability model before I can efficiently compute the value function using DP. If I have a simulator, I will first build a model and then learn the policy. But computing transition probabilities for a complex system is hard :( . Eg: Policy Iteration, Value Iteration.
-2. **Model-building:** I want to use the transition probabilities too but I won't wait until they are computed. I have access to a simulator which I will use to build a transition probability model during run-time. And as I do that, I will also update my value function/policy using these partially build models. Eg: RTDP.
+2. **Model-building:** I want to use the transition probabilities too but I won't wait until they are computed. I have access to a simulator which I will use to build a transition probability model during run-time. And as I do that, I will also update my value function/policy using these partially build models. Eg: R-MAX, MBIE, RTDP.
 3. **Model-free:** Who gives about a model? I have an efficient simulator which I will use to directly estimate the policy / value function. But as you would guess, these estimates can be unstable :( . Eg: Q-learning, Policy-gradient algorithms.
+
+
+Simulators
+----------
+
+Researchers often spend a lot of efforts in building simplified simulators that allow them to get more samples. For example, Physics simulators. However, note that this still does not give us the transition model, which is what we want. It only makes it easier to compute the transition model or allows the use of model-free algorithms. The term ``model-free`` is hence misleading. Because on most hard problems, they do need access to a simplified and cheaper simulator or model.
+
+What should we do if we don't have a simulator or it is expensive?
+
+Irrespective of whether we use model-based or model-free algorithms, there is value in learning/constructing a ``simulator``.
 
 Algorithms
 -----------
+
 
 ============= =============
  Model-based     Model-free      
 ============= =============
   RTDP           Q-learning       
 ============= =============
+
+Policy Search
+--------------
 
 1. **Policy Iteration:** Start with some policy and then loop until convergence: 
       1. Policy Evaluation (compute its value function): This is a **linear** operation as we don't have to take 
@@ -32,8 +52,15 @@ Algorithms
          resulting  policy. 
     This is much faster than Value Iteration in practice.
 2. **REPS:** Relative Entropy Policy Search
-3. **Q-learning:** Model-free version of RTDP. Updates Q value by computing the error between predicted Q-value and observed Q-value. The observed Q-value is computed as ``r + max Q(s',a')``, where the max is over all possible actions that can be taken from ``s'``. Q-learning learns the optimal policy directly.
-4. **SARSA:** A more conservative and on-policy variation of Q-learning. Updates Q value by computing the error between predicted Q-value and observed Q-value. The observed Q-value is computed as ``r + Q(s',a')``, where ``a'`` is the second action taken. SARSA learns a sub-optimal policy. To learn an optimal policy, random actions for exploration need to decay.
+
+Value Function 
+---------------
+
+Model-free
+~~~~~~~~~~~
+
+1. **Q-learning:** Model-free version of RTDP. Updates Q value by computing the error between predicted Q-value and observed Q-value. The observed Q-value is computed as ``r + max Q(s',a')``, where the max is over all possible actions that can be taken from ``s'``. Q-learning learns the optimal policy directly.
+2. **SARSA:** A more conservative and on-policy variation of Q-learning. Updates Q value by computing the error between predicted Q-value and observed Q-value. The observed Q-value is computed as ``r + Q(s',a')``, where ``a'`` is the second action taken. SARSA learns a sub-optimal policy. To learn an optimal policy, random actions for exploration need to decay.
 
 Interesting Ideas
 -----------------
