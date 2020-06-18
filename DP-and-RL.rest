@@ -32,7 +32,8 @@ Algorithms
          resulting  policy. 
     This is much faster than Value Iteration in practice.
 2. **REPS:** Relative Entropy Policy Search
-3. **Q-learning:** Model-free version of RTDP.
+3. **Q-learning:** Model-free version of RTDP. Updates Q value by computing the error between predicted Q-value and observed Q-value. The observed Q-value is computed as ``r + max Q(s',a')``, where the max is over all possible actions that can be taken from ``s'``. 
+4. **SARSA:** A more conservative and on-policy variation of Q-learning. Updates Q value by computing the error between predicted Q-value and observed Q-value. The observed Q-value is computed as ``r + Q(s',a')``, where ``a'`` is the second action taken. T
 
 Interesting Ideas
 -----------------
