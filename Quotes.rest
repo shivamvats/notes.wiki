@@ -9,6 +9,8 @@ Aphorisms
 
 4. "The reasonable man adapts himself to the world: the unreasonable one persists in trying to adapt the world to himself. Therefore all progress depends on the unreasonable man." - George Bernard Shaw
 
+5. “The more something threatens your identity, the more you will avoid it.” - Manson's law of avoidance
+
 ===
 
 1. "The curse of dimensionality" - Bellman
