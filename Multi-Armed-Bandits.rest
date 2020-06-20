@@ -1,3 +1,6 @@
+
+- Details in ``writings``
+
 Vanilla
 =======
 
@@ -16,4 +19,14 @@ Dynamic
 
 1. Dynamic Thompson Sampling
 
-- Details in writings
+Contextual 
+==========
+
+Finitely Many Contexts
+----------------------
+
+**Poor Man's Strategy:** Assign a bandit to each context. Worst case regret is ``R_n = sqrt(n|A||C|)``, where ``A`` is the action space and ``C`` is space of contexts.
+
+But this is bad. We need to assume more structure.
+
+**Linear Reward Model:** Assume that the reward is a linear function of features ``F(c, k)``, where ``F`` is the feature map, ``c`` is a context and ``k`` is an action. 
