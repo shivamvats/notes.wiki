@@ -29,4 +29,6 @@ Finitely Many Contexts
 
 But this is bad. We need to assume more structure.
 
-**Linear Reward Model:** Assume that the reward is a linear function of features ``F(c, k)``, where ``F`` is the feature map, ``c`` is a context and ``k`` is an action. 
+**Linear Reward Model:** Assume that the reward is a linear function of features ``F(c, k)``, where ``F`` is the feature map, ``c`` is a context and ``k`` is an action. Csabas-slides_
+
+.. _Csabas-slides : https://tor-lattimore.com/downloads/talks/2018/aaai/linear-bandits.pdf
