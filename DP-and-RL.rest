@@ -75,6 +75,7 @@ Code
 2. stable-baselines_ : RL baselines but better.
 3. baselines_ : Efficient implementations of DRL algorithms.
 4. acme_ : Deepmind' library of reinforcement learning components and agents
+5. coach_ : Intel's RL framework
 
 Tutorials
 ---------
@@ -90,5 +91,6 @@ Tutorials
 .. _Intrinsic-Motivation-And-RL : https://link.springer.com/chapter/10.1007/978-3-642-32375-1_2
 .. _Bubeck-Jordan : https://arxiv.org/abs/1807.03765
 .. _acme : https://github.com/deepmind/acme
+.. _coach : https://nervanasystems.github.io/coach/features/algorithms.html
 .. _Kroemer-Peters : https://papers.nips.cc/paper/4182-a-non-parametric-approach-to-dynamic-programming
 
