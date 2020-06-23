@@ -20,3 +20,10 @@ If the objective is quadratic in the design variables and the constraints are li
 One way to solve such problems is by using the method of **Lagrange multipliers**, in which the objective is modified through the addition of terms that describe the constraints.
 
 More details: http://people.duke.edu/~hpgavin/cee201/LagrangeMultipliers.pdf
+
+Tools
+======
+
+1. SNOPT_ : General purpose program for solving constrained optimization problems- linear, quadratic and non-linear. Can be used via C and MATLAB.
+
+.. _SNOPT : https://web.stanford.edu/group/SOL/snopt.htm
