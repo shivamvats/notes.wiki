@@ -16,9 +16,13 @@ DL
 ==
 
 1 . [Population Based Training of Neural Networks](https://arxiv.org/abs/1711.09846) (Deepmind):
-  * Given a fixed computational budget, this paper formulates the problem of finding the best hyperparameters as a resource allocation problem.
-  * Instead of spending all the budget on a fixed setting, they optimize for a schedule of hyperparameter settings to maximize performance.
-  * **Key Question:** The learning behaviour of neural networks are often highly non-linear. How do you predict their future behavior based on their past?
+  * **Problem:** Hyperparameter tuning is resource intensive. Prior works make use of MAB, random search, grid search etc. The main drawback is that they are either sequential or if they are parallelized, no information is shared.
+  * **Questions:** The learning behaviour of neural networks are often highly non-linear. How do you predict their future behavior based on their past?
+  * This paper formulates this problem as a mix of genetic algorithms and random search.
+  * Instead of spending all the budget on a fixed hyper-parameter setting, they optimize for a schedule of hyperparameter settings to maximize performance.
+  * Different models are run in parallel. Once a model is deemed ready, its weights are replaced with the best performing weights (genetic) and slightly perturbed (random search).
+  * **Results:** The approach shows improved performance on a wide variety of DL and RL benchmarks compared to grid and random search.
+  * **Answers:** They simply wait for a certain number of time-steps or until gradient based learning has happened before exploring/exploiting.
 
 Optimization
 ============
