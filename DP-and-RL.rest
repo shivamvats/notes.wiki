@@ -76,6 +76,7 @@ Code
 3. baselines_ : Efficient implementations of DRL algorithms.
 4. acme_ : Deepmind' library of reinforcement learning components and agents
 5. coach_ : Intel's RL framework
+6. pymdptoolbox_ : Solvers for discrete MDP.
 
 Tutorials
 ---------
@@ -92,5 +93,6 @@ Tutorials
 .. _Bubeck-Jordan : https://arxiv.org/abs/1807.03765
 .. _acme : https://github.com/deepmind/acme
 .. _coach : https://nervanasystems.github.io/coach/features/algorithms.html
+.. _pymdptoolbox : https://github.com/sawcordwell/pymdptoolbox
 .. _Kroemer-Peters : https://papers.nips.cc/paper/4182-a-non-parametric-approach-to-dynamic-programming
 
