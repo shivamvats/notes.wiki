@@ -13,3 +13,7 @@
 7. **Calculus of Variations and Optimal Control:** Liberzon (Dropbox)
 
 8. **Behavior-based Robotics:** - Ronald Arkin. A mine-field of references and good quotes.
+
+9. Deepmind's AI Reading-List_
+
+.. Reading-List : https://storage.googleapis.com/deepmind-media/research/New_AtHomeWithAI%20resources.pdf
