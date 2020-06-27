@@ -21,7 +21,6 @@ Model
 2. **Model-building:** I want to use the transition probabilities too but I won't wait until they are computed. I have access to a simulator which I will use to build a transition probability model during run-time. And as I do that, I will also update my value function/policy using these partially build models. Eg: R-MAX, MBIE, RTDP.
 3. **Model-free:** Who gives about a model? I have an efficient simulator which I will use to directly estimate the policy / value function. But as you would guess, these estimates can be unstable :( . Eg: Q-learning, Policy-gradient algorithms.
 
-
 Simulators
 ----------
 
@@ -33,7 +32,6 @@ Irrespective of whether we use model-based or model-free algorithms, there is va
 
 Algorithms
 -----------
-
 
 ============= =============
  Model-based     Model-free      
@@ -62,13 +60,14 @@ Model-free
 1. **Q-learning:** Model-free version of RTDP. Updates Q value by computing the error between predicted Q-value and observed Q-value. The observed Q-value is computed as ``r + max Q(s',a')``, where the max is over all possible actions that can be taken from ``s'``. Q-learning learns the optimal policy directly.
 2. **SARSA:** A more conservative and on-policy variation of Q-learning. Updates Q value by computing the error between predicted Q-value and observed Q-value. The observed Q-value is computed as ``r + Q(s',a')``, where ``a'`` is the second action taken. SARSA learns a sub-optimal policy. To learn an optimal policy, random actions for exploration need to decay.
 
-DRL
-----
+Continuous Spaces
+~~~~~~~~~~~~~~~~~
 
-1. QT-Opt_ : Self-supervised vision-based RL algorithm that learns a neural-network based Q function for real-world grasping.
+1. **Fitted VI:** Represent the value function with a function approximator and train it using supervised learning. Checkout Sergey's slides : vi-slides_ and Chi Jin's results on linear approximation.
+2. QT-Opt_ : Self-supervised vision-based RL algorithm that learns a neural-network based Q function for real-world grasping.
 
 .. _QT-Opt : https://arxiv.org/pdf/1806.10293.pdf
-
+.. _vi-slides : http://rail.eecs.berkeley.edu/deeprlcourse-fa17/f17docs/lecture_6_value_functions.pdf
 Interesting Ideas
 -----------------
 
