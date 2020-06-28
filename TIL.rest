@@ -3,6 +3,7 @@
 * **Borel Paradox:** The concept of conditional probability distribution for continuous random variables is not very intuitive. This paradox shows that conditional density functions need not be invariant under coordinate transformations. details2_
 * **Zero-sum Stochastic Game:** is a model general model than the MDP. 
 * If you want to get reasonably good at something, deconstruct it and spend 20 hours on it distraction free.
+* Being distracted is just a symptom. The root cause is over-stimulation of the brain. To enjoy the little joys of life and self-improvement, remove sources of stimulation from your life.
 
 .. _details1 : https://math.stackexchange.com/questions/380785/what-does-it-mean-to-integrate-with-respect-to-the-distribution-function
 .. _details2: https://en.wikipedia.org/wiki/Borel%E2%80%93Kolmogorov_paradox
