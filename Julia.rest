@@ -1,0 +1,9 @@
+Features
+---------
+
+1. Julia optimizes functions. For speed, always encapsulate operations in a function.
+2. For loops are as fast as vectorization.
+3. Julia supports native parallelization.
+4. It is very good at linear algebra.
+5. Can call ``C`` functions using ``ccall`` and ``Python`` functions using ``PyCall``.
+6. **Multiple Dispatch:** Julia supports multiple dispatch. Effectively this means that I can overload functions (something I can't do in Python). Note, that statically types languages like C++ can support function overloading without multiple dispatch if the object type is known at compile time. That is, even though I can overload functions in C++, the function to be called is determined at compile time. If I want the function to be selected based on the run-time type of the arguments (definition of dynamic dispatch), for example, child class passed as base class pointer, only single dispatch is supported. This is implemented using ``virtual`` methods of a class, where the method to be called is chosen based on the run-time type of the class.
