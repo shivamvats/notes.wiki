@@ -16,4 +16,7 @@
 
 9. Deepmind's AI Reading-List_
 
-.. Reading-List : https://storage.googleapis.com/deepmind-media/research/New_AtHomeWithAI%20resources.pdf
+10. Manuel Blum's advice_ to graduate students.
+
+.. _Reading-List : https://storage.googleapis.com/deepmind-media/research/New_AtHomeWithAI%20resources.pdf
+.. _advice : https://www.cs.cmu.edu/~mblum/research/pdf/grad.html
