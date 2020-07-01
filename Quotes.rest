@@ -14,6 +14,7 @@ Aphorisms
 6. "If someone does something better than you, don't waste your time. Never compete." - Marvin Minsky
 
 7. "Nothing motivates me quite as much as fear." - James Maynard
+
 ===
 
 1. "The curse of dimensionality" - Bellman
