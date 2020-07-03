@@ -12,6 +12,7 @@ Research
 * [[POMDP]]
 * [[Multi-Armed Bandits]]
 * [[DP and RL]]
+* [[Mechanics]]
 * [[Inverse Reinforcement Learning]]
 * [[Visualization]]
 * [[Latex]]
