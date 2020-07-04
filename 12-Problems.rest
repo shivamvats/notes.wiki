@@ -1,0 +1,1 @@
+1. **Potential of Robotics:** Most of robotics research is either focused on niche applications like space exploration and deep sea exploration or on problems motivated by the money-making agenda of big tech companies - self-driving, drone delivery, etc. Is there any potential in robotics for solving problems motivated by the needs of a poor economy?
