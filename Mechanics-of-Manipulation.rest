@@ -1,0 +1,18 @@
+* **Holonomic Constraints:** Constraints on the position of a system of particles. It may or may not involve time. ``g(x, y, z) = 0``. Eg, a book lying on a table (plane) can't penetrate the table.
+* **Non-holonomic Constraints:** Constraints that constrain the velocity of particles but not their positions. Eg, a bicycle can't move perpendicular to its direction of motion (velocity).
+* **Complemetarity Constraints:** A complementarity constraint enforces that two variables are complementary to each other, i.e, (for scalar x and y) ``x.y = 0,  x >= 0, y >= 0``. What this means is that the two variables can't both be positive at the same time. Eg, let ``d = distance of hand from table`` and ``f = force applied by table on hand``. Clearly, ``d`` and ``y`` are complementary to each other.
+
+Kinematics 
+==========
+
+* ``[v w]' = J(q)q_dot``
+* ``q_dot = J_inv(q)[v w]'``
+
+Collision Model
+===============
+
+URDF
+=====
+Virtual Joints (SRDF)
+---------------------
+The URDF contains information only about the physical joints on the robot. Often, additional joints need to be defined to specify the pose of the root link on the robot with respect to a world coordinate system. In such cases, a virtual joint is used to specify this connection. E.g., a mobile robot like the PR2 that moves around in the plane is specified using a planar virtual joint that attaches the world coordinate frame to the frame of the robot. A fixed robot (like an industrial manipulator) should be attached to the world using a fixed joint.
