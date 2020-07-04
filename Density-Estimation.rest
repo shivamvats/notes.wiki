@@ -10,6 +10,11 @@ details1_
 
 .. _details1 :  https://scikit-learn.org/0.22/modules/density.html#kernel-density
 
+Gaussian Mixture Model
+-----------------------
+
+The density distribution is approximated with a mixture of ``k`` (specified) Gaussian distributions. The density at every point is ``sum(a_i * N(mu_i, sigma_i)`` where ``sum(a_i) = 1``.
+
 CDF Estimation
 --------------
 
