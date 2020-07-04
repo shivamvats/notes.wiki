@@ -1,9 +1,26 @@
+Fundamental Concepts
+--------------------
+
 * **Holonomic Constraints:** Constraints on the position of a system of particles. It may or may not involve time. ``g(x, y, z) = 0``. Eg, a book lying on a table (plane) can't penetrate the table.
 * **Non-holonomic Constraints:** Constraints that constrain the velocity of particles but not their positions. Eg, a bicycle can't move perpendicular to its direction of motion (velocity).
 * **Complemetarity Constraints:** A complementarity constraint enforces that two variables are complementary to each other, i.e, (for scalar x and y) ``x.y = 0,  x >= 0, y >= 0``. What this means is that the two variables can't both be positive at the same time. Eg, let ``d = distance of hand from table`` and ``f = force applied by table on hand``. Clearly, ``d`` and ``y`` are complementary to each other.
 
+Fundamental Relations
+----------------------
+
+1. **Rigid-body Dynamics:** Using Newton's equations: ``ma = sum(Fi)`` and ``Ia = sum(ri x Fi)``
+2. **Geometric Consistency:** Avoid penetration: ``g(pi) >= 0``.
+3. **Contact Mechanics:** To model forces that emerge when contact happens. Typically, Coulomb's law of friction is used. This is expressed as complementarity constraints: ``g(pi) = 0 => fi in Friction Cone i``, otherwise ``g(pi) > 0 => fi = 0``.
+
+Fundamental Problems
+--------------------
+
+1. **Rigid-body Dynamics:** Torque balance equation describes the object dynamics using a non-linear cross-product.
+2. **Geometric Consistency:** Expensive to compute distance functions.
+3. **Contact Mechanics:** Coplementariy constraints make the problem non-differentiable and hence harder to optimize.
+
 Kinematics 
-==========
+----------
 
 * ``[v w]' = J(q)q_dot``
 * ``q_dot = J_inv(q)[v w]'``
