@@ -17,7 +17,7 @@ Fundamental Problems
 
 1. **Rigid-body Dynamics:** Torque balance equation describes the object dynamics using a non-linear cross-product.
 2. **Geometric Consistency:** Expensive to compute distance functions.
-3. **Contact Mechanics:** Coplementariy constraints make the problem non-differentiable and hence harder to optimize.
+3. **Contact Mechanics:** Complementarity constraints make the problem non-differentiable and hence harder to optimize.
 
 Kinematics 
 ----------
