@@ -4,6 +4,8 @@ Fundamental Concepts
 * **Holonomic Constraints:** Constraints on the position of a system of particles. It may or may not involve time. ``g(x, y, z) = 0``. Eg, a book lying on a table (plane) can't penetrate the table.
 * **Non-holonomic Constraints:** Constraints that constrain the velocity of particles but not their positions. Eg, a bicycle can't move perpendicular to its direction of motion (velocity).
 * **Complemetarity Constraints:** A complementarity constraint enforces that two variables are complementary to each other, i.e, (for scalar x and y) ``x.y = 0,  x >= 0, y >= 0``. What this means is that the two variables can't both be positive at the same time. Eg, let ``d = distance of hand from table`` and ``f = force applied by table on hand``. Clearly, ``d`` and ``y`` are complementary to each other.
+* **Twist:** The twist ``xi_hat \in se(3)`` is a ``4 x 4`` matrix. ``xi \in R6`` represents its twist coordinates. They represent the generalized velocity of a rigid body (linear and angular velocities): ``xi = [v w]``.  ``so(n)`` represents the space of all ``n x n`` skew-symmetric matrices. ``se(n)`` adds ``R3`` to that.
+* **Wrench:** Represents a generalized force acting on a rigid body: ``F = [f tau]``, where ``f`` is the linear component and ``ztau`` is the rotational component.
 
 Fundamental Relations
 ----------------------
