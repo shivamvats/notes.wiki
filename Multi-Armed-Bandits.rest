@@ -4,20 +4,21 @@
 Vanilla
 =======
 
-1. Upper Confidence Bound (UCB_): *"Optimism in the face of uncertainty"*. Provides best-in-class regret for the stochastic setting.
+1. **Upper Confidence Bound** (UCB_): *"Optimism in the face of uncertainty"*. Provides best-in-class regret for the stochastic setting.
 
-2. Bayesian UCB : UCB assumes no prior on the reward distribution and hence has to depend on the Hoeffding inequality to compute the confidence interval. However, if we have some prior knowledge about the reward distribution (say, that it is Gaussian), then we can compute much tighter confidence intervals.
+2. **Bayesian UCB** : UCB assumes no prior on the reward distribution and hence has to depend on the Hoeffding inequality to compute the confidence interval. However, if we have some prior knowledge about the reward distribution (say, that it is Gaussian), then we can compute much tighter confidence intervals.
 
-3. Thompson Sampling (TS): *or Posterior Sampling or Probability Matching* Competes with UCB in performance.
+3. **Thompson Sampling** (TS): *or Posterior Sampling or Probability Matching* Competes with UCB in performance.
 
 4. EXP3_ : *Exponential weights for exploration and exploitation*. Provides best-in-class regret for the adversarial setting (hence is randomized).
 
 .. _UCB : https://banditalgs.com/2016/09/18/the-upper-confidence-bound-algorithm/
 .. _EXP3 : https://jeremykun.com/2013/11/08/adversarial-bandits-and-the-exp3-algorithm/
+
 Dynamic
 =======
 
-1. Dynamic Thompson Sampling
+1. **Dynamic Thompson Sampling**
 
 Contextual 
 ==========
@@ -25,10 +26,17 @@ Contextual
 Finitely Many Contexts
 ----------------------
 
-**Poor Man's Strategy:** Assign a bandit to each context. Worst case regret is ``R_n = sqrt(n|A||C|)``, where ``A`` is the action space and ``C`` is space of contexts.
+* **Poor Man's Strategy:** Assign a bandit to each context. Worst case regret is ``R_n = sqrt(n|A||C|)``, where ``A`` is the action space and ``C`` is space of contexts.
 
 But this is bad. We need to assume more structure.
 
-**Linear Reward Model:** Assume that the reward is a linear function of features ``F(c, k)``, where ``F`` is the feature map, ``c`` is a context and ``k`` is an action. Csabas-slides_
+* **Linear Reward Model:** Assume that the reward is a linear function of features ``F(c, k)``, where ``F`` is the feature map, ``c`` is a context and ``k`` is an action. Csabas-slides_
 
 .. _Csabas-slides : https://tor-lattimore.com/downloads/talks/2018/aaai/linear-bandits.pdf
+
+Multi-Fidelity
+==============
+
+1. **The Multi Fidelity Multi-armed Bandit** : MFMAB_
+
+.. _MFMAB : http://papers.nips.cc/paper/6592-the-multi-fidelity-multi-armed-bandit.pdf
