@@ -8,3 +8,10 @@
 
 .. _LEGB : https://stackoverflow.com/questions/291978/short-description-of-the-scoping-rules
    _list-comprehensions : https://stackoverflow.com/questions/13905741/accessing-class-variables-from-a-list-comprehension-in-the-class-definition
+
+Tools
+-----
+
+1. mypy_ : Optional static type checking in Python.
+
+.. _mypy : http://mypy-lang.org/
