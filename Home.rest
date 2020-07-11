@@ -21,6 +21,7 @@ Research
 Maths
 =====
 
+* [[Analysis]]
 * [[Statistics]]
 * [[Optimization]]
 * [[SVD]]
