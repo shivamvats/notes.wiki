@@ -1,0 +1,4 @@
+Real
+====
+
+1. **Cantor Function:** It is a monotonically increasing function that is continuous everywhere and has 0 derivative almost everywhere (except a measure 0 set). Even though the derivative is 0 almost everywhere, its value goes from 0 to 1 as the input goes from 0 to 1. However, it is not absolutely continuous.
