@@ -43,6 +43,7 @@ Robotics
 
 * [[ROS]]
 * [[Trajectory Optimization]]
+* [[SLAM]]
  
 Computer Science
 ================
