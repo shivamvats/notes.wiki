@@ -38,6 +38,7 @@ Machine Learning
 * [[Density Estimation]]
 * [[Dimensionality Reduction]]
 * [[Deep Learning]]
+* [[Semi-Supervised Learning]]
 
 Robotics
 ========
