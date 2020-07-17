@@ -1,0 +1,6 @@
+Resources
+---------
+
+1. Tutorial_
+
+.. _Tutorial : http://pages.cs.wisc.edu/~jerryzhu/pub/sslicml07.pdf
