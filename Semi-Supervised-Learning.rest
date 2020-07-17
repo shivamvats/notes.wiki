@@ -2,5 +2,7 @@ Resources
 ---------
 
 1. Tutorial_
+2. Discussion_ of Semi-Supervised Learning and Transduction
 
 .. _Tutorial : http://pages.cs.wisc.edu/~jerryzhu/pub/sslicml07.pdf
+.. _Discussion : http://olivier.chapelle.cc/ssl-book/discussion.pdf
