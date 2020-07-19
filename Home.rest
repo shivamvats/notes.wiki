@@ -67,3 +67,8 @@ Computer Science
 * [[bash]]
 * [[CMake]]
 * [[tmux]]
+
+Misc
+=====
+
+* [[Philosophy]]
