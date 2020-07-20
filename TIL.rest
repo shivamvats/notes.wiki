@@ -5,6 +5,8 @@
 * If you want to get reasonably good at something, deconstruct it and spend 20 hours on it distraction free.
 * Being distracted is just a symptom. The root cause is over-stimulation of the brain. To enjoy the little joys of life and self-improvement, remove sources of stimulation from your life.
 * **Kolmogorov-Smirnov (K-S) Test:** is a test of the equality of two 1d continuous or discrete probability distributions. The one sample K-S test is used to compare a sample with a reference probability distribution. The two sample K-S test is used to test the equality of two samples.
-
+* **Epistemic Planning:** is the enrichment of planning with epistemic notions, such as, knowledge and belief, formalized using an epistemic logic. See details3_
+ 
 .. _details1 : https://math.stackexchange.com/questions/380785/what-does-it-mean-to-integrate-with-respect-to-the-distribution-function
 .. _details2: https://en.wikipedia.org/wiki/Borel%E2%80%93Kolmogorov_paradox
+.. _details3: https://arxiv.org/pdf/1703.02192.pdf
