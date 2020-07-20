@@ -29,6 +29,7 @@ Maths
 * [[Regression]]
 * [[Gradient Descent]]
 * [[Lagrange Multipliers]]
+* [[Logic]]
 
 Machine Learning
 ================
