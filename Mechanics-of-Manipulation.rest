@@ -20,6 +20,13 @@ Fundamental Concepts
 * **Complemetarity Constraints:** A complementarity constraint enforces that two variables are complementary to each other, i.e, (for scalar x and y) ``x.y = 0,  x >= 0, y >= 0``. What this means is that the two variables can't both be positive at the same time. Eg, let ``d = distance of hand from table`` and ``f = force applied by table on hand``. Clearly, ``d`` and ``y`` are complementary to each other.
 * **Twist:** The twist ``xi_hat \in se(3)`` is a ``4 x 4`` matrix. ``xi \in R6`` represents its twist coordinates. They represent the generalized velocity of a rigid body (linear and angular velocities): ``xi = [v w]``.  ``so(n)`` represents the space of all ``n x n`` skew-symmetric matrices. ``se(n)`` adds ``R3`` to that.
 * **Wrench:** Represents a generalized force acting on a rigid body: ``F = [f tau]``, where ``f`` is the linear component and ``tau`` is the rotational component.
+* **Centroidal Dynamics:** Under quasi-static assumptions (low velocities, low inertia), the equation of motion for a manipulator reduces to 
+       
+  ``M(q)ddq(t) = tau_g(q) + H(q)F``
+
+  which can be decoupled into translational and rotational components. See centroidal-equations_.
+
+.. _centroidal-equations: https://ieeexplore.ieee.org/document/7041375
 
 Fundamental Relations
 ----------------------
