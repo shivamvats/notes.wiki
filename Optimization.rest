@@ -21,6 +21,13 @@ One way to solve such problems is by using the method of **Lagrange multipliers*
 
 More details: http://people.duke.edu/~hpgavin/cee201/LagrangeMultipliers.pdf
 
+Non-linear Optimization
+========================
+
+1. **McCormick Envelopes:** These are a type of convex relaxations used in bilinear non-linear programming problems, often used to solve a mixed integer programming problem by relaxing the problem so that it becomes a convex non-linear program. Solving this convex NLP will provide a lower bound on the original mixed-integer MLP. See mccormick-envelopes_.
+
+.. _mccormick-envelopes: https://optimization.mccormick.northwestern.edu/index.php/McCormick_envelopes
+
 Tools
 ======
 
