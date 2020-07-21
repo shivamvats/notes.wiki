@@ -1,3 +1,17 @@
+Research Notes
+--------------
+
+1. **Alternating Sticking Contact:** When solving for a contact trajectory (where to apply force and how much) for a desired object trajectory, it is much more efficient and simpler to assume that there is always a sticking contact between the object and the manipulator (finger, gripper, etc.). The location of the sticking contact may change. See alternating-sticking-contact_.
+
+.. _alternating-sticking-contact: https://arxiv.org/pdf/1710.11097.pdf
+
+Fundamental Problems
+--------------------
+
+1. **Rigid-body Dynamics:** Torque balance equation describes the object dynamics using a non-linear cross-product.
+2. **Geometric Consistency:** Expensive to compute distance functions.
+3. **Contact Mechanics:** Complementarity constraints make the problem non-differentiable and hence harder to optimize.
+
 Fundamental Concepts
 --------------------
 
@@ -13,13 +27,6 @@ Fundamental Relations
 1. **Rigid-body Dynamics:** Using Newton's equations: ``ma = sum(Fi)`` and ``Ia = sum(ri x Fi)``
 2. **Geometric Consistency:** Avoid penetration: ``g(pi) >= 0``.
 3. **Contact Mechanics:** To model forces that emerge when contact happens. Typically, Coulomb's law of friction is used. This is expressed as complementarity constraints: ``g(pi) = 0 => fi in Friction Cone i``, otherwise ``g(pi) > 0 => fi = 0``.
-
-Fundamental Problems
---------------------
-
-1. **Rigid-body Dynamics:** Torque balance equation describes the object dynamics using a non-linear cross-product.
-2. **Geometric Consistency:** Expensive to compute distance functions.
-3. **Contact Mechanics:** Complementarity constraints make the problem non-differentiable and hence harder to optimize.
 
 Kinematics 
 ----------
