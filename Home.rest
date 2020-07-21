@@ -34,12 +34,14 @@ Maths
 Machine Learning
 ================
 
+* [[Classification]] 
+* [[Deep Learning]]
+* [[Semi-Supervised Learning]]
 * [[MLE and MAP]]
 * [[EM]]
 * [[Density Estimation]]
 * [[Dimensionality Reduction]]
-* [[Deep Learning]]
-* [[Semi-Supervised Learning]]
+
 
 Robotics
 ========
