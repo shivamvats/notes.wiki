@@ -1,30 +1,4 @@
-C++
-----
 
-1. **Linear Algebra:** xtensor_
-
-.. _xtensor : https://xtensor.readthedocs.io/en/latest/getting_started.html
-
-Python
-------
-
-1. **Utility:** autolab_core_
-2. **Logging:** sacred_
-
-.. _autolab_core: https://berkeleyautomation.github.io/autolab_core/index.html
-.. _sacred : https://sacred.readthedocs.io/en/stable/index.html
-
-Modelling
----------
-
-1. [[Blender]]
-
-Perception
-----------
-
-1. Detectron_: Facebook's library of deep learning models for perception.
-
-.. _Detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
 
 Planning
 --------
@@ -58,3 +32,32 @@ Optimization
 1. blackbox_ : Parallel optimization of expensive black-box functions
 
 .. _blackbox : https://github.com/paulknysh/blackbox 
+
+C++
+----
+
+1. **Linear Algebra:** xtensor_
+
+.. _xtensor : https://xtensor.readthedocs.io/en/latest/getting_started.html
+
+Python
+------
+
+1. **Utility:** autolab_core_
+2. **Logging:** sacred_
+
+.. _autolab_core: https://berkeleyautomation.github.io/autolab_core/index.html
+.. _sacred : https://sacred.readthedocs.io/en/stable/index.html
+
+
+Perception
+----------
+
+1. Detectron_: Facebook's library of deep learning models for perception.
+
+.. _Detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
+
+Modelling
+---------
+
+1. [[Blender]]
