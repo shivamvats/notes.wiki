@@ -45,10 +45,13 @@ Machine Learning
 1. reinforcement-learning_ : Policy Iteration and Value Iteration in Python
 2. ray_ : Framework to build and run distributed applications. Comes packaged with a RL library and a hyperparameter tuning library.
 3. flux_ : Julia library
-
+4. pomegranate_: Provides fast and flexible probabilistic models and enables easy composition of distributions, etc.
+ 
 .. _reinforcement-learning : https://github.com/dennybritz/reinforcement-learning/tree/master/DP
 .. _ray : https://github.com/ray-project/ray
 .. _flux : https://fluxml.ai/Flux.jl/stable/
+.. _pomegranate : https://pomegranate.readthedocs.io/en/latest/index.html
+
 Optimization
 ------------
 
