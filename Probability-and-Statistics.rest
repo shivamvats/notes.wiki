@@ -14,3 +14,8 @@ Fundamental Results
    ``Pr(|X - mu| >= u) <= 2 x exp(-u^2/2(std)^2)``
 
 Note that this is much tighter than the more general Chebyshev's inequality.
+
+Distributions
+--------------
+
+1. **Log-normal Distribution:** If ``x`` is distributed as a normal distribution, then ``u = ln(x)`` is distributed as a log-normal distribution. If ``u`` has a distribution ``A(mu, sigma^2)``, then ``y = e^a u^b`` is distributed as ``A(a + bmu, b^2 sigma^2)``.
