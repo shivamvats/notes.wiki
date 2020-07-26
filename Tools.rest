@@ -44,10 +44,11 @@ Python
 ------
 
 1. **Utility:** autolab_core_
-2. **Logging:** sacred_
+2. **Logging:** sacred_, coloredlogs_
 
 .. _autolab_core: https://berkeleyautomation.github.io/autolab_core/index.html
 .. _sacred : https://sacred.readthedocs.io/en/stable/index.html
+.. _coloredlogs : https://coloredlogs.readthedocs.io/en/latest/
 
 
 Perception
