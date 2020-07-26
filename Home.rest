@@ -23,7 +23,7 @@ Maths
 =====
 
 * [[Analysis]]
-* [[Statistics]]
+* [[Probability and Statistics]]
 * [[Optimization]]
 * [[SVD]]
 * [[Regression]]
