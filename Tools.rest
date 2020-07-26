@@ -58,6 +58,13 @@ Perception
 
 .. _Detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
 
+Utilities
+----------
+
+1. **Log Viewer**: lnav_
+
+.. _lnav: https://lnav.readthedocs.io/en/latest/index.html
+
 Modelling
 ---------
 
