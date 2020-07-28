@@ -1,7 +1,11 @@
 Continuous Optimization
 =======================
 
-**Convex Functions:** Most well-developed theory and tools.
+Convex Functions
+-----------------
+Most well-developed theory and tools.
+
+* **Subgradient Methods:** Used to solve convex minimization problems. They are slower than Newton's method but converge even when applied to a non-differentiable objective function, whereas Newton's method does not converge on non-differentiable problems.
 
 Discrete Optimization
 =====================
