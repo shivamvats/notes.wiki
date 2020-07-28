@@ -28,6 +28,14 @@ Non-linear Optimization
 
 .. _mccormick-envelopes: https://optimization.mccormick.northwestern.edu/index.php/McCormick_envelopes
 
+Complementarity Problems
+=========================
+
+Linear
+------
+
+1. **Lemke's algorithm:** It is a simplex-like algorithm for solving linear complementarity and mixed linear complementarity problems. 
+
 Tools
 ======
 
