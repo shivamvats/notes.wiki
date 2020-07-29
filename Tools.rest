@@ -69,3 +69,6 @@ Modelling
 ---------
 
 1. [[Blender]]
+2. Library_ of CAD models
+
+.. _Library: https://www.traceparts.com/en
