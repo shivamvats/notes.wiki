@@ -46,9 +46,10 @@ Machine Learning
 Robotics
 ========
 
-* [[ROS]]
+* [[Planning]]
 * [[Trajectory Optimization]]
 * [[SLAM]]
+* [[ROS]]
  
 Computer Science
 ================
