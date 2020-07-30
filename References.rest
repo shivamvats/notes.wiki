@@ -1,22 +1,44 @@
-1. **Introduction to RL:** chapter 8. Compares RL with other tabular (DP) methods including heuristic search.
+Optimization
+------------
 
-2. **Model-based vs Model-free RL:** https://medium.com/@jonathan_hui/rl-model-based-reinforcement-learning-3c2b6f0aa323
+* **Algorithms for Optimization:** Mykel Kochenderfer's book; uses Julia.
+* Greate references in my Dropbox folder
 
-3. **Conjugate Priors:** https://en.wikipedia.org/wiki/Conjugate_prior
+RL
+---
 
-4. **Bayesian Inference:** https://personal.vu.nl/a.f.de.vos/primer/primer.pdf
+* **Introduction to RL:** chapter 8. Compares RL with other tabular (DP) methods including heuristic search.
 
-5. **Abstract DP:** http://web.mit.edu/dimitrib/www/abstractdp_MIT.html (Dropbox)
+* **Model-based vs Model-free RL:** https://medium.com/@jonathan_hui/rl-model-based-reinforcement-learning-3c2b6f0aa323
 
-6. **Optimization and Optimal Control:** Borrelli (Dropbox)
+Optimal Control
+---------------
 
-7. **Calculus of Variations and Optimal Control:** Liberzon (Dropbox)
+* **Optimization and Optimal Control:** Borrelli (Dropbox)
 
-8. **Behavior-based Robotics:** - Ronald Arkin. A mine-field of references and good quotes.
+* **Calculus of Variations and Optimal Control:** Liberzon (Dropbox)
 
-9. Deepmind's AI Reading-List_
+Probability and Statistics
+---------------------------
 
-10. Manuel Blum's advice_ to graduate students.
+* **Conjugate Priors:** https://en.wikipedia.org/wiki/Conjugate_prior
+
+* **Bayesian Inference:** https://personal.vu.nl/a.f.de.vos/primer/primer.pdf
+
+Dynamics Programming
+---------------------
+
+* **Abstract DP:** http://web.mit.edu/dimitrib/www/abstractdp_MIT.html (Dropbox)
+
+Robotics and  AI
+-----------------
+* **Behavior-based Robotics:** - Ronald Arkin. A mine-field of references and good quotes.
+
+* Deepmind's AI Reading-List_
+
+Meta
+----
+* Manuel Blum's advice_ to graduate students.
 
 .. _Reading-List : https://storage.googleapis.com/deepmind-media/research/New_AtHomeWithAI%20resources.pdf
 .. _advice : https://www.cs.cmu.edu/~mblum/research/pdf/grad.html
