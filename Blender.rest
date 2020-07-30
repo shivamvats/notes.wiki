@@ -6,4 +6,5 @@ Hotkeys
 * **z** : Toggle between wireframe view
 * **h** : Hide an object
 * **f** : Fill a hole
+* **Ctrl-v/e/f** : Open vertex/edge/face drop-down menu
 * **Ctrl-Shift-Alt-c** : Center the object at the origin
