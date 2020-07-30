@@ -5,4 +5,5 @@ Hotkeys
 * **i** : Inset a face
 * **z** : Toggle between wireframe view
 * **h** : Hide an object
+* **f** : Fill a hole
 * **Ctrl-Shift-Alt-c** : Center the object at the origin
