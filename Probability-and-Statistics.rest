@@ -4,11 +4,11 @@ Fundamental Results
 2. **Central Limit Theorem**: The law of large numbers tells us that ``u -> mu`` asymptotically, where ``u`` is the sample average and ``mu`` is the expectation. But how does the error ``u - mu`` behave? The Central Limit Theorem says that the error approximately behaves normally:
     
    ``sqrt(n)(u - mu) -(in distribution)> N(0, sigma^2)``
-
-3. **Markov's Inequality**: If the mean of a **+ve** random variable is small, its probability mass can't go too far from it. ``Pr(X >= t) <= EX/t``
-4. **Chebyshev's Inequality**: Builds on Markov's inequality. The probability of a random variable X deviating by ``k x std`` from its mean is upper bounded by``1/k^2``. ``Pr(|X - mu| >= k x std) <= 1/k^2``
-5. **Chernoff Method**: Give a tighter upper bound than Chebyshev's Inequality.
-6. **Gaussian and Sub-Gaussian Tail Bounds**: For Gaussians and sub-Gaussians:
+3. **Gilvenko-Cantelli Theorem:** The empirical CDF converges to the true CDF with enough data.
+4. **Markov's Inequality**: If the mean of a **+ve** random variable is small, its probability mass can't go too far from it. ``Pr(X >= t) <= EX/t``
+5. **Chebyshev's Inequality**: Builds on Markov's inequality. The probability of a random variable X deviating by ``k x std`` from its mean is upper bounded by``1/k^2``. ``Pr(|X - mu| >= k x std) <= 1/k^2``
+6. **Chernoff Method**: Give a tighter upper bound than Chebyshev's Inequality.
+7. **Gaussian and Sub-Gaussian Tail Bounds**: For Gaussians and sub-Gaussians:
    
    ``Pr(|X - mu| >= k x std) <= 2 x exp(-k^2/2)`` or 
    ``Pr(|X - mu| >= u) <= 2 x exp(-u^2/2(std)^2)``
