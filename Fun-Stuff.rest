@@ -1,6 +1,6 @@
 Smart Animals
 -------------
 
-1. Dog doing multi-step planning: [1_]
+1. Dog doing multi-step planning: [Video1_]
 
-.. _1 : https://www.reddit.com/r/aww/comments/gb5ogh/what_he_lacks_in_agility_he_makes_up_for_in_brains/
+.. _Video1 : https://www.reddit.com/r/aww/comments/gb5ogh/what_he_lacks_in_agility_he_makes_up_for_in_brains/
