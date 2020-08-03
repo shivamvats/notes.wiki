@@ -1,1 +1,3 @@
 1. **Potential of Robotics:** Most of robotics research is either focused on niche applications like space exploration and deep sea exploration or on problems motivated by the money-making agenda of big tech companies - self-driving, drone delivery, etc. Is there any potential in robotics for solving problems motivated by the needs of a poor economy?
+
+2. **Transfer Learning:** The idea that you can transfer what you learnt from one problem to help you better/faster solve another problem almost seems too good to be true. How far can we take this? Is there a theoretical framework to characterize this?
