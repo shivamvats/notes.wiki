@@ -64,6 +64,7 @@ Utilities
 ----------
 
 1. **Log Viewer**: lnav_
+2. **journald** Linux daemon to store and view system-wide logs.
 
 .. _lnav: https://lnav.readthedocs.io/en/latest/index.html
 
