@@ -8,3 +8,4 @@ Cons
 ----
 
 1. You can't modify the configuration from inside captured functions (which includes the main function), by default. There is a workaround, though.
+2. Sacred does not work well with VSCode's debugger. The debugger is unable to return the call stack if a failure occurs.
