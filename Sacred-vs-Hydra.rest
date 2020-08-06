@@ -1,0 +1,11 @@
+Sacred
+======
+
+Pros
+----
+
+Cons
+----
+
+1. You can't modify the configuration from inside captured functions (which includes the main function), by default. There is a workaround, though.
+2. You can't call a function to set the configuration parameter inside the config function. You may have to use ingredients for that.
