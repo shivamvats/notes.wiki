@@ -21,12 +21,14 @@ Machine Learning
 3. flux_ : Julia library
 4. pomegranate_: Provides fast and flexible probabilistic models and enables easy composition of distributions, etc.
 5. metric-learn_ : sklearn package for learning a metric from features and labels.
+6. bolero_ : Python library for robot behaviour learning. Provides implementations of DMP, REPS, blackbox optimization and contextual REPS.
  
 .. _reinforcement-learning : https://github.com/dennybritz/reinforcement-learning/tree/master/DP
 .. _ray : https://github.com/ray-project/ray
 .. _flux : https://fluxml.ai/Flux.jl/stable/
 .. _pomegranate : https://pomegranate.readthedocs.io/en/latest/index.html
 .. _metric-learn : http://contrib.scikit-learn.org/metric-learn/index.html
+.. _bolero : https://rock-learning.github.io/bolero/index.html
 
 Optimization
 ------------
