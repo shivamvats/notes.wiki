@@ -40,9 +40,9 @@ Optimization
 Causality
 ---------
 
-1. TETRAD_ : Software package for causal discovery.
+1. tetrad_ : Software package for causal discovery.
 
-.. _TETRAD : http://www.phil.cmu.edu/projects/tetrad/
+.. _tetrad : http://www.phil.cmu.edu/projects/tetrad/
 
 C++
 ----
