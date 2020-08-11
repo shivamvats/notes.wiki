@@ -4,6 +4,13 @@ ROS
 1. rqt_plot_ : Live plots.
 2. PlotJuggler_ : Live plots
 
+Python
+=======
+
+1. seaborn_ : Prettier and easier matplotlib
+
+.. _seaborn :  http://seaborn.pydata.org/
+
 Misc
 ====
 
