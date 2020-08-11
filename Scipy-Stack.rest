@@ -1,3 +1,9 @@
+References
+----------
+
+1. Jake Vanderplas's book_
+
+.. _book : https://jakevdp.github.io/PythonDataScienceHandbook/
 Numpy
 =====
 
