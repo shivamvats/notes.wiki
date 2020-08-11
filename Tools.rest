@@ -78,6 +78,13 @@ Utilities
 
 .. _lnav: https://lnav.readthedocs.io/en/latest/index.html
 
+Misc
+----
+
+1. pyclips_ : Python bindings to the CLIPS rule based programming software.
+
+.. _pyclips : https://pypi.org/project/clipspy/
+
 Modelling
 ---------
 
