@@ -39,6 +39,8 @@ Robotics and  AI
 Meta
 ----
 * Manuel Blum's advice_ to graduate students.
+* Collection of advice for PhD-students_.
 
 .. _Reading-List : https://storage.googleapis.com/deepmind-media/research/New_AtHomeWithAI%20resources.pdf
 .. _advice : https://www.cs.cmu.edu/~mblum/research/pdf/grad.html
+.. _PhD-students: https://phdadvice.carrd.co/
