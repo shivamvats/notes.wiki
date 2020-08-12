@@ -70,6 +70,13 @@ Perception
 
 .. _Detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
 
+Simulation
+----------
+
+1. Titan_ : GPU accelerated, C++ based and recently developed.
+
+.. _Titan : https://arxiv.org/pdf/1911.10274.pdf
+
 Utilities
 ----------
 
