@@ -92,10 +92,11 @@ Misc
 
 1. pyclips_ : Python bindings to the CLIPS rule based programming software.
 2. godbolt_ : Online compiler explorer.
+3. ox-hugo_ : Export org-mode files to html.
 
 .. _pyclips : https://pypi.org/project/clipspy/
 .. _godbolt : https://godbolt.org/
-
+.. _ox-hugo : https://github.com/kaushalmodi/ox-hugo
 Modelling
 ---------
 
