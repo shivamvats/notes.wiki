@@ -17,6 +17,8 @@ Aphorisms
 
 8. "Keep your subconscious starved so it has to work on your problem, so you can sleep peacefully and get the answer in the morning, free." - Hamming
 
+9. "The present is a special time for humanity, as we prepare for, wait for and strive to create strong AI." - Richard Sutton
+
 ===
 
 1. "The curse of dimensionality" - Bellman
