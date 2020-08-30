@@ -9,3 +9,7 @@ du
 ==
 
 1. ``du -sh -- *``: Shows the size of each directory in the current directory.
+
+watch
+=====
+Run a program periodically.
