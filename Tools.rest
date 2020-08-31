@@ -13,6 +13,13 @@ Planning
 .. _dmpbbo : https://github.com/stulp/dmpbbo
 .. _JuliaPOMDP : https://github.com/JuliaPOMDP/POMDPs.jl
 
+Mechanics of Manipulation
+-------------------------
+
+1. pinocchio_ : Fast rigid body dynamics and their analytical derivatives.
+
+.. _pinocchio : https://github.com/stack-of-tasks/pinocchio
+
 Machine Learning
 ----------------
 
