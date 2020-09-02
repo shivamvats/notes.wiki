@@ -1,0 +1,4 @@
+Resources
+----------
+
+1. **Featherstone - Rigid Body Dynamics Algorithms** (In dropbox) - The go-to book on simulation algorithms.
