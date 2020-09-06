@@ -57,7 +57,7 @@ Computer Science
 * [[Algorithms]]
 * [[Information Theory]]
 * [[OS]]
-* [[Multithreading]]
+* [[Parallel Processing]]
 * [[Programming Languages]]
 * [[Satisfiability Problems]]
 * [[Design Patterns]]
