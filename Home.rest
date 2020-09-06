@@ -18,6 +18,7 @@ Research
 * [[Visualization]]
 * [[Latex]]
 * [[Tools]]
+* [[Parallel Processing]]
 
 Maths
 =====
