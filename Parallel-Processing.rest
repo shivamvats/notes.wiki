@@ -1,0 +1,18 @@
+Cuda
+====
+
+1. **Sharing GPU among multiple processes:** Typically if multiple processes share a GPU then the GPU schedules those tasks one by one. The *Multi Process Service* (MPS) allows multiple processes to be run on a GPU concurrently. To do this start an MPS server with nvidia-cuda-mps-control_ before you launch the processes.
+
+.. _nvidia-cuda-mps-control : http://manpages.ubuntu.com/manpages/bionic/man1/alt-nvidia-340-cuda-mps-control.1.html
+
+Multithreading
+==============
+
+Good beginner's reference: https://www.openmp.org/wp-content/uploads/omp-hands-on-SC08.pdf
+
+Multithreading in STL
+----------------------
+
+Use ``parallelstl`` : https://github.com/intel/parallelstl
+
+* https://www.bfilipek.com/2018/11/pstl.html
