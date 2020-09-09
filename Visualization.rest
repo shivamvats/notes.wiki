@@ -8,6 +8,7 @@ Python
 =======
 
 1. seaborn_ : Prettier and easier matplotlib
+2. pyopengl + glfw : Make cool animations like Eric makes
 
 .. _seaborn :  http://seaborn.pydata.org/
 
