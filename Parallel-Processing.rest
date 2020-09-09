@@ -1,8 +1,20 @@
 Cuda
 ====
 
-1. **Sharing GPU among multiple processes:** Typically if multiple processes share a GPU then the GPU schedules those tasks one by one. The *Multi Process Service* (MPS) allows multiple processes to be run on a GPU concurrently. To do this start an MPS server with nvidia-cuda-mps-control_ before you launch the processes.
+1. **Multi Process Service (MPS):** For efficient sharing of a GPU among multiple processes. Typically, if multiple processes share a GPU then the GPU schedules those tasks one by one. The *Multi Process Service* (MPS) allows multiple processes to be run on a GPU concurrently. To do this start an MPS server with nvidia-cuda-mps-control_ before you launch the processes.
 
+   * **Commands:**::
+
+         sudo nvidia-smi–c 3 –i 6,7
+         export CUDA_VISIBLE_DEVICES=6,7
+         nvidia-cuda-mps-control –d
+         export CUDA_VISIBLE_DEVICES=0,1; ./run # Note that 6,7 are remapped to 0,1
+
+   * **Note:** When CUDA_VISIBLE_DEVICES is set before launching the control daemon, the devices will be remapped by the MPS server. This means that if your system has devices 0, 1 and 2, and if CUDA_VISIBLE_DEVICES is set to “0,2”, then when a client connects to the server it will see the remapped devices - device 0 and a device 1. Therefore, keeping CUDA_VISIBLE_DEVICES set to “0,2” when launching the client would lead to an error.
+   * For detailed doc look at mps-doc_.
+
+
+.. _mps-doc : https://docs.nvidia.com/deploy/pdf/CUDA_Multi_Process_Service_Overview.pdf
 .. _nvidia-cuda-mps-control : http://manpages.ubuntu.com/manpages/bionic/man1/alt-nvidia-340-cuda-mps-control.1.html
 
 Multithreading
