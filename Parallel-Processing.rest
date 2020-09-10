@@ -17,6 +17,15 @@ Cuda
 .. _mps-doc : https://docs.nvidia.com/deploy/pdf/CUDA_Multi_Process_Service_Overview.pdf
 .. _nvidia-cuda-mps-control : http://manpages.ubuntu.com/manpages/bionic/man1/alt-nvidia-340-cuda-mps-control.1.html
 
+OpenACC
+=======
+
+This is a compiler directive based framework for parallelization that depends on the compiler to generate parallelized code. 
+
+Nvidia's OpenACC bootcamp materials are at nvidia-bootcamp_.
+
+.. _nvidia-bootcamp: https://github.com/OpenACC/openacc-training-materials
+
 Multithreading
 ==============
 
