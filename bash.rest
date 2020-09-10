@@ -13,3 +13,11 @@ du
 watch
 =====
 Run a program periodically.
+
+Suspending Jobs
+===============
+
+* C-z : suspend the current job and move it to the background.
+* ``jobs`` : list all jobs.
+* ``jobs -s`` : list all suspended jobs.
+* ``kill %n`` : kill job number `n` as read from `jobs` command.
