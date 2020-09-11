@@ -35,6 +35,7 @@ Maths
 Machine Learning
 ================
 
+* [[ML Fundamentals]]
 * [[Classification]] 
 * [[Deep Learning]]
 * [[Semi-Supervised Learning]]
