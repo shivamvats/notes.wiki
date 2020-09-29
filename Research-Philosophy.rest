@@ -36,3 +36,14 @@ For some decision problems, introducing some degree of randomization in the deci
 1. **Sampling-based Planning:** Works well across-the-board
 2. **Randomized MAB Algorithms:** In the adversarial setting
 3. **Epsilon-greedy:** RL
+
+How to Do Great Research
+-------------------------
+To a large extent, this is a summary of Richard Hamming's speech `You and Your Research`__.
+
+.. __ : https://www.cs.utexas.edu/users/dahlin/bookshelf/hamming.html
+
+1. **Courage:** Be afraid of nothing. You are looking for order in chaos. If you spend your time thinking of reasons for why something can't work, then you will never get anywhere. Of course, there are 100 reasons why it can't work. Can you find one for why it might?
+2. **Emotional Commitment:** You cannot be equanimous about your research problems. You need to be firmly emotionally invested in them. Otherwise there are thousands of other things think about in life. Emotional commitment is required to force your brain to work on the problems of your choosing all the time.
+3. **Energy:** Great researchers are full of energy and vitality. You need to be always trying new things to discover something important every once in a while. You can't sit idle.
+4. **Vision:**
