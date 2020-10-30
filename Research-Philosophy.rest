@@ -1,4 +1,6 @@
-Complexity arises out of interactions between simpler units. In robotics, it is often the case that the full problem is composed of multiple parts. Most often, there is no **one** solution to them all.
+* Complexity arises out of interactions between simpler units. In robotics, it is often the case that the full problem is composed of multiple parts. Most often, there is no **one** solution to them all.
+
+* Do not read too many papers written by others. Think for yourself. Read a paper only if it is saying something new or it solves a problem your have been stuck with.
 
 Research Code
 -------------
