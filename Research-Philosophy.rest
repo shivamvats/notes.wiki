@@ -2,6 +2,8 @@
 
 * Do not read too many papers written by others. Think for yourself. Read a paper only if it is saying something new or it solves a problem your have been stuck with.
 
+* Stick to simple ideas religiously. If you want to use an idea that you cannot fit in your head in one go, then it is probably too complex.
+
 Research Code
 -------------
 
