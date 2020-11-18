@@ -4,6 +4,7 @@ References
 1. Jake Vanderplas's book_
 
 .. _book : https://jakevdp.github.io/PythonDataScienceHandbook/
+
 Numpy
 =====
 
@@ -43,6 +44,13 @@ B = np.pad(A, ((1,1), (1,1)), 'constant')
 This pads A with `0's` on the boundary of the 2D array.
 
 **slicing:** Numpy does not check bounds when slicing an array. Even when the indices are completely out of bounds, it just returns an empty array and does not raise an error.
+
+**expand_dims:** 
+``` 
+a = np.random.rand(5, 2)
+b = np.expand_dims(a, axis=1)
+```
+The shape of b is (5, 1, 2).
 
 Fancy Indexing
 --------------
