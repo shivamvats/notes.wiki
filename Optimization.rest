@@ -44,7 +44,7 @@ Tools
 ======
 
 1. SNOPT_ : General purpose program for solving constrained optimization problems- linear, quadratic and non-linear. Can be used via C and MATLAB.
-2. IOPT
+2. IPOPT
 3. NLOPT
 4. JuMP_ : Modeling language and supporting packages for optimization in Julia.
 5. TrajectoryOptimization_ : Library of solvers for trajectory optimization written in Julia. Provides interface to SNOPT.
