@@ -1,3 +1,4 @@
+* Do not start working on a research idea until you have **yourself** tried to solve the problem using straight forward approaches. In robotics, this means, **actually** building a robotic system to solve the problem in the real world. **Do not** start with simulation. You don't know what assumptions to make.
 * Complexity arises out of interactions between simpler units. In robotics, it is often the case that the full problem is composed of multiple parts. Most often, there is no **one** solution to them all.
 
 * Do not read too many papers written by others. Think for yourself. Read a paper only if it is saying something new or it solves a problem your have been stuck with.
