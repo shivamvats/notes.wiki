@@ -85,9 +85,11 @@ Perception
 Simulation
 ----------
 
-1. Titan_ : GPU accelerated, C++ based and recently developed.
+1. RaiSim_ : Fast, C++ based with Python bindings. Actively being developed.
+2. Titan_ : GPU accelerated, C++ based and recently developed.
 
 .. _Titan : https://arxiv.org/pdf/1911.10274.pdf
+.. _RaiSim : https://raisim.com/index.html
 
 Utilities
 ----------
