@@ -8,6 +8,7 @@ Research
 * [[Papers]]
 * [[Research Philosophy]]
 * [[Presentations]]
+* [[Search]]
 * [[Multi-Representation Search]]
 * [[Multi-planner Search]]
 * [[POMDP]]
