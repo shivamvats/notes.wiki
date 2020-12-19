@@ -42,9 +42,11 @@ Optimization
 
 1. blackbox_ : Parallel optimization of expensive black-box functions
 2. ax_ : Command-line based hyper-parameter optimization.
+3. Decision-Tree_ for Optimization Tool : has details about and links to many other solvers.
 
 .. _blackbox : https://github.com/paulknysh/blackbox 
 .. _ax : https://github.com/facebook/Ax
+.. _Decision-Tree: http://plato.asu.edu/sub/pns.html
 
 Causality
 ---------
