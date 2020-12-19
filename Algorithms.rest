@@ -12,3 +12,13 @@ Shortest Path
 implementations_
 
 .. _implementations : http://www.cs.yale.edu/homes/aspnes/pinewiki/ShortestPath.html?highlight=%28CategoryProgrammingNotes%29
+
+Set Coverage
+============
+
+Weighted Minimum Set Cover
+--------------------------
+
+Given a collection C of subsets of {1,...,n} and weights corresponding to each subset, find a collection of subsets that covers {1,...,n} and incurs the minimum cost.
+
+1. **Greed Approach:** Choose a subset that minimizes the cost per element (considering only the uncovered elements). This is ln(k) x OPT in the worst-case, where k is the size of the largest subset.
