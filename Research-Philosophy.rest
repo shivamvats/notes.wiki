@@ -5,6 +5,8 @@
 
 * Stick to simple ideas religiously. If you want to use an idea that you cannot fit in your head in one go, then it is probably too complex.
 
+* The best work prunes the tree of knowledge, rather than grow it. For eg, Shannon replaced the multitudes of domain-specific theories created for communication with his one theory of information.
+
 Research Code
 -------------
 
