@@ -36,6 +36,7 @@ Maths
 Machine Learning
 ================
 
+* [[Practical Tips]]
 * [[ML Fundamentals]]
 * [[Classification]] 
 * [[Deep Learning]]
