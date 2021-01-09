@@ -38,6 +38,7 @@ Machine Learning
 
 * [[Practical Tips]]
 * [[ML Fundamentals]]
+* [[Gaussian Processes]]
 * [[Classification]] 
 * [[Deep Learning]]
 * [[Semi-Supervised Learning]]
