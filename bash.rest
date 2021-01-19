@@ -1,4 +1,4 @@
-Coding Reference: https://tldp.org/LDP/abs/html/index.html
+Bash scripting guide: https://tldp.org/LDP/abs/html/index.html
 
 alias
 =====
