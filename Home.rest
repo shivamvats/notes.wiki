@@ -2,6 +2,8 @@
 
 |[[Run-time Stats]]|_____|[[Book Notes]]|_____|[[TIL]]|_____|[[12 Problems]]|
 
+|[[Emacs]] |
+
 Research
 ========
 
