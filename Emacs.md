@@ -1,2 +1,6 @@
 1. [Customization](http://emacslife.com/read-lisp-tweak-emacs/beginner-3-make-things-more-convenient.html)
 2. [Org-mode](http://emacslife.com/baby-steps-org.html)
+
+## Org Mode
+1. \<S-M-RET\>: Insert a todo below the current line.
+2. \<C-c C-t\> : Change the done status of a todo.
