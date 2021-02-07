@@ -30,7 +30,7 @@ Machine Learning
 5. metric-learn_ : sklearn package for learning a metric from features and labels.
 6. bolero_ : Python library for robot behaviour learning. Provides implementations of DMP, REPS, blackbox optimization and contextual REPS.
 7. **Gaussian Processes**: GPy_ , George_ (for bigger datasets), gp_extra_ (non-stationary kernels)
-8. pytorch_lightning_ : Leaner pytorch
+8. pytorch-lightning_ : Leaner pytorch
  
 .. _reinforcement-learning : https://github.com/dennybritz/reinforcement-learning/tree/master/DP
 .. _ray : https://github.com/ray-project/ray
@@ -41,7 +41,7 @@ Machine Learning
 .. _GPy : https://sheffieldml.github.io/GPy/
 .. _George : https://george.readthedocs.io/en/latest/
 .. _gp_extra : https://github.com/jmetzen/gp_extras
-.. _pytorch_lightening : https://github.com/PyTorchLightning/pytorch-lightning
+.. _pytorch-lightening : https://github.com/PyTorchLightning/pytorch-lightning
 
 Optimization
 ------------
