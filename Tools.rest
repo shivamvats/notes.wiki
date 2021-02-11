@@ -31,6 +31,7 @@ Machine Learning
 6. bolero_ : Python library for robot behaviour learning. Provides implementations of DMP, REPS, blackbox optimization and contextual REPS.
 7. **Gaussian Processes**: GPy_ , GPyTorch_, George_ (for bigger datasets), gp_extra_ (non-stationary kernels)
 8. pytorch-lightning_ : Leaner pytorch
+9. **Hyper-parameter Optimization:** ray-tune_, tune-sklearn_ 
  
 .. _reinforcement-learning : https://github.com/dennybritz/reinforcement-learning/tree/master/DP
 .. _ray : https://github.com/ray-project/ray
@@ -43,6 +44,8 @@ Machine Learning
 .. _gp_extra : https://github.com/jmetzen/gp_extras
 .. _pytorch-lightening : https://github.com/PyTorchLightning/pytorch-lightning
 .. _GPyTorxh : https://gpytorch.ai/
+.. _ray-tune : https://docs.ray.io/en/master/tune/index.html
+.. _tune-sklearn: https://github.com/ray-project/tune-sklearn
 
 Optimization
 ------------
