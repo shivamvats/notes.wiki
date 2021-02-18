@@ -1,3 +1,18 @@
+Frankapy
+========
+
+Controllers
+------------
+
+1. **goto_pose:** Move the end-eff to a pose in tool frame.
+2. **goto_pose_delta:** Apply a given delta transform (in tool frame) to the end-eff.
+3. **goto_joints:** Go to a state specified by a list of 7 joint angles.
+4. **goto_gripper:** Command the gripper to go to a certain width.
+5. **run_guide_mode:** 
+6. **run_dynamic_force_position:** commands arm to run dynamic hybrid force position control.
+7. **selective_guidance_mode:** Commands the arm to stay in its current position with selective impendances that allow guidance along certain axes.
+
+
 Steps for Running Franka
 ------------------------
 
