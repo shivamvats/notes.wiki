@@ -2,7 +2,7 @@
 
 |[[Run-time Stats]]|_____|[[Book Notes]]|_____|[[TIL]]|_____|[[12 Problems]]|
 
-|[[Emacs]]|____|[[Vim]]|
+|[[Emacs]]|____|[[Vim]]|[[Franka]]|
 
 Research
 ========
