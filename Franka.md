@@ -22,3 +22,4 @@ Steps for Running Franka
    This opens a ROS connection between the main computed and Franka - we can run scripts now.
 4. Unlock the robot in the browser.
 5. Press/release the E-stop until the Franka is `blue` - this represents the active mode (`white` mean inactive).
+6. Start the kinect: `roslaunch azure_kinect_ros_driver driver.launch`
