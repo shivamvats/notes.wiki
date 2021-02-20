@@ -34,3 +34,12 @@ How to Meta-Study
 2. Find *one* book for each topic and study them in parallel.
 3. Make an entry in your google doc.
 4. Create a blog/latex doc to summarize the learning.
+
+How to Write a Paper
+====================
+
+1. Just start. The most important thing to do is to get an imperfect first draft. Do not try to edit/improve as you are writing the first draft. It is a waste of time.
+2. Make an outline with a list of figures and tables.
+3. Start with the Experiments and Results section.
+4. The Introduction is the hardest to write and hence starting here is an invitation to get blocked.
+5. Write the Reference section at the end.
