@@ -43,3 +43,8 @@ How to Write a Paper
 3. Start with the Experiments and Results section.
 4. The Introduction is the hardest to write and hence starting here is an invitation to get blocked.
 5. Write the Reference section at the end.
+
+How to Write Research Code
+===========================
+
+1. Write as little code as possible. The complexity and hence the probability of bugs increases exponentially with the number of lines of code.
