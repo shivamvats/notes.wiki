@@ -41,6 +41,13 @@ Kinematics
 * ``[v w]' = J(q)q_dot``
 * ``q_dot = J_inv(q)[v w]'``
 
+Rotation Matrices
+=================
+
+Intuitive-explanation_
+
+.. _Intuitive-explanation : https://math.stackexchange.com/a/1616461
+
 Collision Model
 ===============
 
