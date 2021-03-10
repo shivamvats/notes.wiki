@@ -99,9 +99,11 @@ Simulation
 
 1. RaiSim_ : Fast, C++ based with Python bindings. Actively being developed.
 2. Titan_ : GPU accelerated, C++ based and recently developed.
+3. _odio_urdf: Procedurally generate urdf files in Python.
 
 .. _Titan : https://arxiv.org/pdf/1911.10274.pdf
 .. _RaiSim : https://raisim.com/index.html
+.. _odio_urdf: https://github.com/hauptmech/odio_urdf
 
 Utilities
 ----------
