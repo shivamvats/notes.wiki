@@ -1,3 +1,5 @@
+* [Karpathy's Tips for Training](http://karpathy.github.io/2019/04/25/recipe/)
+
 Feature Engineering
 ====================
 
