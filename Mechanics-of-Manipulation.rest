@@ -34,6 +34,7 @@ Fundamental Relations
 1. **Rigid-body Dynamics:** Using Newton's equations: ``ma = sum(Fi)`` and ``Ia = sum(ri x Fi)``
 2. **Geometric Consistency:** Avoid penetration: ``g(pi) >= 0``.
 3. **Contact Mechanics:** To model forces that emerge when contact happens. Typically, Coulomb's law of friction is used. This is expressed as complementarity constraints: ``g(pi) = 0 => fi in Friction Cone i``, otherwise ``g(pi) > 0 => fi = 0``.
+4. **D'Alembert's Principle of Virtual  Work:** Useful to solve systems dynamics under constraints. Also used to derive Lagrange's equations.
 
 Kinematics 
 ----------
