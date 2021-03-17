@@ -11,6 +11,7 @@ Research
 * [[Research Philosophy]]
 * [[Presentations]]
 * [[Search]]
+* [[Learning vs Prior]]
 * [[Multi-Representation Search]]
 * [[Multi-planner Search]]
 * [[POMDP]]
