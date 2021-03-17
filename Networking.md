@@ -1,0 +1,1 @@
+* Be interested in other people's work and they will be interested in yours.
