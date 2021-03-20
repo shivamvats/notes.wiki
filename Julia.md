@@ -16,3 +16,10 @@ Syntax
 
 1. **Macros:** Invoked as ``@name(arg1, arg1)`` or ``@name arg1 arg2``. ``@name (arg1, arg2)`` is interpreted as having only a single argument, which is the tuple ``(arg1, arg2)``.
 2. **Elementwise Operation:** For every operator like ``^``, there is a corresponding operator ``.^`` that performs the operation element-wise on the given array.
+3. **Typeclasses:** Julia implements type-classes with *parametric methods*:
+   ```
+   function identical_types{T<:Number}(x::T, y::T)
+   ...
+   end
+   ```
+   The constraint on `T` restricts what kind of parameters the function can take.
