@@ -8,6 +8,7 @@ Features
 5. Can call ``C`` functions using ``ccall`` and ``Python`` functions using ``PyCall``.
 6. **Multiple Dispatch:** Julia supports multiple dispatch. Effectively this means that I can overload functions (something I can't do in Python). Note, that statically types languages like C++ can support function overloading without multiple dispatch if the object type is known at compile time. That is, even though I can overload functions in C++, the function to be called is determined at compile time. If I want the function to be selected based on the run-time type of the arguments (definition of dynamic dispatch), for example, child class passed as base class pointer, only single dispatch is supported. This is implemented using ``virtual`` methods of a class, where the method to be called is chosen based on the run-time type of the class.
 7. This allows us to write ``specialized`` versions of the same function based on the type of the arguments and a catch-all fallback definition. This is similar to what  Haskell does.
+8. [Differences from other languages](https://docs.julialang.org/en/v1/manual/noteworthy-differences/)
 
 Syntax
 ------
