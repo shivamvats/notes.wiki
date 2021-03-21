@@ -23,3 +23,9 @@ Syntax
    end
    ```
    The constraint on `T` restricts what kind of parameters the function can take.
+
+Notes
+-----
+
+1. Hit `]` to enter `pkg` mode.
+2. Hit `]` and then `dev path_to_package` to install a local package.
