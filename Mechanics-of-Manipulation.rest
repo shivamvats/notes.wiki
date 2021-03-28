@@ -25,6 +25,7 @@ Fundamental Concepts
   ``M(q)ddq(t) = tau_g(q) + H(q)F``
 
   which can be decoupled into translational and rotational components. See centroidal-equations_.
+* **Generalized Friction Cone:**
 
 .. _centroidal-equations: https://ieeexplore.ieee.org/document/7041375
 
