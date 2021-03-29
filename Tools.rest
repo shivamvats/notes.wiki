@@ -34,6 +34,7 @@ Machine Learning
 7. **Gaussian Processes**: GPy_ , GPyTorch_, George_ (for bigger datasets), gp_extra_ (non-stationary kernels)
 8. pytorch-lightning_ : Leaner pytorch
 9. **Hyper-parameter Optimization:** ray-tune_, tune-sklearn_ 
+10. PyTorch3D_: Pytorch library for 3D data, like meshes.
  
 .. _reinforcement-learning : https://github.com/dennybritz/reinforcement-learning/tree/master/DP
 .. _ray : https://github.com/ray-project/ray
@@ -93,8 +94,10 @@ Perception
 ----------
 
 1. Detectron_: Facebook's library of deep learning models for perception.
+2. PyTorch3D_: Pytorch library for 3D data, like meshes.
 
 .. _Detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
+.. _PyTorch3D: https://pytorch3d.org/
 
 Simulation
 ----------
