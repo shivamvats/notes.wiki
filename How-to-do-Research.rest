@@ -10,7 +10,7 @@ Resources
 Steps
 =====
 
-1. Identify an interesting/challenging area and get fully familiar with existing approaches to solve problems in that area.
+1. Identify an interesting/challenging area and lit review like crazy.
 2. Test the existing approaches on different hard/easy problems
 3. Identify and log their successes and failures.
 4. Construct a real-world problem that cannot be solved satisfactorily by any of them.
