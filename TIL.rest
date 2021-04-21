@@ -10,6 +10,7 @@
 * **Null Space Projection:** Useful when running a set of controllers together to ensure that they don't produce opposing wrenches.
 * **vuja de:** something familiar viewed with a fresh perspective (opposite of deja vu)
 * **Levin Tree Search:** It uses a learned action policy to guide search instead of a heuristic function and guarantees an upper bound on search steps based on the quality of the policy.
+* **Aleatory Variability** refers to the natural randomness in a variable while **Epistemic Uncertainty** refers to uncertainty in the model of a process due to limited data.
  
 .. _details1 : https://math.stackexchange.com/questions/380785/what-does-it-mean-to-integrate-with-respect-to-the-distribution-function
 .. _details2: https://en.wikipedia.org/wiki/Borel%E2%80%93Kolmogorov_paradox
