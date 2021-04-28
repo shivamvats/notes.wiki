@@ -3,9 +3,8 @@
 Resources
 =========
 
-1. John Schulman_
-
-.. _Schulman: http://joschu.net/blog/opinionated-guide-ml-research.html
+1. [Guide to ML Research: John Schulman](http://joschu.net/blog/opinionated-guide-ml-research.html)
+2. [How to Write a Technical Paper: Michael Ernst](https://homes.cs.washington.edu/~mernst/advice/write-technical-paper.html)
 
 Steps
 =====
@@ -43,6 +42,13 @@ How to Write a Paper
 3. Start with the Experiments and Results section.
 4. The Introduction is the hardest to write and hence starting here is an invitation to get blocked.
 5. Write the Reference section at the end.
+
+What to Focus On
+-----------------
+
+1. Convince the reader that the problem is **worthwhile**, **unsolved** and that you **solved** it.
+
+[Reference](https://homes.cs.washington.edu/~mernst/advice/write-technical-paper.html)
 
 How to Write Research Code
 ===========================
