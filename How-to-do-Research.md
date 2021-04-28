@@ -26,13 +26,6 @@ The performance of an algorithm on your test problem should be a good indication
 
 Keep at least two set of problems: (1) Easy (2) Hard. Easy problems are those can be solved satisfactorily by existing methods and Hard problems are those that can't be. Whenever you come up with a new solution, first do a sanity check on the easy set. If it does not work well on that, then it is probably not a good idea.
 
-How to Meta-Study
-=================
-
-1. Identify two or more topics that you feel are connected at a deeper level.
-2. Find *one* book for each topic and study them in parallel.
-3. Make an entry in your google doc.
-4. Create a blog/latex doc to summarize the learning.
 
 How to Write a Paper
 ====================
@@ -54,3 +47,11 @@ How to Write Research Code
 ===========================
 
 1. Write as little code as possible. The complexity and hence the probability of bugs increases exponentially with the number of lines of code.
+
+How to Meta-Study
+=================
+
+1. Identify two or more topics that you feel are connected at a deeper level.
+2. Find *one* book for each topic and study them in parallel.
+3. Make an entry in your google doc.
+4. Create a blog/latex doc to summarize the learning.
