@@ -9,6 +9,10 @@ Structure
 4. Results - they should support my method.
 5. Conclusion and Future Work
 
+Visualization
+--------------
+1. Free stock pictures and videos: [Pexels](https://www.pexels.com/)
+
 Tips
 -----
 
