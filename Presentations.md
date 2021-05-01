@@ -27,3 +27,4 @@ References
 -----------
 
 1. [How To Speak by Patrick Wilson](https://www.youtube.com/watch?v=Unzc731iCUY&t=1430s&ab_channel=MITOpenCourseWare)
+2. [The Craft of Scientific Presentations](https://www.craftofscientificpresentations.com/)
