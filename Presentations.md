@@ -22,3 +22,8 @@ Tips
 4. Left aligned text is easier to read.
 5. Do not use red and green together.
 6. Caption should not be smaller than the text.
+
+References
+-----------
+
+1. [How To Speak by Patrick Wilson](https://www.youtube.com/watch?v=Unzc731iCUY&t=1430s&ab_channel=MITOpenCourseWare)
