@@ -1,3 +1,4 @@
+* Talk to experts before and while you explore a new field.
 * The only way to understand and analyze a system/algorithm is by making it deterministic. This means you should brutally cull any sources of noise and stochasticity until you can make sense of what you are seeing. This is true even for research in statistics.
 
 Resources
