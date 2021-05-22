@@ -35,6 +35,7 @@ Machine Learning
 8. pytorch-lightning_ : Leaner pytorch
 9. **Hyper-parameter Optimization:** ray-tune_, tune-sklearn_ 
 10. PyTorch3D_: Pytorch library for 3D data, like meshes.
+11. distil_ : Active learning for deep learning
  
 .. _reinforcement-learning : https://github.com/dennybritz/reinforcement-learning/tree/master/DP
 .. _ray : https://github.com/ray-project/ray
@@ -49,6 +50,7 @@ Machine Learning
 .. _GPyTorxh : https://gpytorch.ai/
 .. _ray-tune : https://docs.ray.io/en/master/tune/index.html
 .. _tune-sklearn: https://github.com/ray-project/tune-sklearn
+.. _distil: https://github.com/decile-team/distil
 
 Optimization
 ------------
