@@ -84,12 +84,14 @@ Python
 2. **Logging:** sacred_, coloredlogs_
 3. **Experiments:** Pandas are great at handling experiment data.
 4. **Parallel Processing:** 
-    * redis-queue_ : Queuing jobs and processing them in the background with workers.
+  * redis-queue_ : Queuing jobs and processing them in the background with workers.
+5. reloading_: Hot swap code
 
 .. _autolab_core: https://berkeleyautomation.github.io/autolab_core/index.html
 .. _sacred : https://sacred.readthedocs.io/en/stable/index.html
 .. _coloredlogs : https://coloredlogs.readthedocs.io/en/latest/
 .. _redis-queue : https://python-rq.org/
+.. _reloading: https://github.com/julvo/reloading
 
 
 Perception
