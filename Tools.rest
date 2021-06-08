@@ -114,7 +114,8 @@ Simulation
 .. _Titan : https://arxiv.org/pdf/1911.10274.pdf
 .. _RaiSim : https://raisim.com/index.html
 .. _odio_urdf: https://github.com/hauptmech/odio_urdf
-.. _robosuite: https://github.com/ARISE-Initiative/robosuite
+.. _robosuite: https://github.com/ARISE-Initiative/robosuite 
+
 Utilities
 ----------
 
@@ -139,6 +140,7 @@ Modelling
 ---------
 
 1. [[Blender]]
-2. Library_ of CAD models
+2. [[Solidworks]]
+3. Library_ of CAD models
 
 .. _Library: https://www.traceparts.com/en
