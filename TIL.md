@@ -14,3 +14,4 @@
 * **Aleatory Variability** refers to the natural randomness in a variable while **Epistemic Uncertainty** refers to uncertainty in the model of a process due to limited data.
 * **Multimodal-Optimization:** The problem of finding multiple/all high quality locally optimal solutions. See [details](https://link.springer.com/chapter/10.1007/978-1-84996-129-5_5).
 * **Totally Unimodular Matrix:** If the constraints of a linear program can be represented by a totally unimodular (TU) matrix, then the LP is integral. In other words, we convert an Integer Program (NP-complete) to an LP (P) if its constraint matrix is TU. See [details](https://en.wikipedia.org/wiki/Unimodular_matrix#Total_unimodularity)
+* **Bag of Features:** Inspired by the Bag of  words model  used in NLP. [Details](https://ai.stackexchange.com/a/21915).
