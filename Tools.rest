@@ -106,11 +106,13 @@ Perception
 Simulation
 ----------
 
-1. RaiSim_ : Fast, C++ based with Python bindings. Actively being developed.
-2. Titan_ : GPU accelerated, C++ based and recently developed.
-3. odio_urdf_: Procedurally generate urdf files in Python.
-4. robosuite_:A Modular Simulation Framework and Benchmark for Robot Learning
+1. Brax_ : Massively parallel and differentiable rigid body simulator.  
+2. RaiSim_ : Fast, C++ based with Python bindings. Actively being developed.
+3. Titan_ : GPU accelerated, C++ based and recently developed.
+4. odio_urdf_: Procedurally generate urdf files in Python.
+5. robosuite_:A Modular Simulation Framework and Benchmark for Robot Learning
 
+.. _Brax: https://github.com/google/brax
 .. _Titan : https://arxiv.org/pdf/1911.10274.pdf
 .. _RaiSim : https://raisim.com/index.html
 .. _odio_urdf: https://github.com/hauptmech/odio_urdf
