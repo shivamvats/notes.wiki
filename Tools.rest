@@ -22,6 +22,21 @@ Mechanics of Manipulation
 .. _pinocchio : https://github.com/stack-of-tasks/pinocchio
 .. _ModernRobotics: https://github.com/NxRLab/ModernRobotics/blob/master/packages/Python/modern_robotics/core.py
 
+Simulation
+----------
+
+1. Brax_ : Massively parallel and differentiable rigid body simulator.  
+2. RaiSim_ : Fast, C++ based with Python bindings. Actively being developed.
+3. Titan_ : GPU accelerated, C++ based and recently developed.
+4. odio_urdf_: Procedurally generate urdf files in Python.
+5. robosuite_:A Modular Simulation Framework and Benchmark for Robot Learning
+
+.. _Brax: https://github.com/google/brax
+.. _Titan : https://arxiv.org/pdf/1911.10274.pdf
+.. _RaiSim : https://raisim.com/index.html
+.. _odio_urdf: https://github.com/hauptmech/odio_urdf
+.. _robosuite: https://github.com/ARISE-Initiative/robosuite 
+
 Machine Learning
 ----------------
 
@@ -93,6 +108,15 @@ Python
 .. _redis-queue : https://python-rq.org/
 .. _reloading: https://github.com/julvo/reloading
 
+Utilities
+----------
+
+1. **Log Viewer**: lnav_
+2. **journald** Linux daemon to store and view system-wide logs.
+
+.. _lnav: https://lnav.readthedocs.io/en/latest/index.html
+
+
 
 Perception
 ----------
@@ -103,28 +127,6 @@ Perception
 .. _Detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
 .. _PyTorch3D: https://pytorch3d.org/
 
-Simulation
-----------
-
-1. Brax_ : Massively parallel and differentiable rigid body simulator.  
-2. RaiSim_ : Fast, C++ based with Python bindings. Actively being developed.
-3. Titan_ : GPU accelerated, C++ based and recently developed.
-4. odio_urdf_: Procedurally generate urdf files in Python.
-5. robosuite_:A Modular Simulation Framework and Benchmark for Robot Learning
-
-.. _Brax: https://github.com/google/brax
-.. _Titan : https://arxiv.org/pdf/1911.10274.pdf
-.. _RaiSim : https://raisim.com/index.html
-.. _odio_urdf: https://github.com/hauptmech/odio_urdf
-.. _robosuite: https://github.com/ARISE-Initiative/robosuite 
-
-Utilities
-----------
-
-1. **Log Viewer**: lnav_
-2. **journald** Linux daemon to store and view system-wide logs.
-
-.. _lnav: https://lnav.readthedocs.io/en/latest/index.html
 
 Misc
 ----
