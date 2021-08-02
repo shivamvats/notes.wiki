@@ -5,3 +5,5 @@
 ## Org Mode
 1. \<S-M-RET\>: Insert a todo below the current line.
 2. \<C-c C-t\> : Change the done status of a todo.
+3. \<M-RET\> : Insert a new heading, item or row.
+4. \<M-RIGHT\>: Demote one level.
