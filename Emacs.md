@@ -7,3 +7,6 @@
 2. \<C-c C-t\> : Change the done status of a todo.
 3. \<M-RET\> : Insert a new heading, item or row.
 4. \<M-RIGHT\>: Demote one level.
+
+### Org Agenda
+* To add a TODO to your schedule, you need to `org-schedule <,ds>` it.
