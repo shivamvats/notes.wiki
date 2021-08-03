@@ -2,6 +2,9 @@
 2. [Org-mode](http://emacslife.com/baby-steps-org.html)
 3. [Org-mode examples](http://ehneilsen.net/notebook/orgExamples/org-examples.html)
 
+## General
+* **Hook:** A hook is a Lisp variable that contains a list of functions that are run on well defined occasions, like, when exiting Emacs or initializing a major mode. The `add-hook` command adds a function to a hook: `(add-hook 'text-mode-hook 'auto-fill-mode)`
+
 ## Org Mode
 1. \<S-M-RET\>: Insert a todo below the current line.
 2. \<C-c C-t\> : Change the done status of a todo.
@@ -9,4 +12,4 @@
 4. \<M-RIGHT\>: Demote one level.
 
 ### Org Agenda
-* To add a TODO to your schedule, you need to `org-schedule <,ds>` it.
+* To add a TODO to your schedule, you need to `org-schedule <,ds>` or `org-deadline` it.
