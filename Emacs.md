@@ -3,6 +3,7 @@
 3. [Org-mode examples](http://ehneilsen.net/notebook/orgExamples/org-examples.html)
 
 ## General
+* **Major Mode:** Determines the behavior of shortcuts, highlighting, etc. It is often determined by the filetype. Can also be changed, e.g. `M-x org-mode`.
 * **Hook:** A hook is a Lisp variable that contains a list of functions that are run on well defined occasions, like, when exiting Emacs or initializing a major mode. The `add-hook` command adds a function to a hook: `(add-hook 'text-mode-hook 'auto-fill-mode)`
 * **Shortcut Prefixes:**
     * `M-x` call a command by name
