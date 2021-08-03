@@ -4,6 +4,12 @@
 
 ## General
 * **Hook:** A hook is a Lisp variable that contains a list of functions that are run on well defined occasions, like, when exiting Emacs or initializing a major mode. The `add-hook` command adds a function to a hook: `(add-hook 'text-mode-hook 'auto-fill-mode)`
+* **Shortcut Prefixes:**
+    * `M-x` call a command by name
+    * `C-x` call a globally useful command
+    * `C-c` call major-mode specific command
+* **Buffers:**
+    * `C-x b` show all buffers
 
 ## Elisp
 * Switch to `lisp-interaction-mode` to be able to run lisp code.
