@@ -10,6 +10,7 @@
     * `C-c` call major-mode specific command
 * **Buffers:**
     * `C-x b` show all buffers
+* `M-x describe-bindings` describe all keybindings
 
 ## Elisp
 * Switch to `lisp-interaction-mode` to be able to run lisp code.
