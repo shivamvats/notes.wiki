@@ -26,5 +26,8 @@
 3. \<M-RET\> : Insert a new heading, item or row.
 4. \<M-RIGHT\>: Demote one level.
 
+### Org Roam
+* \<M-x org-id-get-create\>: Add an id to a header that can be referenced.
+
 ### Org Agenda
 * To add a TODO to your schedule, you need to `org-schedule <,ds>` or `org-deadline` it.
