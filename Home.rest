@@ -58,7 +58,7 @@ Robotics
 * [[Trajectory Optimization]]
 * [[SLAM]]
 * [[ROS]]
-* [[Arduino]]
+* [[Arduino and Sensors]]
  
 Computer Science
 ================
