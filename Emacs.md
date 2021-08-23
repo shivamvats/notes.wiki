@@ -15,6 +15,7 @@
 * **Buffers:**
     * `C-x b` show all buffers
 * `M-x describe-bindings` describe all keybindings
+* `C-y`: paste stuff (works for pasting a link from the clipboard in org mode)
 
 ## Elisp
 * Switch to `lisp-interaction-mode` to be able to run lisp code.
