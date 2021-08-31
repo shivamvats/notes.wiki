@@ -16,9 +16,11 @@ Mechanics of Manipulation
 
 1. pinocchio_ : Fast rigid body dynamics and their analytical derivatives.
 2. ModernRobotics_: Implements all the important manipulation operations.
+3. roboticstoolbox_ : Implements robot kinematics and dynamics in python.
 
 .. _pinocchio : https://github.com/stack-of-tasks/pinocchio
 .. _ModernRobotics: https://github.com/NxRLab/ModernRobotics/blob/master/packages/Python/modern_robotics/core.py
+.. _roboticstoolbox: https://github.com/petercorke/robotics-toolbox-python
 
 Simulation
 ----------
