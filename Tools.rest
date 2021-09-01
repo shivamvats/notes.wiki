@@ -52,6 +52,7 @@ Machine Learning
 10. PyTorch3D_: Pytorch library for 3D data, like meshes.
 11. distil_ : Active learning for deep learning
 12. MinkowskiEngine_ : DL library for sparse tensors.
+13. umap_ : Dimensionality reduction
  
 .. _reinforcement-learning : https://github.com/dennybritz/reinforcement-learning/tree/master/DP
 .. _ray : https://github.com/ray-project/ray
@@ -68,6 +69,7 @@ Machine Learning
 .. _tune-sklearn: https://github.com/ray-project/tune-sklearn
 .. _distil: https://github.com/decile-team/distil
 .. _MinkowskiEngine: https://github.com/NVIDIA/MinkowskiEngine
+.. _umap: Dimension Reduction
 
 Optimization
 ------------
