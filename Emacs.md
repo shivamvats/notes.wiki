@@ -14,6 +14,7 @@
     * `C-c` call major-mode specific command
 * **Buffers:**
     * `C-x b` show all buffers
+    * `C-x 1` close all buffers except the current one
 * `M-x describe-bindings` describe all keybindings
 * `C-y`: paste stuff (works for pasting a link from the clipboard in org mode)
 
