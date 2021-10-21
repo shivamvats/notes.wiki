@@ -1,0 +1,1 @@
+1. Start a ray head node that other processes can connect to with the `auto` address: `ray start --head --port=6379`
