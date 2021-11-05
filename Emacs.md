@@ -27,6 +27,7 @@
 2. \<C-c C-t\> : Change the done status of a todo.
 3. \<M-RET\> : Insert a new heading, item or row.
 4. \<M-RIGHT\>: Demote one level.
+5. \<S-TAB\>: Toggle outline/headings/normal view of a document
 
 ### Org Roam
 * \<M-x org-id-get-create\>: Add an id to a header that can be referenced.
