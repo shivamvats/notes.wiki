@@ -32,4 +32,4 @@
 * \<M-x org-id-get-create\>: Add an id to a header that can be referenced.
 
 ### Org Agenda
-* To add a TODO to your schedule, you need to `org-schedule <,ds>` or `org-deadline` it.
+* To add a TODO to your schedule, you need to `org-schedule <,ds>` or `org-deadline <,dd>` it.
