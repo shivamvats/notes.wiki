@@ -155,3 +155,10 @@ Modelling
 3. Library_ of CAD models
 
 .. _Library: https://www.traceparts.com/en
+
+Productivity
+-------------
+
+1. taskjuggler_ : prepare Gantt charts; integration with org-mode.
+
+.. _taskjuggler: https://taskjuggler.org/tj3/manual/Installation.html
