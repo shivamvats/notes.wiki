@@ -159,6 +159,6 @@ Modelling
 Productivity
 -------------
 
-1. taskjuggler_ : prepare Gantt charts; integration with org-mode.
+1. taskjuggler_ : prepare Gantt charts; integration with org-mode; command: ``tj3``
 
 .. _taskjuggler: https://taskjuggler.org/tj3/manual/Installation.html
