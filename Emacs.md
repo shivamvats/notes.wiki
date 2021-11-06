@@ -23,14 +23,18 @@
 * Go to the ending paran and run `C-x C-e` to evaluate the code and show the result in the bottom buffer.
 
 ## Org Mode
-1. \<S-M-RET\>: Insert a todo below the current line.
-2. \<C-c C-t\> : Change the done status of a todo.
-3. \<M-RET\> : Insert a new heading, item or row.
-4. \<M-RIGHT\>: Demote one level.
-5. \<S-TAB\>: Toggle outline/headings/normal view of a document
+1. ``S-M-RET``: Insert a todo below the current line.
+2. ``C-c C-t`` : Change the done status of a todo.
+3. ``M-RET`` : Insert a new heading, item or row.
+4. ``M-RIGHT``: Demote one level.
+5. ``S-TAB``: Toggle outline/headings/normal view of a document
 
 ### Org Roam
-* \<M-x org-id-get-create\>: Add an id to a header that can be referenced.
+* ``M-x org-id-get-create``: Add an id to a header that can be referenced.
 
 ### Org Agenda
 * To add a TODO to your schedule, you need to `org-schedule <,ds>` or `org-deadline <,dd>` it.
+
+### Org Journal
+* [Preferences](https://github.com/bastibe/org-journal/blob/master/org-journal.el)
+* ``SPC a o j`` : Base command
