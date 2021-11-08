@@ -28,6 +28,8 @@
 3. ``M-RET`` : Insert a new heading, item or row.
 4. ``M-RIGHT``: Demote one level.
 5. ``S-TAB``: Toggle outline/headings/normal view of a document
+6. ``C-c .``: Insert date and add to agenda
+7. ``C-c !``: Insert date but don't add to agenda
 
 ### Org Roam
 * ``M-x org-id-get-create``: Add an id to a header that can be referenced.
