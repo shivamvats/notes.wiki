@@ -37,6 +37,9 @@
 ### Org Agenda
 * To add a TODO to your schedule, you need to `org-schedule <,ds>` or `org-deadline <,dd>` it.
 
+### Org Capture
+* ``C-c M-w``: refile a sub-tree
+
 ### Org Journal
 * [Preferences](https://github.com/bastibe/org-journal/blob/master/org-journal.el)
 * ``SPC a o j`` : Base command
