@@ -30,6 +30,7 @@
 5. ``S-TAB``: Toggle outline/headings/normal view of a document
 6. ``C-c .``: Insert date and add to agenda
 7. ``C-c !``: Insert date but don't add to agenda
+8. ``org-tree-to-indirect-buffer`` or ``,bs``: View only the current subtree in a new buffer.
 
 ### Org Roam
 * ``M-x org-id-get-create``: Add an id to a header that can be referenced.
