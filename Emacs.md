@@ -12,6 +12,7 @@
     * `M-x` call a command by name
     * `C-x` call a globally useful command
     * `C-c` call major-mode specific command
+    * `C-u n M-x foo` call a command foo with the argument `n`
 * **Buffers:**
     * `C-x b` show all buffers
     * `C-x 1` close all buffers except the current one
