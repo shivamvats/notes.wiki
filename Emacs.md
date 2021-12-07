@@ -41,7 +41,8 @@
 * ``C-c C-f`` and ``C-c C-b``: Go to next/previous heading at the same level
 
 ### Viewing
-* ``C-c / t``: View a sparse todo tree of the current file (Use ``S-TAB`` to toggle visibility of file)
+* ``C-c / t``: View a sparse todo tree of the current file 
+* ``S-TAB`` to toggle the level of file outline
 
 ### Org Roam
 * ``M-x org-id-get-create``: Add an id to a header that can be referenced.
