@@ -24,6 +24,7 @@
 * Go to the ending paran and run `C-x C-e` to evaluate the code and show the result in the bottom buffer.
 
 ## Org Mode
+### Editing
 1. ``S-M-RET``: Insert a todo below the current line.
 2. ``C-c C-t`` : Change the done status of a todo.
 3. ``M-RET`` : Insert a new heading, item or row.
@@ -33,6 +34,9 @@
 7. ``C-c !``: Insert date but don't add to agenda
 8. ``org-tree-to-indirect-buffer`` or ``,bs``: View only the current subtree in a new buffer.
 9. ``C-c ,``: Add priority to TODO.
+
+### Motion
+* ``C-c C-f`` and ``C-c C-b``: Go to next/previous heading at the same level
 
 ### Org Roam
 * ``M-x org-id-get-create``: Add an id to a header that can be referenced.
