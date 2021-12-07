@@ -1,6 +1,5 @@
 1. [Registers](https://www.davidbegin.com/10-vim-registers-to-rule-them-all/)
-
-Reference: http://www.moolenaar.net/habits.html
+2. Reference: http://www.moolenaar.net/habits.html
 
 Workflow
 ========
@@ -11,76 +10,70 @@ Exploration
 
 Editing
 -------
-* `to` to list all TODOS and q[/] to go through them
-* `fix` to list all FIXMEs and q[/] to go through them
+* `to` to list all TODOS and `q[/]` to go through them
+* `fix` to list all FIXMEs and `q[/]` to go through them
 
 Commands
 ========
 
-* 'c' stands for change
-* 'a' stands for a or an
-  'i' stands for inside
-  'i' always selects less than 'a'.
+* `c` stands for change
+* `a` stands for a or an
+* `i` stands for inside
+* `i` always selects less than `a`.
 
-1. Shift + a: To edit at the end of the current line.
-2. Shift + i: To edit at the beginning of the current line.
-3. Shift + o: To write at previous line.
-4. s: To replace the current char.
-5. w, b: To go to next/previous word(counts special char as a space)
-6. Shift + w: To go to next word (Doesn't count special char as space)
-7. t + 'char': To go to the next 'char' in current line.
-8. c + i + Shift + '('/'{': Change inside braces/paranthesis
+1. `Shift + a`: To edit at the end of the current line.
+2. `Shift + i`: To edit at the beginning of the current line.
+3. `Shift + o`: To write at previous line.
+4. `s`: To replace the current char.
+5. `w, b`: To go to next/previous word(counts special char as a space)
+6. `Shift + w`: To go to next word (Doesn't count special char as space)
+7. `t + 'char`: To go to the next 'char' in current line.
+8. `c + i + Shift + '('/'{'`: Change inside braces/paranthesis
     (Many features in this command and very useful)
-9. = + {till a block}/{inside a block/braces}: Indent till/a piece of code
-10. ; : Repeats the previous command. For example, while going to a particular
-character in a line, I use `f ${char}` and let's say there are multiple
-instances of that char in the line. Then,I need to repeat my command and I
-should simple use `f ${char} ; ; ` etc.
+9. `= + {till a block}/{inside a block/braces}`: Indent till/a piece of code
+10. `;` : Repeats the previous command. For example, while going to a particular character in a line, I use `f ${char}` and let's say there are multiple instances of that char in the line. Then,I need to repeat my command and I should simple use `f ${char} ; ; ` etc.
 11. `t ${char}` : goes till char and not on the char.
 12. `f ${char}` : goes on the char.
-13. Quickfix: Useful plugin for debugging compiled languages like C++ and C.
-Save the compilation error in a file and open it with "-q".
+13. `Quickfix`: Useful plugin for debugging compiled languages like C++ and C. Save the compilation error in a file and open it with "-q".
 14. Ctags
     -----
-    * C-w C-] : Got to definition
-    * C-w S-] : Opens the tag in preview mode.
+    * `C-w C-]` : Got to definition
+    * `C-w S-]` : Opens the tag in preview mode.
 15. Auto-Completion
     ---------------
-    * C-x C-l : autocomplete a line.
-    * C-x C-k : autocomplete a word from dictionary.
+    * `C-x C-l` : autocomplete a line.
+    * `C-x C-k` : autocomplete a word from dictionary.
 16. Snippets
     --------
-    * :UltiSnipsEdit : Add a new snippet to the current file type.
-    * <tab> : to activate the snippet or go to the next snippet.
-    * C-j : to navigate the next placeholder.
+    * `:UltiSnipsEdit` : Add a new snippet to the current file type.
+    * `<tab>` : to activate the snippet or go to the next snippet.
+    * `C-j` : to navigate the next placeholder.
 17. Easy-motion
     -----------
-    * <leader><leader>w : Highlight all words.
-    * <leader><leader>f<char> : Highlight all following words with <char>.
-    * <leader><leader>F<char> : Highlight all previous words with <char>.
+    * `<leader><leader>w` : Highlight all words.
+    * `<leader><leader>f<char>` : Highlight all following words with <char>.
+    * `<leader><leader>F<char>` : Highlight all previous words with <char>.
 18. Motion
     ------
-    * w / b : Move to the beginning of next / previous word.
-    * e : Move to the end of next word.
-    * { /  } : Go up/down to the first blank line.
-    * [{ / ]} or [( / )] : Go to the beginning/end of the current section
-      delimited by {} or ().
-    * * : Search for the current word.
-    * [[ /  ]] : Go to the previous/next top-level scope.
-    * [m / ]m : Go to the previous/next method/scope.
+    * `w / b` : Move to the beginning of next / previous word.
+    * `e` : Move to the end of next word.
+    * `{ /  }` : Go up/down to the first blank line.
+    * `[{ / ]}` or `[( / )]` : Go to the beginning/end of the current section delimited by {} or ().
+    * `*` : Search for the current word.
+    * `[[ /  ]]` : Go to the previous/next top-level scope.
+    * `[m / ]m` : Go to the previous/next method/scope.
 19. Spelling
     --------
-    * z= : This opens a list of alternative spellings for the current word.
-    * 1z= : This automatically chooses the 1st suggestion rather than having to
-      Choose from a window.
+    * `z=` : This opens a list of alternative spellings for the current word.
+    * `1z=` : This automatically chooses the 1st suggestion rather than having to choose from a window.
 20. Formatting
     ----------
-    * Use :ClangFormat inside Vim.
+    * Use `:ClangFormat` inside Vim.
 21. Vim-surround
     ------------
-    * ys<motion><delim> : Surround a chunk of text with delimiters.
-    * cs<motion><from><to> : Change a pair of delimiters.
-    * yss<delim> : Surround the whole line.
+    * `ys<motion><delim>` : Surround a chunk of text with delimiters.
+    * `cs<motion><from><to>` : Change a pair of delimiters.
+    * `yss<delim>` : Surround the whole line.
 22. Object-select
     -------------
     * Used in Visual mode.
