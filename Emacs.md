@@ -16,6 +16,8 @@
 * **Buffers:**
     * `C-x b` show all buffers
     * `C-x 1` close all buffers except the current one
+    * `C-x 2` or `C-x 3` horizontal (or vertical) split
+    
 * `M-x describe-bindings` describe all keybindings
 * `C-y`: paste stuff (works for pasting a link from the clipboard in org mode)
 
