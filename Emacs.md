@@ -43,6 +43,7 @@
 ### Viewing
 * ``C-c / t``: View a sparse todo tree of the current file 
 * ``S-TAB`` to toggle the level of file outline
+* ``C-c C-x C-c``: Column/table view
 
 ### Org Roam
 * ``M-x org-id-get-create``: Add an id to a header that can be referenced.
