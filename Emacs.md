@@ -36,6 +36,8 @@
 * ``org-tree-to-indirect-buffer`` or ``,bs``: View only the current subtree in a new buffer.
 * ``C-c ,``: Add priority to TODO.
 * ``C-c C-x C-t``: Switch date format
+* #### Table
+    * ``C-c |``: Insert new table
 
 ### Motion
 * ``C-c C-f`` and ``C-c C-b``: Go to next/previous heading at the same level
