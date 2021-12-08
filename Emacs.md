@@ -27,15 +27,14 @@
 
 ## Org Mode
 ### Editing
-1. ``S-M-RET``: Insert a todo below the current line.
-2. ``C-c C-t`` : Change the done status of a todo.
-3. ``M-RET`` : Insert a new heading, item or row.
-4. ``M-RIGHT``: Demote one level.
-5. ``S-TAB``: Toggle outline/headings/normal view of a document
-6. ``C-c .``: Insert date and add to agenda
-7. ``C-c !``: Insert date but don't add to agenda
-8. ``org-tree-to-indirect-buffer`` or ``,bs``: View only the current subtree in a new buffer.
-9. ``C-c ,``: Add priority to TODO.
+* ``S-M-RET``: Insert a todo below the current line.
+* ``C-c C-t`` : Change the done status of a todo.
+* ``M-RET`` : Insert a new heading, item or row.
+* ``M-RIGHT``: Demote one level.
+* ``C-c .``: Insert date and add to agenda
+* ``C-c !``: Insert date but don't add to agenda
+* ``org-tree-to-indirect-buffer`` or ``,bs``: View only the current subtree in a new buffer.
+* ``C-c ,``: Add priority to TODO.
 
 ### Motion
 * ``C-c C-f`` and ``C-c C-b``: Go to next/previous heading at the same level
