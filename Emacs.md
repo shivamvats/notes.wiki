@@ -38,6 +38,9 @@
 * ``C-c C-x C-t``: Switch date format
 * #### Table
     * ``C-c |``: Insert new table
+    * ``<W>``: Add in a row to specify width of each column
+    * ``C-c C-c``: Realign table
+    * ``C-c TAB``: Shrink/expand column
 
 ### Motion
 * ``C-c C-f`` and ``C-c C-b``: Go to next/previous heading at the same level
@@ -48,8 +51,6 @@
 * #### Column view
     * ``C-c C-x C-c``: Open column view
     * ``S-<left>`` or ``S-<right>`` : To cycle through allowed values of an entry
-
-
 
 ### Org Roam
 * ``M-x org-id-get-create``: Add an id to a header that can be referenced.
