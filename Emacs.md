@@ -35,6 +35,7 @@
 * ``C-c !``: Insert date but don't add to agenda
 * ``org-tree-to-indirect-buffer`` or ``,bs``: View only the current subtree in a new buffer.
 * ``C-c ,``: Add priority to TODO.
+* ``C-c C-x C-t``: Switch date format
 
 ### Motion
 * ``C-c C-f`` and ``C-c C-b``: Go to next/previous heading at the same level
