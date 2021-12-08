@@ -39,7 +39,7 @@
 * #### Table
     * ``C-c |``: Insert new table
     * ``<W>``: Add in a row to specify width of each column
-    * ``C-c C-c``: Realign table
+    * ``TAB`` or ``RET`` or ``C-c C-c``: Realign table
     * ``C-c TAB``: Shrink/expand column
 
 ### Motion
