@@ -1,0 +1,7 @@
+1. **Potential of Robotics:** Most of robotics research is either focused on niche applications like space exploration and deep sea exploration or on problems motivated by the money-making agenda of big tech companies - self-driving, drone delivery, etc. Is there any potential in robotics for solving problems motivated by the needs of a poor economy?
+
+2. **Transfer Learning:** The idea that you can transfer what you learnt from one problem to help you better/faster solve another problem almost seems too good to be true. How far can we take this? Is there a theoretical framework to characterize this?
+
+3. **Planning with Poor Dynamics Model:** What are the different ways to deal with an imperfect model? Can I leverage prior knowledge to limit the damage done to my plans?
+
+4. **Stiffness in Manipulation:** Most of manipulation is limited to position control. It is known that variable impedance control is critical to more involved and interesting tasks, like, inserting a key in a key-hole, rotating a handle, wiping a surface, etc. Transferring gains learnt in simulation is difficult because it depends heavily on dynamics properties while there is no easy way to learn gains from human demos. How should we deal with this?
