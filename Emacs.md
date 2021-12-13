@@ -20,6 +20,7 @@
     
 * `M-x describe-bindings` describe all keybindings
 * `C-y`: paste stuff (works for pasting a link from the clipboard in org mode)
+* `M-$`: fix spelling of word under cursor
 
 ## Elisp
 * Switch to `lisp-interaction-mode` to be able to run lisp code.
