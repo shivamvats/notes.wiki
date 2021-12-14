@@ -10,8 +10,8 @@ Exploration
 
 Editing
 -------
-* `to` to list all TODOS and `q[/]` to go through them
-* `fix` to list all FIXMEs and `q[/]` to go through them
+* `to` to list all TODOS and `[/]q` to go through them
+* `fix` to list all FIXMEs and `[/]q` to go through them
 
 Commands
 ========
