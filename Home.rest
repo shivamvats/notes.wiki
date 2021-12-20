@@ -2,7 +2,7 @@
 
 |[[Run-time Stats]]|_____|[[Book Notes]]|_____|[[TIL]]|____|[[Things to Learn]]|_____|[[12 Problems]]|
 
-|[[Emacs]]|____|[[Vim]]|_____|[[Franka]]|_____|[[Julia]]|____|[[Tools]] |
+|[[Emacs]]|____|[[Vim]]|_____|[[Franka]]|_____|[[Mujoco]]|____|[[Tools]] |
 
 Research
 ========
