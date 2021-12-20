@@ -3,9 +3,9 @@
 
 # MjData
 * State vector is ``x = (mjData.time, mjData.qpos, mjData.qvel, mjData.act)``. ``mjData.act`` is used only for modelling actuators.
-* Quantities that start with **x** are expressed in *global coordinate frame*. eg, ``mjData.xpos``, ``mjData.xquat``, etc.
 * Frame orientations are stored as *3x3* matrices: ``xmat``.
 * ``mjData.qpos`` and ``mjData.qvel``: joint position and velocity
+* Quantities that start with **x** are expressed in *global coordinate frame*. eg, ``mjData.xpos``, ``mjData.xquat``, etc. These are computed by forward kinematics with ``mj_kinematics`` or ``mj_fwdPosition``.
 
 # MjModel
 
