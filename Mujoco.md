@@ -1,6 +1,16 @@
 * Mujoco used **generalized coordinates** meaning I cannot directly set the Cartesian coordinates of a body, the end-effector, for example. I would need to first do inverse kinematics.
 * **Floating Bodies**: are connected to the world with a free joint and are represented with ``mjData.qpos`` and ``mjData.qvel``. These can be manipulated directly.
 
+# Kinematics
+* **Bodies** Bodies are used to construct the kinematic tree and are containers for other elements, including geoms and sites. They have inertial properties but don't have appearance or collision geometry.
+* **Geoms** are used to specify appearance and collision geometry.
+* **Sites** are light geoms. They have the same appearance but do not participate in collisions. They can be used to specify points or **frame** of interest.
+
+* The results of forward kinematics are available in `mjData` as 
+    * `xpos`, `xquat` and `xmat` for **bodies**
+    * `geom_xpos` and `geom_xmat` for **geoms**
+    * `site_xpos` and `site_xmat` for **sites**
+
 # MjData
 * State vector represents a *generalized state* ``x = (mjData.time, mjData.qpos, mjData.qvel, mjData.act)``. ``mjData.act`` is used only for modelling actuators.
 * Frame orientations are stored as *3x3* matrices: ``xmat``.
