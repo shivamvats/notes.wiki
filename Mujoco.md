@@ -16,7 +16,7 @@
 
 This struct maintains contact related information for all relevant `geom` pairs.
 
-* `dist`: distance between the two `geoms`. It is `positive` if no contact, `zero` if contact and `negative` if penetration.
+* `dist`: distance between the two `geoms`. It is `positive` if no contact, `zero` if they touch and `negative` if they **penetrate** each other.
 
 # MjData
 * State vector represents a *generalized state* ``x = (mjData.time, mjData.qpos, mjData.qvel, mjData.act)``. ``mjData.act`` is used only for modelling actuators.
