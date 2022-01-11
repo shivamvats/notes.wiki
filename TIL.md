@@ -1,3 +1,4 @@
+* Save my figures as an `svg` as I can edit and improve the figure later in `inkscape`.
 * **Mixture of Bernoulli Distributions:** [Details](https://cedar.buffalo.edu/~srihari/CSE574/Chap9/Ch9.4-MixturesofBernoulli.pdf)
 * **Isotonic Regression:** fit a monotonically increasing line to data. 
 * **Riemann-Stieltjes Integration in Probability theory:** The Riemann-Stieltjes integral generalizes the concept of the Riemann integral and allows for integration with respect to a cumulative distribution function that isn't continuous. [Details](https://math.stackexchange.com/questions/380785/what-does-it-mean-to-integrate-with-respect-to-the-distribution-function)
