@@ -10,6 +10,14 @@
     * `geom_xpos` and `geom_xmat` for **geoms**
     * `site_xpos` and `site_xmat` for **sites**
 
+# Contacts
+
+## mjContact
+
+This struct maintains contact related information for all relevant `geom` pairs.
+
+* `dist`: distance between the two `geoms`. It is `positive` if no contact, `zero` if contact and `negative` if penetration.
+
 # MjData
 * State vector represents a *generalized state* ``x = (mjData.time, mjData.qpos, mjData.qvel, mjData.act)``. ``mjData.act`` is used only for modelling actuators.
 * Frame orientations are stored as *3x3* matrices: ``xmat``.
