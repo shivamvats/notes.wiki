@@ -12,7 +12,7 @@
 
 # Contacts
 
-## mjContact
+## [mjContact](https://mujoco.readthedocs.io/en/latest/APIreference.html#mjcontact)
 
 This struct maintains contact related information for all relevant `geom` pairs.
 
