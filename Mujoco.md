@@ -18,13 +18,14 @@ This struct maintains contact related information for all relevant `geom` pairs.
 
 * `dist`: distance between the two `geoms`. It is `positive` if no contact, `zero` if they touch and `negative` if they **penetrate** each other.
 
-# MjData
+# [mjData](https://mujoco.readthedocs.io/en/latest/APIreference.html#mjdata)
+
 * State vector represents a *generalized state* ``x = (mjData.time, mjData.qpos, mjData.qvel, mjData.act)``. ``mjData.act`` is used only for modelling actuators.
 * Frame orientations are stored as *3x3* matrices: ``xmat``.
 * ``mjData.qpos`` and ``mjData.qvel``: joint position and velocity
 * Quantities that start with **x** are expressed in *global coordinate frame*. eg, ``mjData.xpos``, ``mjData.xquat``, etc. These are computed by forward kinematics with ``mj_kinematics`` or ``mj_fwdPosition``.
 
-# MjModel
+# [mjModel](https://mujoco.readthedocs.io/en/latest/APIreference.html#mjmodel)
 
 # API
 * **Quaternions**: ``(w, x, y, z)``
