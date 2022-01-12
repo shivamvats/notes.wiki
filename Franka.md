@@ -23,3 +23,4 @@ Steps for Running Franka
 4. Unlock the robot in the browser.
 5. Press/release the E-stop until the Franka is `blue` - this represents the active mode (`white` mean inactive).
 6. Start the kinect: `roslaunch azure_kinect_ros_driver driver.launch`
+7. Start the realsense: `roslaunch realsense2_camera rs_aligned_depth.launch`
