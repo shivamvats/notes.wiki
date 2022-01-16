@@ -32,6 +32,15 @@ This struct maintains contact related information for all relevant `geom` pairs.
 
 * **Quaternions**: ``(w, x, y, z)``
 
+## Viewer Shortcuts
+* `TAB`: Switch between cameras
+* `SPC`: Pause/unpause simulation
+* `right-arrow`: Forward simulation by one step
+* `E`: View transforms
+* `V`: Start/end video recording (saves in `/tmp/video_*`)
+* `T`: Take screenshot (saves in `/tmp/frame_*`)
+* `H`: Show help menu
+
 # Robosuite
 ## MJCF
 * ``utils.mjcf_utils`` has methods to construct elements, joints, sites, bodies, etc.
