@@ -7,3 +7,5 @@
 4. **Stiffness in Manipulation:** Most of manipulation is limited to position control. It is known that variable impedance control is critical to more involved and interesting tasks, like, inserting a key in a key-hole, rotating a handle, wiping a surface, etc. Transferring gains learnt in simulation is difficult because it depends heavily on dynamics properties while there is no easy way to learn gains from human demos. How should we deal with this?
 
 5. **Force Sensing for Robust Manipulation:** Franka provides joint torques and end-effector forces and torques. How can I leverage this for robust manipulation under uncertainty.
+
+6. **Set up a Chess board:** Autonomously plan and learn skills that allow the robot to open and set up a chess board.
