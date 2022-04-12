@@ -65,6 +65,7 @@
 
 ### Org Capture
 * ``C-c M-w``: refile a sub-tree
+* ``C-c c``: Select capture template
 
 ### Org Journal
 * [Preferences](https://github.com/bastibe/org-journal/blob/master/org-journal.el)
