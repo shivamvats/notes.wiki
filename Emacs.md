@@ -48,6 +48,7 @@
 * ``C-c C-u``: Go to higher heading level
 
 ### Viewing
+* ``C-c a``: Select agenda view
 * ``C-c / t``: View a sparse todo tree of the current file 
 * ``S-TAB`` to toggle the level of file outline
 * ``C-c C-x C-v``: inline mode for images
