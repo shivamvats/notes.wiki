@@ -37,6 +37,8 @@
 * ``org-tree-to-indirect-buffer`` or ``,bs``: View only the current subtree in a new buffer.
 * ``C-c ,``: Add priority to TODO.
 * ``C-c C-x C-t``: Switch date format
+* ``org-store-link``: Copy the location of a subheading
+* ``org-insert-link``: Insert the copied link
 * #### Table
     * ``C-c |``: Insert new table
     * ``<W>``: Add in a row to specify width of each column
