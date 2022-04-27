@@ -31,6 +31,7 @@ Simulation
 4. odio_urdf_: Procedurally generate urdf files in Python.
 5. robosuite_:A Modular Simulation Framework and Benchmark for Robot Learning
 6. ikea-furniture_: Simulation for IKEA furniture assembly
+7. google-scanned-objects_: 3D scans of objects
 
 .. _Brax: https://github.com/google/brax
 .. _Titan : https://arxiv.org/pdf/1911.10274.pdf
@@ -38,6 +39,7 @@ Simulation
 .. _odio_urdf: https://github.com/hauptmech/odio_urdf
 .. _robosuite: https://github.com/ARISE-Initiative/robosuite 
 .. _ikea-furniture: https://clvrai.github.io/furniture/
+.. _google-scanned-objects: https://app.ignitionrobotics.org/GoogleResearch/fuel/collections/Google%20Scanned%20Objects
 
 Machine Learning
 ----------------
