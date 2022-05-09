@@ -10,4 +10,6 @@
 
 6. **Planning in continuous MDP with a goal** RL usually tries to learn the value function or the policy for the whole state space. Is finding the optimal policy for a fixed start state easier than the full problem? Policy search methods and CMA are greedy and often converge prematurely. How do I get a nice exploratory behavior, especially when I have a goal function.
 
-6. **Set up a Chess board:** Autonomously plan and learn skills that allow the robot to open and set up a chess board.
+7. **Set up a Chess board:** Autonomously plan and learn skills that allow the robot to open and set up a chess board.
+
+8. **Policy Learning as Supervized Learning:** How to represent actions/trajectories and how to generate good data with low variance.
