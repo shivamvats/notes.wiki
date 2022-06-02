@@ -13,3 +13,5 @@
 7. **Set up a Chess board:** Autonomously plan and learn skills that allow the robot to open and set up a chess board.
 
 8. **Policy Learning as Supervized Learning:** How to represent actions/trajectories and how to generate good data with low variance.
+
+9 **Partial observability** how to learn abstractions and hierarchical policies under state uncertainty.
