@@ -124,6 +124,7 @@ Utilities
 1. **Log Viewer**: lnav_
 2. **journald**: Linux daemon to store and view system-wide logs.
 3. **Syncthing**: Sync directories over ssh persistently
+4. **taskset**: ``taskset --clu-list 0-16 <program>`` specifies cores to run the program on: cpu affinity.
 
 .. _lnav: https://lnav.readthedocs.io/en/latest/index.html
 
