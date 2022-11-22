@@ -135,9 +135,11 @@ Perception
 
 1. Detectron_: Facebook's library of deep learning models for perception.
 2. PyTorch3D_: Pytorch library for 3D data, like meshes.
+3. MDETR_: Prompt-based open-world object detection with bounding boxes and segmentation
 
 .. _Detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
 .. _PyTorch3D: https://pytorch3d.org/
+.. _MDETR: https://github.com/ashkamath/mdetr
 
 
 Misc
