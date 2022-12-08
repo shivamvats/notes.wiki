@@ -44,3 +44,6 @@ This struct maintains contact related information for all relevant `geom` pairs.
 # Robosuite
 ## MJCF
 * ``utils.mjcf_utils`` has methods to construct elements, joints, sites, bodies, etc.
+
+## Objects
+* ``MujocoXMLObject`` stores object xml within a body with name `object`. This gets renamed to `<prefix>_main` in `_get_object_subtree` when `get_obj()` is called for merging with another object.
