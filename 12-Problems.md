@@ -14,4 +14,6 @@
 
 8. **Policy Learning as Supervized Learning:** How to represent actions/trajectories and how to generate good data with low variance.
 
-9 **Partial observability** how to learn abstractions and hierarchical policies under state uncertainty.
+9. **Partial observability** how to learn abstractions and hierarchical policies under state uncertainty.
+
+10. **Open-loop vs Closed-loop Policies** Is learning open-loop policies easier than learning closed-loop policies? The search space for the latter is clearly bigger but the reward signal for the former is much sparser. What situations are they better suited for?
