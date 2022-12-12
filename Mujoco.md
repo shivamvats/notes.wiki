@@ -9,6 +9,7 @@
     * `xpos`, `xquat` and `xmat` for **bodies**
     * `geom_xpos` and `geom_xmat` for **geoms**
     * `site_xpos` and `site_xmat` for **sites**
+* **Coordinate Frames** MJCF file always expressed coordinate frames in the local frame. The frame of a body is expressed relative to its parent and the frame of a `geom`, `site`, etc, is expressed relative to the body that owns it. See [Coordinate Frames](https://mujoco.readthedocs.io/en/latest/modeling.html?highlight=coordinate#coordinate-frames) for details.
 
 # Contacts
 
