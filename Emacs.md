@@ -66,6 +66,7 @@
 * To add a TODO to your schedule, you need to `org-schedule <,ds>` or `org-deadline <,dd>` it.
 * ``C-c C-x C-i``: Start the clock for a task.
 * ``C-c C-x C-o``: Stop the clock for a task.
+* ``C-c C-a``: can attach files to tasks.
 
 ### Org Capture
 * ``C-c M-w``: refile a sub-tree
