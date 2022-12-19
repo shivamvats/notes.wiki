@@ -4,6 +4,9 @@
 4. [Spacemacs Lyers](https://cultivatehq.com/posts/spacemacs-shared-config/)
 5. [Pretty Org Agena](https://hugocisneros.com/org-config/#agenda-style)
 
+## Installation
+* Switching between different distributions: [Chemacs](https://github.com/plexus/chemacs2)
+
 ## General
 * **Modes**
      * **Major Mode:** Determines the behavior of shortcuts, highlighting, etc. It is often determined by the filetype. Can also be changed, e.g. `M-x org-mode`.
