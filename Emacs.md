@@ -2,6 +2,7 @@
 2. [Org-mode](http://emacslife.com/baby-steps-org.html)
 3. [Org-mode examples](http://ehneilsen.net/notebook/orgExamples/org-examples.html)
 4. [Spacemacs Lyers](https://cultivatehq.com/posts/spacemacs-shared-config/)
+5. [Pretty Org Agena](https://hugocisneros.com/org-config/#agenda-style)
 
 ## General
 * **Modes**
