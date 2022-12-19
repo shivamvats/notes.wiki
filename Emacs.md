@@ -27,6 +27,11 @@
 * `C-y`: paste stuff (works for pasting a link from the clipboard in org mode)
 * `M-$`: fix spelling of word under cursor
 
+## Doom
+* `<leader>.`: Search for file
+* `<leader>/`: Search for reference in project
+* `C-p`: Search for file in project
+
 ## Elisp
 * Switch to `lisp-interaction-mode` to be able to run lisp code.
 * Go to the ending paran and run `C-x C-e` to evaluate the code and show the result in the bottom buffer.
