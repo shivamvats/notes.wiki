@@ -32,6 +32,7 @@ Simulation
 5. robosuite_:A Modular Simulation Framework and Benchmark for Robot Learning
 6. ikea-furniture_: Simulation for IKEA furniture assembly
 7. google-scanned-objects_: 3D scans of objects
+8. point-e_: Generate 3D models from text prompts
 
 .. _Brax: https://github.com/google/brax
 .. _Titan : https://arxiv.org/pdf/1911.10274.pdf
@@ -40,6 +41,7 @@ Simulation
 .. _robosuite: https://github.com/ARISE-Initiative/robosuite 
 .. _ikea-furniture: https://clvrai.github.io/furniture/
 .. _google-scanned-objects: https://app.ignitionrobotics.org/GoogleResearch/fuel/collections/Google%20Scanned%20Objects
+.. _point-e: https://github.com/openai/point-e
 
 Machine Learning
 ----------------
