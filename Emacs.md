@@ -59,6 +59,9 @@
 * ``C-c C-f`` and ``C-c C-b``: Go to next/previous heading at the same level
 * ``C-c C-u``: Go to higher heading level
 
+### Files
+* ``\,``: `org-switchb` switches to another org buffer.
+
 ### Viewing
 * ``C-c a``: Select agenda view
 * ``C-c / t``: View a sparse todo tree of the current file 
