@@ -49,6 +49,7 @@
 * ``C-c C-x C-t``: Switch date format
 * ``org-store-link``: Copy the location of a subheading
 * ``org-insert-link``: Insert the copied link
+* ``C-c C-a``: `org-attach` can attach files to tasks.
 * #### Table
     * ``C-c |``: Insert new table
     * ``<W>``: Add in a row to specify width of each column
@@ -78,7 +79,6 @@
 * To add a TODO to your schedule, you need to `org-schedule <,ds>` or `org-deadline <,dd>` it.
 * ``C-c C-x C-i``: Start the clock for a task.
 * ``C-c C-x C-o``: Stop the clock for a task.
-* ``C-c C-a``: can attach files to tasks.
 
 ### Org Capture
 * ``C-c M-w``: refile a sub-tree
