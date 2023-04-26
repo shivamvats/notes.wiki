@@ -1,1 +1,1 @@
-* List largest `n` folders in the system: `du -sh /home/* | sort -n -r | head -n 10`
+* List largest `n` folders in the system: `du -sh /home/* | sort -rh | head -n 10`
