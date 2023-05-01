@@ -8,6 +8,9 @@
 ## Installation
 * Switching between different distributions: [Chemacs](https://github.com/plexus/chemacs2)
 
+## Debugging
+* `No such file sqlite`: delete `~/.config/.local/straight/*/sqlite` directory.
+
 ## General
 * **Modes**
      * **Major Mode:** Determines the behavior of shortcuts, highlighting, etc. It is often determined by the filetype. Can also be changed, e.g. `M-x org-mode`.
