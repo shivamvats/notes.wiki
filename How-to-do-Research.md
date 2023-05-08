@@ -6,6 +6,7 @@ Resources
 
 1. [Guide to ML Research: John Schulman](http://joschu.net/blog/opinionated-guide-ml-research.html)
 2. [How to Write a Technical Paper: Michael Ernst](https://homes.cs.washington.edu/~mernst/advice/write-technical-paper.html)
+3. [How to Make Paper Videos](https://chemical-broom-b2d.notion.site/How-to-Paper-videos-c96dea4546124250b998a8a8048442ed)
 
 Steps
 =====
