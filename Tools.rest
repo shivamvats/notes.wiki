@@ -1,3 +1,9 @@
+LLMs
+-----
+1. gorilla_: Large Language Model Connected with Massive APIs 
+
+.. _gorilla: https://github.com/ShishirPatil/gorilla
+
 Planning
 --------
 
