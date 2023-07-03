@@ -18,7 +18,7 @@
 This struct maintains contact related information for all relevant `geom` pairs.
 
 * `dist`: distance between the two `geoms`. It is `positive` if no contact, `zero` if they touch and `negative` if they **penetrate** each other.
-
+* `cfrc_ext`: 6D spatial vector that stores the `[torque, force]` in that order w.r.t subtree-com. To get the forces w.r.t the world, use `mj_ContactForce`.
 
 # API
 
