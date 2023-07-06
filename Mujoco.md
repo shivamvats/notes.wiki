@@ -20,6 +20,19 @@ This struct maintains contact related information for all relevant `geom` pairs.
 * `dist`: distance between the two `geoms`. It is `positive` if no contact, `zero` if they touch and `negative` if they **penetrate** each other.
 * `cfrc_ext`: 6D spatial vector that stores the `[torque, force]` in that order w.r.t subtree-com. To get the forces w.r.t the world, use `mj_ContactForce`.
 
+# XML
+
+## Actuator
+
+MJCF model has only one **general** actuator type. However, mujoco provides *shortcuts* to create general actuators.
+
+Four shortcuts are of my interest:
+
+* **position:** creates a position servo with a gain `kp`.
+* **velocity:** creates a velocity servo. I need to define two actuators: position and velocity to create a PD controller.
+* **motor:** this creates a direct-drive actuator.
+* **damper:** produces a force proportional to both velocity and control.
+
 # API
 
 ## [mjData](https://mujoco.readthedocs.io/en/latest/APIreference.html#mjdata)
