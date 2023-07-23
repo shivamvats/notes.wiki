@@ -168,8 +168,10 @@ Modelling
 1. [[Blender]]
 2. [[Solidworks]]
 3. Library_ of CAD models
+4. Objaverse_: 1 million annotated 3D objects
 
 .. _Library: https://www.traceparts.com/en
+.. _Objaverse: https://objaverse.allenai.org/#explore
 
 Productivity
 -------------
