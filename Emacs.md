@@ -71,6 +71,7 @@
 * ``C-c a``: Select agenda view
 * ``C-c / t``: View a sparse todo tree of the current file 
 * ``S-TAB`` to toggle the level of file outline
+* ``C-C C-x a``: archive a sub-tree
 * ``C-c C-x C-v``: inline mode for images
 * #### Column view
     * ``C-c C-x C-c``: Open column view
