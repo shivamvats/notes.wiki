@@ -1,3 +1,4 @@
+* **Huber loss**. Loss function more robust to outliers used in neural networks, e.g. [DQN](https://stable-baselines3.readthedocs.io/en/master/_modules/stable_baselines3/dqn/dqn.html#DQN).
 * Save my figures as an `svg` as I can edit and improve the figure later in `inkscape`.
 * **Mixture of Bernoulli Distributions:** [Details](https://cedar.buffalo.edu/~srihari/CSE574/Chap9/Ch9.4-MixturesofBernoulli.pdf)
 * **Isotonic Regression:** fit a monotonically increasing line to data. 
