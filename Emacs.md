@@ -42,6 +42,9 @@
   * `,pa`: add new project
 * `,/`: search for text in all project files  
 
+## Plugins
+* `treemacs`: file explorer on the side
+
 ## Elisp
 * Switch to `lisp-interaction-mode` to be able to run lisp code.
 * Go to the ending paran and run `C-x C-e` to evaluate the code and show the result in the bottom buffer.
