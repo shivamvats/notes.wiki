@@ -36,6 +36,12 @@
 * `<leader>/`: Search for reference in project
 * `C-p`: Search for file in project
 
+### Project Management
+* `,p`: prefix for projectile
+  * `,pp`: switch to known project
+  * `,pa`: add new project
+* `,/`: search for text in all project files  
+
 ## Elisp
 * Switch to `lisp-interaction-mode` to be able to run lisp code.
 * Go to the ending paran and run `C-x C-e` to evaluate the code and show the result in the bottom buffer.
