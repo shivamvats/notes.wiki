@@ -16,6 +16,10 @@
 * Go to the ending paran and run `C-x C-e` to evaluate the code and show the result in the bottom buffer.
 * Run `ielm` to enter elisp interactively.
 
+### Syntax
+* `(setq var t)` sets the value `t` to the variable `var`.
+* `(fun t)` calls the function `foo` with the parameter `t`.
+
 ## General
 * **Modes**
      * **Major Mode:** Determines the behavior of shortcuts, highlighting, etc. It is often determined by the filetype. Can also be changed, e.g. `M-x org-mode`.
