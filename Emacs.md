@@ -11,6 +11,11 @@
 ## Debugging
 * `No such file sqlite`: delete `~/.config/.local/straight/*/sqlite` directory.
 
+## Elisp
+* Switch to `lisp-interaction-mode` to be able to run lisp code.
+* Go to the ending paran and run `C-x C-e` to evaluate the code and show the result in the bottom buffer.
+* Run `ielm` to enter elisp interactively.
+
 ## General
 * **Modes**
      * **Major Mode:** Determines the behavior of shortcuts, highlighting, etc. It is often determined by the filetype. Can also be changed, e.g. `M-x org-mode`.
@@ -44,10 +49,6 @@
 
 ## Plugins
 * `treemacs`: file explorer on the side
-
-## Elisp
-* Switch to `lisp-interaction-mode` to be able to run lisp code.
-* Go to the ending paran and run `C-x C-e` to evaluate the code and show the result in the bottom buffer.
 
 ## Org Mode
 ### Editing
