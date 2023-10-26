@@ -30,7 +30,7 @@ Steps for Running Franka Bot
 1. Plug the power cable to the wall.
 2. Power the base by pushing the button on the base.
 3. Turn on the NUC by pressing the silver button on top of it.
-4. `ssh -ND 9999 iam-lab@iam-franka-bot` on a terminal, start firefox locally and open `172.16.0.2`. 
+4. `ssh -ND 9999 iam-lab@iam-franka-bot.wifi.local.cmu.edu` on a terminal, start firefox locally and open `172.16.0.2`. 
 5. Run `./bash_scripts/start_control_pc.sh -i iam-franka-bot` inside `frankapy`.
 
 - export ROS_MASTER if launching this script and processing real-sense on different computers.
