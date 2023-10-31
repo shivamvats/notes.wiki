@@ -8,7 +8,7 @@ Units
 
 Robotics
 ========
-* **Object detection + segmentation**: ~1s using GroundedDino + SAM.
+* **Object detection + segmentation**: ~1s using GroundedASAM
 * **Node Expansion for Walker:** 1.2 ms (Vanilla MHA*)
 * **Node Expansion for Walker:** 0.6 ms (MRMHA* with 8 Base and 1 Fullbody)
 
