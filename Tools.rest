@@ -1,3 +1,17 @@
+Perception
+----------
+
+* 3DSegmentation_: 3D-Box via Segment Anything + VoxelNext.
+* Detectron_: Facebook's library of deep learning models for perception.
+* PyTorch3D_: Pytorch library for 3D data, like meshes.
+* MDETR_: Prompt-based open-world object detection with bounding boxes and segmentation
+
+.. _3DSegmentation: https://github.com/IDEA-Research/Grounded-Segment-Anything/tree/main/voxelnext_3d_box
+.. _Detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
+.. _PyTorch3D: https://pytorch3d.org/
+.. _MDETR: https://github.com/ashkamath/mdetr
+
+
 LLMs
 -----
 1. gorilla_: Large Language Model Connected with Massive APIs 
@@ -137,17 +151,6 @@ Utilities
 .. _lnav: https://lnav.readthedocs.io/en/latest/index.html
 
 
-
-Perception
-----------
-
-1. Detectron_: Facebook's library of deep learning models for perception.
-2. PyTorch3D_: Pytorch library for 3D data, like meshes.
-3. MDETR_: Prompt-based open-world object detection with bounding boxes and segmentation
-
-.. _Detectron: https://github.com/facebookresearch/detectron2/blob/master/MODEL_ZOO.md
-.. _PyTorch3D: https://pytorch3d.org/
-.. _MDETR: https://github.com/ashkamath/mdetr
 
 
 Misc
