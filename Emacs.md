@@ -107,3 +107,8 @@
 ### Org Journal
 * [Preferences](https://github.com/bastibe/org-journal/blob/master/org-journal.el)
 * ``SPC a o j`` : Base command
+
+### Org Biblio
+Using doom's org-biblio package along with zotero's better bibtex plugin for reference management. See [tutorial](https://jethrokuan.github.io/org-roam-guide/) for details.
+
+* ``org-cite-insert`` or ``\@`` to insert a citation, ``C-Ret`` to insert.
