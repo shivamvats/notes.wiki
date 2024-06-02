@@ -111,4 +111,7 @@
 ### Org Biblio
 Using doom's org-biblio package along with zotero's better bibtex plugin for reference management. See [tutorial](https://jethrokuan.github.io/org-roam-guide/) for details.
 
-* ``org-cite-insert`` or ``\@`` to insert a citation, ``C-Ret`` to insert.
+* ``org-cite-insert`` or ``\@`` to insert a citation.
+* ``citar-open-entry`` to open reference in zotero
+* ``citar-open`` to open reference
+* ``citar-open-notes`` or ``,nb`` to open or create paper org-roam note
