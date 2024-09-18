@@ -159,11 +159,14 @@ Misc
 1. pyclips_ : Python bindings to the CLIPS rule based programming software.
 2. godbolt_ : Online compiler explorer.
 3. ox-hugo_ : Export org-mode files to html. Also see how Kethro-Kuan_ does it.
+4. manim_ : Math visualizations.
+
 
 .. _pyclips : https://pypi.org/project/clipspy/
 .. _godbolt : https://godbolt.org/
 .. _ox-hugo : https://github.com/kaushalmodi/ox-hugo
 .. _Kethro-Kuan : https://blog.jethro.dev/posts/automatic_publishing/
+.. _manim: https://www.manim.community/
 
 Modelling
 ---------
