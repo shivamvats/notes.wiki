@@ -25,12 +25,13 @@ Planning
 2. force_control_: Yifan Hou's implementation
 3. dmpbbo_ : Implementations of DMP and black-box optimization.
 4. JuliaPOMDP_ : Interface to write and solve MDPs and POMDPs.
+5. Foam_ : tool to approximate robot URDF using spheres
 
 .. _ikdb: https://github.com/krishauser/ikdb
 .. _force_control: https://github.com/yifan-hou/force_control
 .. _dmpbbo : https://github.com/stulp/dmpbbo
 .. _JuliaPOMDP : https://github.com/JuliaPOMDP/POMDPs.jl
-
+.. _foam: https://github.com/CoMMALab/foam
 Mechanics of Manipulation
 -------------------------
 
